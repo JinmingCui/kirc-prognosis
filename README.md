@@ -1,14 +1,23 @@
-# AQP1 and Survival in Kidney Cancer (TCGA-KIRC)
+# Does AQP1 Predict Survival in Kidney Cancer? A Validation in TCGA-KIRC
+
+**Online calculator:** https://jinmingcui.shinyapps.io/aqp1-survival-calculator/ (for research and learning only, not for clinical use)
 
 ## Background
 
-AQP1 (aquaporin-1) is a channel protein that transports water and is highly expressed in normal kidney tubules.
+AQP1 (aquaporin-1) is a channel protein that transports water. It is highly expressed in the normal kidney.
 
-In our previous study ([Liu et al., 2025](https://doi.org/10.1186/s40246-025-00726-9)), we measured AQP1 protein by immunohistochemistry in 370 patients with kidney tumors from Xinhua Hospital in Shanghai. We found that AQP1 expression was lower in tumors than in normal tissue，and that high AQP1 expression was an independent protective factor for overall survival.. This project uses the publicly available TCGA-KIRC dataset to validate this finding in an independent cohort of patients with clear cell renal cell carcinoma (ccRCC). Unlike the previous study, which measured protein, this project uses RNA sequencing data, providing a test of whether the result holds across a different population and a different measurement method.
+In our previous study ([Liu et al., 2025](https://doi.org/10.1186/s40246-025-00726-9)), we measured AQP1 protein in tumors from 370 patients at Xinhua Hospital in Shanghai. We found two things. First, tumors had less AQP1 than normal kidney tissue. Second, patients with high AQP1 lived longer, and this was still true after we considered other factors such as stage.
+
+This leads to the question of this project: does the same result appear in a different group of patients? To answer it, I used TCGA-KIRC, a public dataset of patients with clear cell renal cell carcinoma (ccRCC), which is the most common type of kidney cancer. There is also an important difference in the method. The previous study measured protein, whereas this project uses RNA sequencing data. In other words, this project tests the same idea in different patients and with a different measurement. If the result still holds, it is more convincing.
+
+The project has two parts:
+
+1. **Survival analysis** (`01_aqp1_survival.R`). Do patients with high AQP1 live longer, even after considering age, stage, and sex?
+2. **Prediction model** (`02_nomogram.R` and `app/`). Can AQP1, age, and stage be combined to estimate a patient's chance of survival at 1, 3, and 5 years?
 
 ## Data
 
-All data were downloaded from the [UCSC Xena](https://xenabrowser.net/) GDC TCGA-KIRC hub in October 2026:
+All data were downloaded from the [UCSC Xena](https://xenabrowser.net/) GDC TCGA-KIRC hub in October 2026.
 
 | File | Content |
 |---|---|
@@ -16,9 +25,11 @@ All data were downloaded from the [UCSC Xena](https://xenabrowser.net/) GDC TCGA
 | `TCGA-KIRC.survival.tsv.gz` | Overall survival time and status |
 | `TCGA-KIRC.clinical.tsv.gz` | Clinical information (age, pathologic stage, sex) |
 
-The data files are not included in this repository because of their size. See [How to reproduce](#how-to-reproduce).
+The data files are not in this repository because they are too large. See [How to reproduce](#how-to-reproduce) for where to put them.
 
-### Sample selection
+### Which patients were included
+
+Not every sample could be used. The table shows how the number changed at each step.
 
 | Step | Samples / patients |
 |---|---|
@@ -26,71 +37,127 @@ The data files are not included in this repository because of their size. See [H
 | Primary tumor samples only (barcode type `01`) | 537 |
 | With survival data | 533 |
 | One sample per patient | **529 patients** (173 deaths) |
-| With age and stage available (multivariable analysis) | 526 patients |
+| With age and stage available | 526 patients (172 deaths) |
 
-Four patients had two primary tumor samples (`01A` and `01B`); the `01A` sample was kept. Median follow-up time was 3.3 years.
+Normal tissue samples were removed because the question is about AQP1 in the tumor. Four patients had two tumor samples (`01A` and `01B`), so only the `01A` sample was kept. Otherwise, the same person would be counted twice. The median follow-up time was 3.3 years.
 
 ## Methods
 
-1. **Grouping.** Patients were divided into AQP1-high and AQP1-low groups at the median AQP1 expression (9.04, log2 TPM+1). A median cut-off was chosen in advance, rather than an "optimal" cut-off, to avoid overestimating the effect.
-2. **Kaplan-Meier analysis.** Overall survival was compared between the two groups using Kaplan-Meier curves and the log-rank test.
-3. **Univariate Cox regression.** The hazard ratio (HR) for AQP1-high vs. AQP1-low was estimated.
-4. **Multivariable Cox regression.** AQP1 group, age (continuous), and AJCC pathologic stage (Stage I as reference) were included in the same model to test whether AQP1 is an independent prognostic factor. A sensitivity analysis additionally adjusted for sex.
-5. **AQP1 by stage.** AQP1 expression was compared across pathologic stages using the Kruskal-Wallis test.
+### Part 1: Survival analysis
 
-All analyses were performed in R 4.6.1 with the `tidyverse`, `survival`, and `survminer` packages.
+1. **Grouping.** Patients were divided into a high group and a low group at the median AQP1 expression (9.04). The median was chosen before looking at the results. Some studies choose the "best" cut-off instead, but that can make the effect look stronger than it really is.
+2. **Kaplan-Meier curve.** The survival of the two groups was compared with a Kaplan-Meier curve and the log-rank test.
+3. **Univariate Cox regression.** This gives the hazard ratio (HR), which shows how much lower or higher the risk of death is in the high group.
+4. **Multivariable Cox regression.** AQP1, age, and stage were put into the same model. The reason is simple: patients with low AQP1 may also be older or at a later stage, and those patients would die earlier anyway. Therefore, we need to check whether AQP1 still matters when age and stage are the same. Sex was added in a further check.
+5. **AQP1 by stage.** AQP1 expression was compared across the four stages with the Kruskal-Wallis test.
+
+### Part 2: Prediction model
+
+6. **Nomogram.** A Cox model with AQP1, age, and stage was turned into a nomogram, which is a chart for estimating survival at 1, 3, and 5 years. Sex was left out because it was not related to survival in this data.
+7. **Discrimination.** The C-index shows how well the model can tell which of two patients will die first. A value of 0.5 means guessing, and 1.0 means perfect.
+8. **Calibration.** Patients were divided into five groups of about 105. In each group, the predicted 5-year survival was compared with what really happened. Bootstrap resampling (200 times) was used to make the check more honest.
+9. **Does AQP1 help?** The model was compared with a model that only has age and stage.
+10. **Online calculator.** The model was made into a Shiny web application.
+
+All analyses were done in R 4.6.1 with the `tidyverse`, `survival`, `survminer`, `rms`, and `shiny` packages.
 
 ## Results
 
-### 1. High AQP1 expression is associated with longer overall survival
+### 1. Patients with high AQP1 lived longer
 
 ![Kaplan-Meier curve](figures/aqp1_km.png)
 
-Patients with high AQP1 expression had significantly better overall survival (log-rank p < 0.0001). About 78% of AQP1-high patients were alive at 5 years, compared with about 50% of AQP1-low patients. In the univariate Cox model, high AQP1 expression was associated with a 64% lower risk of death (HR = 0.36, 95% CI 0.26–0.50, p < 0.001).
+The orange line (high AQP1) stays above the blue line (low AQP1) the whole time. At 5 years, about 78% of the high group were still alive, compared with about 50% of the low group. This difference is very unlikely to be due to chance (log-rank p < 0.0001). According to the univariate Cox model, the high group had a 64% lower risk of death (HR = 0.36, 95% CI 0.26–0.50).
 
-### 2. AQP1 remains an independent prognostic factor after adjusting for age and stage
+### 2. AQP1 still matters when age and stage are the same
 
 ![Forest plot](figures/forest_plot.png)
 
-After adjusting for age and pathologic stage, high AQP1 expression remained significantly associated with lower risk of death (HR = 0.55, 95% CI 0.39–0.77, p < 0.001). As expected, older age and advanced stage (Stage III: HR = 2.33; Stage IV: HR = 5.69) were associated with higher risk.
+To better understand this result, we need to consider age and stage. After adjusting for both, high AQP1 was still related to a lower risk of death (HR = 0.55, 95% CI 0.39–0.77, p < 0.001). In other words, between two patients of the same age and the same stage, the one with high AQP1 had about 45% lower risk. As most people would expect, older patients and patients at a later stage had a higher risk (Stage III: HR = 2.33; Stage IV: HR = 5.69).
 
-### 3. AQP1 expression decreases with advancing stage
+Adding sex did not change the result (HR = 0.51, 95% CI 0.36–0.72). Sex itself was not related to survival (HR = 0.77, 95% CI 0.55–1.07).
+
+### 3. AQP1 is lower in later stages
 
 ![AQP1 by stage](figures/aqp1_by_stage.png)
 
-Median AQP1 expression decreased from Stage I (9.49) to Stage IV (8.33) (Kruskal-Wallis p = 2.3 × 10⁻¹⁰). This explains why the HR moved closer to 1 after adjusting for stage (from 0.36 to 0.55): patients with low AQP1 were more likely to have advanced disease. However, AQP1 levels overlapped widely between stages, and AQP1 still provided prognostic information beyond stage. This trend is consistent with the clinical cohort in Liu et al. (2025), where lower stage was more common in the AQP1-high group.
+The median AQP1 went down step by step, from 9.49 in Stage I to 8.33 in Stage IV (Kruskal-Wallis p = 2.3 × 10⁻¹⁰). This explains why the HR changed from 0.36 to 0.55 after stage was added. Patients with low AQP1 were more often at a later stage, so part of the first result was actually caused by stage.
+
+However, the groups overlap a lot. Some Stage I patients had very low AQP1, and some Stage IV patients had high AQP1. Therefore, AQP1 is not just another way of measuring stage, and it still gives extra information. The same pattern was seen in our previous study, where the high AQP1 group had more early-stage patients.
+
+### 4. A nomogram for estimating survival
+
+![Nomogram](figures/nomogram.png)
+
+To use the nomogram, find the points for AQP1, age, and stage on the top scale, add them up, and then read the survival below the total. For example, a 60-year-old patient at Stage III with low AQP1 has a predicted survival of 87% at 1 year, 68% at 3 years, and 52% at 5 years.
+
+The C-index of this model was 0.77.
+
+### 5. The predictions were close to what really happened
+
+![Calibration curve](figures/calibration_5year.png)
+
+If the model is accurate, the points should be on the dashed line. In all five groups, the difference between the predicted and the real 5-year survival was about 3 percentage points or less.
+
+### 6. AQP1 helps, but only a little
+
+| Model | C-index |
+|---|---|
+| Age + stage | 0.761 |
+| Age + stage + AQP1 | 0.770 |
+
+Adding AQP1 made the model fit the data better, and this was not due to chance (likelihood ratio test p = 0.0004). However, the C-index only increased by 0.008. It can be inferred that most of the prediction comes from stage and age, and AQP1 adds a small amount on top of them.
+
+### 7. Online calculator
+
+The model can be used here: https://jinmingcui.shinyapps.io/aqp1-survival-calculator/
+
+The user chooses the AQP1 group, age, and stage, and the calculator shows the predicted survival at 1, 3, and 5 years.
 
 ## Conclusion
 
-In 529 patients with clear cell renal cell carcinoma from TCGA, high AQP1 mRNA expression was associated with longer overall survival and remained an independent protective factor after adjusting for age and pathologic stage. In a sensitivity analysis that also adjusted for sex, the result was unchanged (HR = 0.51, 95% CI 0.36–0.72, p < 0.001); sex itself was not significantly associated with survival (HR = 0.77, 95% CI 0.55–1.07). These results independently validate, using a different population and measurement method, the findings of Liu et al. (2025).
+In 529 patients with ccRCC from TCGA, patients with high AQP1 lived longer. This was still true after considering age, stage, and sex. Therefore, the finding of our previous study was confirmed in different patients and with a different measurement. A nomogram with AQP1, age, and stage gave predictions that were close to the real outcomes, although AQP1 itself only improved the prediction slightly.
 
 ## Limitations
 
-- **Validation, not discovery.** The association between AQP1 and ccRCC prognosis has been reported before; this project confirms it in an independent dataset.
-- **Limited covariates.** Tumor grade was not available in the GDC clinical file (all samples were "Not Reported") and could not be included.
-- **Bulk RNA-seq.** AQP1 is also highly expressed in blood vessel endothelial cells and normal kidney tubules, so tumor AQP1 mRNA may partly reflect tumor vascularity or tumor purity rather than cancer cells alone.
-- **Overall survival only.** Disease-specific survival and progression-free interval were not analyzed.
-- **Model assumptions.** The proportional hazards assumption was not formally tested.
-- **Dichotomization.** Splitting AQP1 at the median loses information compared with treating it as a continuous variable.
-- **Correlation, not causation.** These data cannot show whether AQP1 itself affects tumor behavior.
-- **Cohort.** TCGA patients were mostly diagnosed in the 2000s–early 2010s, before modern immunotherapy; results may not fully apply to patients treated today.
+This project has several limitations, and it is important to be clear about them.
+
+- **It is a validation, not a new discovery.** The link between AQP1 and survival in ccRCC has been reported before. Similar nomograms have also been published, for example in [Liu et al., 2025](https://doi.org/10.1186/s40246-025-00726-9) and in a [2026 study](https://www.mdpi.com/1422-0067/27/12/5215) that reported a similar HR of 0.51. The prediction model here was mainly built for learning.
+- **The model was only tested on the same patients it was built from.** Bootstrap makes this check more honest, but it is not the same as testing on new patients.
+- **The calculator cannot be used in a hospital.** It needs the AQP1 RNA level of the tumor, which is not measured in routine care.
+- **Tumor grade is missing.** Grade is an important factor in ccRCC, but in the clinical file every sample was marked "Not Reported".
+- **The RNA comes from the whole piece of tissue.** AQP1 is also high in blood vessels and in normal kidney tubules. Therefore, high AQP1 in a sample may partly mean more blood vessels or more normal tissue, and not only the cancer cells.
+- **Only overall survival was studied.** Death from other causes is also counted.
+- **The assumption of the Cox model was not tested.**
+- **Dividing AQP1 into two groups loses information.**
+- **This is correlation, not causation.** The data cannot show that AQP1 itself makes patients live longer.
+- **The patients are not recent.** Most of them were diagnosed between 2000 and the early 2010s, before modern immunotherapy.
 
 ## How to reproduce
 
 1. Download the three files listed in [Data](#data) from the UCSC Xena GDC TCGA-KIRC hub.
-2. Place them in the project folder (the same folder as `kirc-prognosis.Rproj`).
+2. Put them in the project folder (the same folder as `kirc-prognosis.Rproj`).
 3. Open `kirc-prognosis.Rproj` in RStudio.
-4. Install the required packages (once):
+4. Install the packages (only once):
    ```r
-   install.packages(c("tidyverse", "survival", "survminer"))
+   install.packages(c("tidyverse", "survival", "survminer", "rms", "shiny"))
    ```
-5. Open `01_aqp1_survival.R` and click **Source**. The figures will be saved in the `figures/` folder.
+5. Open `01_aqp1_survival.R` and click **Source**.
+6. Open `02_nomogram.R` and click **Source**. It uses the results of the first script, so the order matters. The figures are saved in the `figures/` folder.
+7. To open the calculator on your own computer:
+   ```r
+   shiny::runApp("app")
+   ```
 
 ## Repository structure
 
 ```
 kirc-prognosis/
-├── 01_aqp1_survival.R      # Full analysis
+├── 01_aqp1_survival.R      # Part 1: survival analysis
+├── 02_nomogram.R           # Part 2: nomogram, calibration, model comparison
+├── app/
+│   ├── app.R               # Shiny calculator
+│   └── model.rds           # The fitted model used by the calculator
 ├── figures/                # Output figures
 ├── kirc-prognosis.Rproj    # RStudio project file
 ├── LICENSE
