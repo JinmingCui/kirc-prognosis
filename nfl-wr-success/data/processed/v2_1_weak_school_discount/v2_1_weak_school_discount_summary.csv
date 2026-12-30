@@ -1,0 +1,17 @@
+rule,value
+players,378
+audit_rows,1294
+formula,"clip(0.70 + 0.03 * school_SRS, 0.20, 1.00)"
+srs_10_or_above_retained,100%
+srs_0_retained,70%
+srs_minus_10_retained,40%
+srs_minus_20_or_below_retained,20%
+last_factor_min,0.2
+last_factor_median,0.964
+last_factor_max,1.0
+last_factor_below_0_5_players,27
+last_factor_below_0_7_players,70
+last_factor_full_players,174
+nfl_labels_used,no
+old_files_overwritten,no
+manual_td_rule,Sampson/Hazel 已确认 adjusted_tds 继续乘本版学校系数

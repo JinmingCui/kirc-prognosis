@@ -1,0 +1,259 @@
+year,team,classification,conference,division,ranking,rating,classification_source
+2021,Georgia,fbs,SEC,East,1,25.3,cfbd_payload
+2021,Ohio State,fbs,Big Ten,East,2,20.4,cfbd_payload
+2021,Michigan,fbs,Big Ten,East,3,20.3,cfbd_payload
+2021,Alabama,fbs,SEC,West,4,18.7,cfbd_payload
+2021,Cincinnati,fbs,American Athletic,,5,16.5,cfbd_payload
+2021,Notre Dame,fbs,FBS Independents,,6,16.3,cfbd_payload
+2021,Pittsburgh,fbs,ACC,Coastal,7,14.4,cfbd_payload
+2021,Oklahoma State,fbs,Big 12,,8,14.0,cfbd_payload
+2021,Michigan State,fbs,Big Ten,East,9,13.7,cfbd_payload
+2021,Oklahoma,fbs,Big 12,,10,13.4,cfbd_payload
+2021,Penn State,fbs,Big Ten,East,11,12.9,cfbd_payload
+2021,Utah,fbs,Pac-12,South,11,12.9,cfbd_payload
+2021,Wisconsin,fbs,Big Ten,West,11,12.9,cfbd_payload
+2021,Clemson,fbs,ACC,Atlantic,14,12.7,cfbd_payload
+2021,NC State,fbs,ACC,Atlantic,15,12.3,cfbd_payload
+2021,Ole Miss,fbs,SEC,West,16,12.2,cfbd_payload
+2021,Baylor,fbs,Big 12,,17,12.0,cfbd_payload
+2021,Texas A&M,fbs,SEC,West,18,11.8,cfbd_payload
+2021,Iowa State,fbs,Big 12,,19,11.6,cfbd_payload
+2021,Wake Forest,fbs,ACC,Atlantic,20,11.3,cfbd_payload
+2021,Boise State,fbs,Mountain West,Mountain,21,9.8,cfbd_payload
+2021,Arkansas,fbs,SEC,West,22,9.6,cfbd_payload
+2021,Purdue,fbs,Big Ten,West,22,9.6,cfbd_payload
+2021,Minnesota,fbs,Big Ten,West,24,9.5,cfbd_payload
+2021,Kansas State,fbs,Big 12,,25,9.4,cfbd_payload
+2021,Kentucky,fbs,SEC,East,26,9.2,cfbd_payload
+2021,Western Kentucky,fbs,Conference USA,East,27,9.1,cfbd_payload
+2021,Iowa,fbs,Big Ten,West,28,8.9,cfbd_payload
+2021,Tennessee,fbs,SEC,East,29,8.7,cfbd_payload
+2021,UCLA,fbs,Pac-12,South,30,8.5,cfbd_payload
+2021,Nebraska,fbs,Big Ten,West,31,8.4,cfbd_payload
+2021,Auburn,fbs,SEC,West,32,8.0,cfbd_payload
+2021,Houston,fbs,American Athletic,,32,8.0,cfbd_payload
+2021,SMU,fbs,American Athletic,,34,7.4,cfbd_payload
+2021,North Dakota State,fcs,MVFC,,35,7.3,cfbd_payload
+2021,Air Force,fbs,Mountain West,Mountain,36,6.9,cfbd_payload
+2021,BYU,fbs,FBS Independents,,36,6.9,cfbd_payload
+2021,Louisville,fbs,ACC,Atlantic,38,5.6,cfbd_payload
+2021,Arizona State,fbs,Pac-12,South,38,5.6,cfbd_payload
+2021,Mississippi State,fbs,SEC,West,38,5.6,cfbd_payload
+2021,Texas,fbs,Big 12,,41,5.4,cfbd_payload
+2021,Fresno State,fbs,Mountain West,West,42,5.2,cfbd_payload
+2021,Miami,fbs,ACC,Coastal,43,5.1,cfbd_payload
+2021,Oregon State,fbs,Pac-12,North,44,5.0,cfbd_payload
+2021,App State,fbs,Sun Belt,East,44,5.0,cfbd_payload
+2021,LSU,fbs,SEC,West,46,4.7,cfbd_payload
+2021,Oregon,fbs,Pac-12,North,47,4.6,cfbd_payload
+2021,Liberty,fbs,FBS Independents,,48,4.5,cfbd_payload
+2021,Nevada,fbs,Mountain West,West,49,4.4,cfbd_payload
+2021,Utah State,fbs,Mountain West,Mountain,49,4.4,cfbd_payload
+2021,Florida,fbs,SEC,East,51,4.3,cfbd_payload
+2021,Army,fbs,FBS Independents,,52,3.8,cfbd_payload
+2021,UTSA,fbs,Conference USA,West,53,3.7,cfbd_payload
+2021,San Diego State,fbs,Mountain West,West,53,3.7,cfbd_payload
+2021,Louisiana,fbs,Sun Belt,West,55,3.6,cfbd_payload
+2021,Washington State,fbs,Pac-12,North,56,3.3,cfbd_payload
+2021,Virginia,fbs,ACC,Coastal,56,3.3,cfbd_payload
+2021,UAB,fbs,Conference USA,West,58,3.1,cfbd_payload
+2021,North Carolina,fbs,ACC,Coastal,59,2.8,cfbd_payload
+2021,Maryland,fbs,Big Ten,East,60,2.7,cfbd_payload
+2021,Texas Tech,fbs,Big 12,,60,2.7,cfbd_payload
+2021,Coastal Carolina,fbs,Sun Belt,East,62,2.6,cfbd_payload
+2021,West Virginia,fbs,Big 12,,63,2.2,cfbd_payload
+2021,UCF,fbs,American Athletic,,64,1.7,cfbd_payload
+2021,South Dakota State,fcs,MVFC,,64,1.7,cfbd_payload
+2021,Illinois,fbs,Big Ten,West,66,1.6,cfbd_payload
+2021,Marshall,fbs,Conference USA,East,67,1.5,cfbd_payload
+2021,Florida State,fbs,ACC,Atlantic,68,0.7,cfbd_payload
+2021,South Carolina,fbs,SEC,East,69,0.6,cfbd_payload
+2021,James Madison,fcs,CAA,,70,0.5,cfbd_payload
+2021,Toledo,fbs,Mid-American,West,71,0.4,cfbd_payload
+2021,Syracuse,fbs,ACC,Atlantic,72,0.2,cfbd_payload
+2021,Western Michigan,fbs,Mid-American,West,73,0.1,cfbd_payload
+2021,Virginia Tech,fbs,ACC,Coastal,74,0.0,cfbd_payload
+2021,California,fbs,Pac-12,North,75,-0.1,cfbd_payload
+2021,East Carolina,fbs,American Athletic,,76,-0.2,cfbd_payload
+2021,Boston College,fbs,ACC,Atlantic,77,-0.5,cfbd_payload
+2021,Tulsa,fbs,American Athletic,,78,-0.7,cfbd_payload
+2021,Northern Iowa,fcs,MVFC,,79,-1.2,cfbd_payload
+2021,Missouri,fbs,SEC,East,79,-1.2,cfbd_payload
+2021,Central Michigan,fbs,Mid-American,West,81,-1.4,cfbd_payload
+2021,Georgia Tech,fbs,ACC,Coastal,81,-1.4,cfbd_payload
+2021,Missouri State,fcs,MVFC,,83,-1.6,cfbd_payload
+2021,Sam Houston,fcs,AWC,,84,-1.8,cfbd_payload
+2021,USC,fbs,Pac-12,South,84,-1.8,cfbd_payload
+2021,Rutgers,fbs,Big Ten,East,86,-2.0,cfbd_payload
+2021,Memphis,fbs,American Athletic,,86,-2.0,cfbd_payload
+2021,TCU,fbs,Big 12,,88,-2.2,cfbd_payload
+2021,Miami (OH),fbs,Mid-American,East,89,-2.5,cfbd_payload
+2021,Incarnate Word,fcs,Southland,,90,-2.9,cfbd_payload
+2021,Washington,fbs,Pac-12,North,91,-3.0,cfbd_payload
+2021,Wyoming,fbs,Mountain West,Mountain,92,-3.3,cfbd_payload
+2021,Georgia State,fbs,Sun Belt,East,92,-3.3,cfbd_payload
+2021,Middle Tennessee,fbs,Conference USA,East,94,-3.5,cfbd_payload
+2021,Navy,fbs,American Athletic,,95,-3.6,cfbd_payload
+2021,Eastern Washington,fcs,Big Sky,,96,-4.1,cfbd_payload
+2021,Montana State,fcs,Big Sky,,97,-4.3,cfbd_payload
+2021,Northern Illinois,fbs,Mid-American,West,98,-4.7,cfbd_payload
+2021,Indiana,fbs,Big Ten,East,98,-4.7,cfbd_payload
+2021,Colorado State,fbs,Mountain West,Mountain,98,-4.7,cfbd_payload
+2021,Montana,fcs,Big Sky,,101,-4.8,cfbd_payload
+2021,SE Louisiana,fcs,Southland,,102,-5.2,cfbd_payload
+2021,Southern Illinois,fcs,MVFC,,103,-5.4,cfbd_payload
+2021,South Dakota,fcs,MVFC,,104,-5.5,cfbd_payload
+2021,Tulane,fbs,American Athletic,,104,-5.5,cfbd_payload
+2021,Hawai'i,fbs,Mountain West,West,104,-5.5,cfbd_payload
+2021,Stanford,fbs,Pac-12,North,107,-5.8,cfbd_payload
+2021,Old Dominion,fbs,Conference USA,East,108,-6.6,cfbd_payload
+2021,North Texas,fbs,Conference USA,West,109,-6.8,cfbd_payload
+2021,Colorado,fbs,Pac-12,South,110,-7.0,cfbd_payload
+2021,Sacramento State,fcs,Big Sky,,111,-7.4,cfbd_payload
+2021,Florida Atlantic,fbs,Conference USA,East,111,-7.4,cfbd_payload
+2021,North Dakota,fcs,MVFC,,113,-7.5,cfbd_payload
+2021,Nicholls,fcs,Southland,,114,-7.9,cfbd_payload
+2021,Eastern Michigan,fbs,Mid-American,West,115,-8.1,cfbd_payload
+2021,Northwestern,fbs,Big Ten,West,116,-8.2,cfbd_payload
+2021,UTEP,fbs,Conference USA,West,116,-8.2,cfbd_payload
+2021,Stephen F. Austin,fcs,Western Athletic,,118,-8.3,cfbd_payload
+2021,Ball State,fbs,Mid-American,West,119,-8.5,cfbd_payload
+2021,Louisiana Tech,fbs,Conference USA,West,120,-9.1,cfbd_payload
+2021,Chattanooga,fcs,Southern,,121,-9.3,cfbd_payload
+2021,Weber State,fcs,Big Sky,,121,-9.3,cfbd_payload
+2021,South Florida,fbs,American Athletic,,123,-9.4,cfbd_payload
+2021,UNLV,fbs,Mountain West,West,124,-9.5,cfbd_payload
+2021,South Alabama,fbs,Sun Belt,West,125,-9.6,cfbd_payload
+2021,Kennesaw State,fcs,Big South,,125,-9.6,cfbd_payload
+2021,Kent State,fbs,Mid-American,East,127,-9.8,cfbd_payload
+2021,Villanova,fcs,CAA,,128,-9.9,cfbd_payload
+2021,Harvard,fcs,Ivy,,128,-9.9,cfbd_payload
+2021,Troy,fbs,Sun Belt,East,130,-10.0,cfbd_payload
+2021,San José State,fbs,Mountain West,West,131,-10.2,cfbd_payload
+2021,East Tennessee State,fcs,Southern,,132,-10.5,cfbd_payload
+2021,Dartmouth,fcs,Ivy,,133,-10.9,cfbd_payload
+2021,Mercer,fcs,Southern,,134,-12.2,cfbd_payload
+2021,Austin Peay,fcs,OVC,,134,-12.2,cfbd_payload
+2021,Buffalo,fbs,Mid-American,East,136,-12.3,cfbd_payload
+2021,UT Martin,fcs,OVC,,136,-12.3,cfbd_payload
+2021,Kansas,fbs,Big 12,,138,-12.4,cfbd_payload
+2021,Arizona,fbs,Pac-12,South,139,-13.1,cfbd_payload
+2021,UL Monroe,fbs,Sun Belt,West,140,-13.2,cfbd_payload
+2021,Youngstown State,fcs,MVFC,,141,-13.3,cfbd_payload
+2021,Vanderbilt,fbs,SEC,East,142,-13.5,cfbd_payload
+2021,Eastern Kentucky,fcs,AWC,,143,-13.9,cfbd_payload
+2021,Princeton,fcs,Ivy,,144,-14.1,cfbd_payload
+2021,UC Davis,fcs,Big Sky,,144,-14.1,cfbd_payload
+2021,Rice,fbs,Conference USA,West,146,-14.7,cfbd_payload
+2021,Charlotte,fbs,Conference USA,East,147,-14.8,cfbd_payload
+2021,Duke,fbs,ACC,Coastal,147,-14.8,cfbd_payload
+2021,Texas State,fbs,Sun Belt,West,150,-15.2,cfbd_payload
+2021,McNeese,fcs,Southland,,150,-15.2,cfbd_payload
+2021,Bowling Green,fbs,Mid-American,East,152,-15.3,cfbd_payload
+2021,Georgia Southern,fbs,Sun Belt,East,153,-15.8,cfbd_payload
+2021,Ohio,fbs,Mid-American,East,154,-16.1,cfbd_payload
+2021,Southern Miss,fbs,Conference USA,West,155,-16.2,cfbd_payload
+2021,Arkansas State,fbs,Sun Belt,West,156,-16.3,cfbd_payload
+2021,Richmond,fcs,CAA,,157,-16.6,cfbd_payload
+2021,Holy Cross,fcs,Patriot,,158,-16.8,cfbd_payload
+2021,Illinois State,fcs,MVFC,,159,-17.2,cfbd_payload
+2021,Portland State,fcs,Big Sky,,160,-17.5,cfbd_payload
+2021,Monmouth,fcs,Big South,,161,-17.8,cfbd_payload
+2021,Central Arkansas,fcs,AWC,,161,-17.8,cfbd_payload
+2021,Furman,fcs,Southern,,163,-17.9,cfbd_payload
+2021,New Mexico,fbs,Mountain West,Mountain,164,-18.1,cfbd_payload
+2021,William & Mary,fcs,CAA,,165,-18.2,cfbd_payload
+2021,Elon,fcs,CAA,,166,-18.5,cfbd_payload
+2021,Southeast Missouri State,fcs,OVC,,167,-18.6,cfbd_payload
+2021,Samford,fcs,Southern,,167,-18.6,cfbd_payload
+2021,Yale,fcs,Ivy,,169,-19.2,cfbd_payload
+2021,Jackson State,fcs,SWAC,East,169,-19.2,cfbd_payload
+2021,Jacksonville State,fcs,AWC,,171,-19.4,cfbd_payload
+2021,New Mexico State,fbs,FBS Independents,,172,-19.8,cfbd_payload
+2021,Murray State,fcs,OVC,,173,-20.2,cfbd_payload
+2021,Florida A&M,fcs,SWAC,East,174,-20.3,cfbd_payload
+2021,Maine,fcs,CAA,,175,-20.5,cfbd_payload
+2021,Temple,fbs,American Athletic,,176,-20.9,cfbd_payload
+2021,Western Illinois,fcs,MVFC,,177,-21.0,cfbd_payload
+2021,Indiana State,fcs,MVFC,,177,-21.0,cfbd_payload
+2021,Northern Arizona,fcs,Big Sky,,179,-21.2,cfbd_payload
+2021,Akron,fbs,Mid-American,East,179,-21.2,cfbd_payload
+2021,Tarleton State,fcs,Western Athletic,,181,-21.5,cfbd_payload
+2021,UConn,fbs,FBS Independents,,182,-21.8,cfbd_payload
+2021,Abilene Christian,fcs,Western Athletic,,183,-21.9,cfbd_payload
+2021,Delaware,fcs,CAA,,184,-22.0,cfbd_payload
+2021,Stony Brook,fcs,CAA,,185,-22.5,cfbd_payload
+2021,Rhode Island,fcs,CAA,,186,-22.6,cfbd_payload
+2021,VMI,fcs,Southern,,187,-22.9,cfbd_payload
+2021,Idaho,fcs,Big Sky,,188,-23.6,cfbd_payload
+2021,Charleston Southern,fcs,Big South,,188,-23.6,cfbd_payload
+2021,Western Carolina,fcs,Southern,,188,-23.6,cfbd_payload
+2021,Columbia,fcs,Ivy,,191,-24.1,cfbd_payload
+2021,Florida International,fbs,Conference USA,East,192,-24.7,cfbd_payload
+2021,Towson,fcs,CAA,,193,-24.9,cfbd_payload
+2021,North Alabama,fcs,Big South,,193,-24.9,cfbd_payload
+2021,Massachusetts,fbs,FBS Independents,,195,-25.2,cfbd_payload
+2021,UAlbany,fcs,CAA,,196,-26.0,cfbd_payload
+2021,Northwestern State,fcs,Southland,,197,-26.6,cfbd_payload
+2021,North Carolina A&T,fcs,Big South,,198,-27.1,cfbd_payload
+2021,Northern Colorado,fcs,Big Sky,,199,-27.9,cfbd_payload
+2021,Davidson,fcs,Pioneer,,200,-28.1,cfbd_payload
+2021,Gardner-Webb,fcs,Big South,,201,-28.2,cfbd_payload
+2021,New Hampshire,fcs,CAA,,202,-28.3,cfbd_payload
+2021,Campbell,fcs,Big South,,203,-28.4,cfbd_payload
+2021,South Carolina State,fcs,MEAC,,204,-28.6,cfbd_payload
+2021,Southern Utah,fcs,Big Sky,,205,-28.9,cfbd_payload
+2021,Fordham,fcs,Patriot,,206,-29.1,cfbd_payload
+2021,Tennessee State,fcs,OVC,,206,-29.1,cfbd_payload
+2021,Prairie View A&M,fcs,SWAC,West,208,-29.2,cfbd_payload
+2021,Wofford,fcs,Southern,,209,-29.3,cfbd_payload
+2021,Pennsylvania,fcs,Ivy,,210,-29.4,cfbd_payload
+2021,Sacred Heart,fcs,NEC,,211,-29.5,cfbd_payload
+2021,St. Thomas (MN),fcs,Pioneer,,211,-29.5,cfbd_payload
+2021,Bryant,fcs,NEC,,213,-29.6,cfbd_payload
+2021,Norfolk State,fcs,MEAC,,214,-30.0,cfbd_payload
+2021,Alabama A&M,fcs,SWAC,East,214,-30.0,cfbd_payload
+2021,Idaho State,fcs,Big Sky,,216,-30.2,cfbd_payload
+2021,The Citadel,fcs,Southern,,217,-30.3,cfbd_payload
+2021,Utah Tech,fcs,Western Athletic,,218,-30.5,cfbd_payload
+2021,Duquesne,fcs,NEC,,219,-30.6,cfbd_payload
+2021,Alcorn State,fcs,SWAC,West,220,-30.7,cfbd_payload
+2021,Saint Francis,fcs,NEC,,221,-30.9,cfbd_payload
+2021,Hampton,fcs,Big South,,222,-31.1,cfbd_payload
+2021,Eastern Illinois,fcs,OVC,,223,-31.9,cfbd_payload
+2021,San Diego,fcs,Pioneer,,224,-32.5,cfbd_payload
+2021,Lafayette,fcs,Patriot,,225,-33.4,cfbd_payload
+2021,Valparaiso,fcs,Pioneer,,225,-33.4,cfbd_payload
+2021,Dayton,fcs,Pioneer,,227,-33.6,cfbd_payload
+2021,Cornell,fcs,Ivy,,228,-33.7,cfbd_payload
+2021,Morehead State,fcs,Pioneer,,229,-33.8,cfbd_payload
+2021,North Carolina Central,fcs,MEAC,,230,-34.1,cfbd_payload
+2021,Cal Poly,fcs,Big Sky,,231,-34.2,cfbd_payload
+2021,Houston Christian,fcs,Southland,,232,-34.5,cfbd_payload
+2021,Tennessee Tech,fcs,OVC,,233,-35.1,cfbd_payload
+2021,Central Connecticut,fcs,NEC,,234,-35.4,cfbd_payload
+2021,Brown,fcs,Ivy,,235,-35.7,cfbd_payload
+2021,Lamar,fcs,Western Athletic,,235,-35.7,cfbd_payload
+2021,Southern,fcs,SWAC,West,237,-35.9,cfbd_payload
+2021,Merrimack,fcs,NEC,,237,-35.9,cfbd_payload
+2021,Robert Morris,fcs,Big South,,239,-36.2,cfbd_payload
+2021,Bethune-Cookman,fcs,SWAC,East,239,-36.2,cfbd_payload
+2021,Colgate,fcs,Patriot,,241,-36.3,cfbd_payload
+2021,Mississippi Valley State,fcs,SWAC,East,242,-36.6,cfbd_payload
+2021,Grambling,fcs,SWAC,West,243,-37.6,cfbd_payload
+2021,Marist,fcs,Pioneer,,244,-38.0,cfbd_payload
+2021,Alabama State,fcs,SWAC,East,244,-38.0,cfbd_payload
+2021,Texas Southern,fcs,SWAC,West,246,-38.2,cfbd_payload
+2021,Lehigh,fcs,Patriot,,247,-39.2,cfbd_payload
+2021,Howard,fcs,MEAC,,248,-40.6,cfbd_payload
+2021,Drake,fcs,Pioneer,,249,-42.5,cfbd_payload
+2021,Georgetown,fcs,Patriot,,250,-42.8,cfbd_payload
+2021,Delaware State,fcs,MEAC,,251,-43.4,cfbd_payload
+2021,Arkansas-Pine Bluff,fcs,SWAC,West,252,-46.1,cfbd_payload
+2021,Stetson,fcs,Pioneer,,253,-47.2,cfbd_payload
+2021,Morgan State,fcs,MEAC,,254,-47.4,cfbd_payload
+2021,Long Island University,fcs,NEC,,255,-48.2,cfbd_payload
+2021,Butler,fcs,Pioneer,,256,-48.7,cfbd_payload
+2021,Bucknell,fcs,Patriot,,257,-50.1,cfbd_payload
+2021,Wagner,fcs,NEC,,258,-53.3,cfbd_payload
+2021,Presbyterian,fcs,Pioneer,,259,-56.4,cfbd_payload

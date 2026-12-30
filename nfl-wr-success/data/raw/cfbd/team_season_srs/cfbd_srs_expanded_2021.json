@@ -1,0 +1,2333 @@
+[
+  {
+    "year": 2021,
+    "team": "Georgia",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 1,
+    "rating": 25.3
+  },
+  {
+    "year": 2021,
+    "team": "Ohio State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 2,
+    "rating": 20.4
+  },
+  {
+    "year": 2021,
+    "team": "Michigan",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 3,
+    "rating": 20.3
+  },
+  {
+    "year": 2021,
+    "team": "Alabama",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 4,
+    "rating": 18.7
+  },
+  {
+    "year": 2021,
+    "team": "Cincinnati",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 5,
+    "rating": 16.5
+  },
+  {
+    "year": 2021,
+    "team": "Notre Dame",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 6,
+    "rating": 16.3
+  },
+  {
+    "year": 2021,
+    "team": "Pittsburgh",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 7,
+    "rating": 14.4
+  },
+  {
+    "year": 2021,
+    "team": "Oklahoma State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 8,
+    "rating": 14
+  },
+  {
+    "year": 2021,
+    "team": "Michigan State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 9,
+    "rating": 13.7
+  },
+  {
+    "year": 2021,
+    "team": "Oklahoma",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 10,
+    "rating": 13.4
+  },
+  {
+    "year": 2021,
+    "team": "Penn State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 11,
+    "rating": 12.9
+  },
+  {
+    "year": 2021,
+    "team": "Utah",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 11,
+    "rating": 12.9
+  },
+  {
+    "year": 2021,
+    "team": "Wisconsin",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 11,
+    "rating": 12.9
+  },
+  {
+    "year": 2021,
+    "team": "Clemson",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 14,
+    "rating": 12.7
+  },
+  {
+    "year": 2021,
+    "team": "NC State",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 15,
+    "rating": 12.3
+  },
+  {
+    "year": 2021,
+    "team": "Ole Miss",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 16,
+    "rating": 12.2
+  },
+  {
+    "year": 2021,
+    "team": "Baylor",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 17,
+    "rating": 12
+  },
+  {
+    "year": 2021,
+    "team": "Texas A&M",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 18,
+    "rating": 11.8
+  },
+  {
+    "year": 2021,
+    "team": "Iowa State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 19,
+    "rating": 11.6
+  },
+  {
+    "year": 2021,
+    "team": "Wake Forest",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 20,
+    "rating": 11.3
+  },
+  {
+    "year": 2021,
+    "team": "Boise State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 21,
+    "rating": 9.8
+  },
+  {
+    "year": 2021,
+    "team": "Arkansas",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 22,
+    "rating": 9.6
+  },
+  {
+    "year": 2021,
+    "team": "Purdue",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 22,
+    "rating": 9.6
+  },
+  {
+    "year": 2021,
+    "team": "Minnesota",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 24,
+    "rating": 9.5
+  },
+  {
+    "year": 2021,
+    "team": "Kansas State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 25,
+    "rating": 9.4
+  },
+  {
+    "year": 2021,
+    "team": "Kentucky",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 26,
+    "rating": 9.2
+  },
+  {
+    "year": 2021,
+    "team": "Western Kentucky",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 27,
+    "rating": 9.1
+  },
+  {
+    "year": 2021,
+    "team": "Iowa",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 28,
+    "rating": 8.9
+  },
+  {
+    "year": 2021,
+    "team": "Tennessee",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 29,
+    "rating": 8.7
+  },
+  {
+    "year": 2021,
+    "team": "UCLA",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 30,
+    "rating": 8.5
+  },
+  {
+    "year": 2021,
+    "team": "Nebraska",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 31,
+    "rating": 8.4
+  },
+  {
+    "year": 2021,
+    "team": "Auburn",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 32,
+    "rating": 8
+  },
+  {
+    "year": 2021,
+    "team": "Houston",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 32,
+    "rating": 8
+  },
+  {
+    "year": 2021,
+    "team": "SMU",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 34,
+    "rating": 7.4
+  },
+  {
+    "year": 2021,
+    "team": "North Dakota State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 35,
+    "rating": 7.3
+  },
+  {
+    "year": 2021,
+    "team": "Air Force",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 36,
+    "rating": 6.9
+  },
+  {
+    "year": 2021,
+    "team": "BYU",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 36,
+    "rating": 6.9
+  },
+  {
+    "year": 2021,
+    "team": "Louisville",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 38,
+    "rating": 5.6
+  },
+  {
+    "year": 2021,
+    "team": "Arizona State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 38,
+    "rating": 5.6
+  },
+  {
+    "year": 2021,
+    "team": "Mississippi State",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 38,
+    "rating": 5.6
+  },
+  {
+    "year": 2021,
+    "team": "Texas",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 41,
+    "rating": 5.4
+  },
+  {
+    "year": 2021,
+    "team": "Fresno State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 42,
+    "rating": 5.2
+  },
+  {
+    "year": 2021,
+    "team": "Miami",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 43,
+    "rating": 5.1
+  },
+  {
+    "year": 2021,
+    "team": "Oregon State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 44,
+    "rating": 5
+  },
+  {
+    "year": 2021,
+    "team": "App State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "East",
+    "ranking": 44,
+    "rating": 5
+  },
+  {
+    "year": 2021,
+    "team": "LSU",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 46,
+    "rating": 4.7
+  },
+  {
+    "year": 2021,
+    "team": "Oregon",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 47,
+    "rating": 4.6
+  },
+  {
+    "year": 2021,
+    "team": "Liberty",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 48,
+    "rating": 4.5
+  },
+  {
+    "year": 2021,
+    "team": "Nevada",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 49,
+    "rating": 4.4
+  },
+  {
+    "year": 2021,
+    "team": "Utah State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 49,
+    "rating": 4.4
+  },
+  {
+    "year": 2021,
+    "team": "Florida",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 51,
+    "rating": 4.3
+  },
+  {
+    "year": 2021,
+    "team": "Army",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 52,
+    "rating": 3.8
+  },
+  {
+    "year": 2021,
+    "team": "UTSA",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 53,
+    "rating": 3.7
+  },
+  {
+    "year": 2021,
+    "team": "San Diego State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 53,
+    "rating": 3.7
+  },
+  {
+    "year": 2021,
+    "team": "Louisiana",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "West",
+    "ranking": 55,
+    "rating": 3.6
+  },
+  {
+    "year": 2021,
+    "team": "Washington State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 56,
+    "rating": 3.3
+  },
+  {
+    "year": 2021,
+    "team": "Virginia",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 56,
+    "rating": 3.3
+  },
+  {
+    "year": 2021,
+    "team": "UAB",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 58,
+    "rating": 3.1
+  },
+  {
+    "year": 2021,
+    "team": "North Carolina",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 59,
+    "rating": 2.8
+  },
+  {
+    "year": 2021,
+    "team": "Maryland",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 60,
+    "rating": 2.7
+  },
+  {
+    "year": 2021,
+    "team": "Texas Tech",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 60,
+    "rating": 2.7
+  },
+  {
+    "year": 2021,
+    "team": "Coastal Carolina",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "East",
+    "ranking": 62,
+    "rating": 2.6
+  },
+  {
+    "year": 2021,
+    "team": "West Virginia",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 63,
+    "rating": 2.2
+  },
+  {
+    "year": 2021,
+    "team": "UCF",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 64,
+    "rating": 1.7
+  },
+  {
+    "year": 2021,
+    "team": "South Dakota State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 64,
+    "rating": 1.7
+  },
+  {
+    "year": 2021,
+    "team": "Illinois",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 66,
+    "rating": 1.6
+  },
+  {
+    "year": 2021,
+    "team": "Marshall",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 67,
+    "rating": 1.5
+  },
+  {
+    "year": 2021,
+    "team": "Florida State",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 68,
+    "rating": 0.7
+  },
+  {
+    "year": 2021,
+    "team": "South Carolina",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 69,
+    "rating": 0.6
+  },
+  {
+    "year": 2021,
+    "team": "James Madison",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 70,
+    "rating": 0.5
+  },
+  {
+    "year": 2021,
+    "team": "Toledo",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 71,
+    "rating": 0.4
+  },
+  {
+    "year": 2021,
+    "team": "Syracuse",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 72,
+    "rating": 0.2
+  },
+  {
+    "year": 2021,
+    "team": "Western Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 73,
+    "rating": 0.1
+  },
+  {
+    "year": 2021,
+    "team": "Virginia Tech",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 74,
+    "rating": 0
+  },
+  {
+    "year": 2021,
+    "team": "California",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 75,
+    "rating": -0.1
+  },
+  {
+    "year": 2021,
+    "team": "East Carolina",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 76,
+    "rating": -0.2
+  },
+  {
+    "year": 2021,
+    "team": "Boston College",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 77,
+    "rating": -0.5
+  },
+  {
+    "year": 2021,
+    "team": "Tulsa",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 78,
+    "rating": -0.7
+  },
+  {
+    "year": 2021,
+    "team": "Northern Iowa",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 79,
+    "rating": -1.2
+  },
+  {
+    "year": 2021,
+    "team": "Missouri",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 79,
+    "rating": -1.2
+  },
+  {
+    "year": 2021,
+    "team": "Central Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 81,
+    "rating": -1.4
+  },
+  {
+    "year": 2021,
+    "team": "Georgia Tech",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 81,
+    "rating": -1.4
+  },
+  {
+    "year": 2021,
+    "team": "Missouri State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 83,
+    "rating": -1.6
+  },
+  {
+    "year": 2021,
+    "team": "Sam Houston",
+    "classification": "fcs",
+    "conference": "AWC",
+    "division": null,
+    "ranking": 84,
+    "rating": -1.8
+  },
+  {
+    "year": 2021,
+    "team": "USC",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 84,
+    "rating": -1.8
+  },
+  {
+    "year": 2021,
+    "team": "Rutgers",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 86,
+    "rating": -2
+  },
+  {
+    "year": 2021,
+    "team": "Memphis",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 86,
+    "rating": -2
+  },
+  {
+    "year": 2021,
+    "team": "TCU",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 88,
+    "rating": -2.2
+  },
+  {
+    "year": 2021,
+    "team": "Miami (OH)",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 89,
+    "rating": -2.5
+  },
+  {
+    "year": 2021,
+    "team": "Incarnate Word",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 90,
+    "rating": -2.9
+  },
+  {
+    "year": 2021,
+    "team": "Washington",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 91,
+    "rating": -3
+  },
+  {
+    "year": 2021,
+    "team": "Wyoming",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 92,
+    "rating": -3.3
+  },
+  {
+    "year": 2021,
+    "team": "Georgia State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "East",
+    "ranking": 92,
+    "rating": -3.3
+  },
+  {
+    "year": 2021,
+    "team": "Middle Tennessee",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 94,
+    "rating": -3.5
+  },
+  {
+    "year": 2021,
+    "team": "Navy",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 95,
+    "rating": -3.6
+  },
+  {
+    "year": 2021,
+    "team": "Eastern Washington",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 96,
+    "rating": -4.1
+  },
+  {
+    "year": 2021,
+    "team": "Montana State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 97,
+    "rating": -4.3
+  },
+  {
+    "year": 2021,
+    "team": "Northern Illinois",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 98,
+    "rating": -4.7
+  },
+  {
+    "year": 2021,
+    "team": "Indiana",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 98,
+    "rating": -4.7
+  },
+  {
+    "year": 2021,
+    "team": "Colorado State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 98,
+    "rating": -4.7
+  },
+  {
+    "year": 2021,
+    "team": "Montana",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 101,
+    "rating": -4.8
+  },
+  {
+    "year": 2021,
+    "team": "SE Louisiana",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 102,
+    "rating": -5.2
+  },
+  {
+    "year": 2021,
+    "team": "Southern Illinois",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 103,
+    "rating": -5.4
+  },
+  {
+    "year": 2021,
+    "team": "South Dakota",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 104,
+    "rating": -5.5
+  },
+  {
+    "year": 2021,
+    "team": "Tulane",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 104,
+    "rating": -5.5
+  },
+  {
+    "year": 2021,
+    "team": "Hawai'i",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 104,
+    "rating": -5.5
+  },
+  {
+    "year": 2021,
+    "team": "Stanford",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 107,
+    "rating": -5.8
+  },
+  {
+    "year": 2021,
+    "team": "Old Dominion",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 108,
+    "rating": -6.6
+  },
+  {
+    "year": 2021,
+    "team": "North Texas",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 109,
+    "rating": -6.8
+  },
+  {
+    "year": 2021,
+    "team": "Colorado",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 110,
+    "rating": -7
+  },
+  {
+    "year": 2021,
+    "team": "Sacramento State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 111,
+    "rating": -7.4
+  },
+  {
+    "year": 2021,
+    "team": "Florida Atlantic",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 111,
+    "rating": -7.4
+  },
+  {
+    "year": 2021,
+    "team": "North Dakota",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 113,
+    "rating": -7.5
+  },
+  {
+    "year": 2021,
+    "team": "Nicholls",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 114,
+    "rating": -7.9
+  },
+  {
+    "year": 2021,
+    "team": "Eastern Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 115,
+    "rating": -8.1
+  },
+  {
+    "year": 2021,
+    "team": "Northwestern",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 116,
+    "rating": -8.2
+  },
+  {
+    "year": 2021,
+    "team": "UTEP",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 116,
+    "rating": -8.2
+  },
+  {
+    "year": 2021,
+    "team": "Stephen F. Austin",
+    "classification": "fcs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 118,
+    "rating": -8.3
+  },
+  {
+    "year": 2021,
+    "team": "Ball State",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 119,
+    "rating": -8.5
+  },
+  {
+    "year": 2021,
+    "team": "Louisiana Tech",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 120,
+    "rating": -9.1
+  },
+  {
+    "year": 2021,
+    "team": "Chattanooga",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 121,
+    "rating": -9.3
+  },
+  {
+    "year": 2021,
+    "team": "Weber State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 121,
+    "rating": -9.3
+  },
+  {
+    "year": 2021,
+    "team": "South Florida",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 123,
+    "rating": -9.4
+  },
+  {
+    "year": 2021,
+    "team": "UNLV",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 124,
+    "rating": -9.5
+  },
+  {
+    "year": 2021,
+    "team": "South Alabama",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "West",
+    "ranking": 125,
+    "rating": -9.6
+  },
+  {
+    "year": 2021,
+    "team": "Kennesaw State",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 125,
+    "rating": -9.6
+  },
+  {
+    "year": 2021,
+    "team": "Kent State",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 127,
+    "rating": -9.8
+  },
+  {
+    "year": 2021,
+    "team": "Villanova",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 128,
+    "rating": -9.9
+  },
+  {
+    "year": 2021,
+    "team": "Harvard",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 128,
+    "rating": -9.9
+  },
+  {
+    "year": 2021,
+    "team": "Troy",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "East",
+    "ranking": 130,
+    "rating": -10
+  },
+  {
+    "year": 2021,
+    "team": "San José State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 131,
+    "rating": -10.2
+  },
+  {
+    "year": 2021,
+    "team": "East Tennessee State",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 132,
+    "rating": -10.5
+  },
+  {
+    "year": 2021,
+    "team": "Dartmouth",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 133,
+    "rating": -10.9
+  },
+  {
+    "year": 2021,
+    "team": "Mercer",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 134,
+    "rating": -12.2
+  },
+  {
+    "year": 2021,
+    "team": "Austin Peay",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 134,
+    "rating": -12.2
+  },
+  {
+    "year": 2021,
+    "team": "Buffalo",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 136,
+    "rating": -12.3
+  },
+  {
+    "year": 2021,
+    "team": "UT Martin",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 136,
+    "rating": -12.3
+  },
+  {
+    "year": 2021,
+    "team": "Kansas",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 138,
+    "rating": -12.4
+  },
+  {
+    "year": 2021,
+    "team": "Arizona",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 139,
+    "rating": -13.1
+  },
+  {
+    "year": 2021,
+    "team": "UL Monroe",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "West",
+    "ranking": 140,
+    "rating": -13.2
+  },
+  {
+    "year": 2021,
+    "team": "Youngstown State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 141,
+    "rating": -13.3
+  },
+  {
+    "year": 2021,
+    "team": "Vanderbilt",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 142,
+    "rating": -13.5
+  },
+  {
+    "year": 2021,
+    "team": "Eastern Kentucky",
+    "classification": "fcs",
+    "conference": "AWC",
+    "division": null,
+    "ranking": 143,
+    "rating": -13.9
+  },
+  {
+    "year": 2021,
+    "team": "Princeton",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 144,
+    "rating": -14.1
+  },
+  {
+    "year": 2021,
+    "team": "UC Davis",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 144,
+    "rating": -14.1
+  },
+  {
+    "year": 2021,
+    "team": "Rice",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 146,
+    "rating": -14.7
+  },
+  {
+    "year": 2021,
+    "team": "Charlotte",
+    "classification": null,
+    "conference": null,
+    "division": null,
+    "ranking": 147,
+    "rating": -14.8
+  },
+  {
+    "year": 2021,
+    "team": "Duke",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 147,
+    "rating": -14.8
+  },
+  {
+    "year": 2021,
+    "team": "Charlotte",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 147,
+    "rating": -14.8
+  },
+  {
+    "year": 2021,
+    "team": "Texas State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "West",
+    "ranking": 150,
+    "rating": -15.2
+  },
+  {
+    "year": 2021,
+    "team": "McNeese",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 150,
+    "rating": -15.2
+  },
+  {
+    "year": 2021,
+    "team": "Bowling Green",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 152,
+    "rating": -15.3
+  },
+  {
+    "year": 2021,
+    "team": "Georgia Southern",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "East",
+    "ranking": 153,
+    "rating": -15.8
+  },
+  {
+    "year": 2021,
+    "team": "Ohio",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 154,
+    "rating": -16.1
+  },
+  {
+    "year": 2021,
+    "team": "Southern Miss",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 155,
+    "rating": -16.2
+  },
+  {
+    "year": 2021,
+    "team": "Arkansas State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": "West",
+    "ranking": 156,
+    "rating": -16.3
+  },
+  {
+    "year": 2021,
+    "team": "Richmond",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 157,
+    "rating": -16.6
+  },
+  {
+    "year": 2021,
+    "team": "Holy Cross",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 158,
+    "rating": -16.8
+  },
+  {
+    "year": 2021,
+    "team": "Illinois State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 159,
+    "rating": -17.2
+  },
+  {
+    "year": 2021,
+    "team": "Portland State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 160,
+    "rating": -17.5
+  },
+  {
+    "year": 2021,
+    "team": "Monmouth",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 161,
+    "rating": -17.8
+  },
+  {
+    "year": 2021,
+    "team": "Central Arkansas",
+    "classification": "fcs",
+    "conference": "AWC",
+    "division": null,
+    "ranking": 161,
+    "rating": -17.8
+  },
+  {
+    "year": 2021,
+    "team": "Furman",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 163,
+    "rating": -17.9
+  },
+  {
+    "year": 2021,
+    "team": "New Mexico",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 164,
+    "rating": -18.1
+  },
+  {
+    "year": 2021,
+    "team": "William & Mary",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 165,
+    "rating": -18.2
+  },
+  {
+    "year": 2021,
+    "team": "Elon",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 166,
+    "rating": -18.5
+  },
+  {
+    "year": 2021,
+    "team": "Southeast Missouri State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 167,
+    "rating": -18.6
+  },
+  {
+    "year": 2021,
+    "team": "Samford",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 167,
+    "rating": -18.6
+  },
+  {
+    "year": 2021,
+    "team": "Yale",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 169,
+    "rating": -19.2
+  },
+  {
+    "year": 2021,
+    "team": "Jackson State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 169,
+    "rating": -19.2
+  },
+  {
+    "year": 2021,
+    "team": "Jacksonville State",
+    "classification": "fcs",
+    "conference": "AWC",
+    "division": null,
+    "ranking": 171,
+    "rating": -19.4
+  },
+  {
+    "year": 2021,
+    "team": "New Mexico State",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 172,
+    "rating": -19.8
+  },
+  {
+    "year": 2021,
+    "team": "Murray State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 173,
+    "rating": -20.2
+  },
+  {
+    "year": 2021,
+    "team": "Florida A&M",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 174,
+    "rating": -20.3
+  },
+  {
+    "year": 2021,
+    "team": "Maine",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 175,
+    "rating": -20.5
+  },
+  {
+    "year": 2021,
+    "team": "Temple",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 176,
+    "rating": -20.9
+  },
+  {
+    "year": 2021,
+    "team": "Western Illinois",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 177,
+    "rating": -21
+  },
+  {
+    "year": 2021,
+    "team": "Indiana State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 177,
+    "rating": -21
+  },
+  {
+    "year": 2021,
+    "team": "Northern Arizona",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 179,
+    "rating": -21.2
+  },
+  {
+    "year": 2021,
+    "team": "Akron",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 179,
+    "rating": -21.2
+  },
+  {
+    "year": 2021,
+    "team": "Tarleton State",
+    "classification": "fcs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 181,
+    "rating": -21.5
+  },
+  {
+    "year": 2021,
+    "team": "UConn",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 182,
+    "rating": -21.8
+  },
+  {
+    "year": 2021,
+    "team": "Abilene Christian",
+    "classification": "fcs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 183,
+    "rating": -21.9
+  },
+  {
+    "year": 2021,
+    "team": "Delaware",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 184,
+    "rating": -22
+  },
+  {
+    "year": 2021,
+    "team": "Stony Brook",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 185,
+    "rating": -22.5
+  },
+  {
+    "year": 2021,
+    "team": "Rhode Island",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 186,
+    "rating": -22.6
+  },
+  {
+    "year": 2021,
+    "team": "VMI",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 187,
+    "rating": -22.9
+  },
+  {
+    "year": 2021,
+    "team": "Idaho",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 188,
+    "rating": -23.6
+  },
+  {
+    "year": 2021,
+    "team": "Charleston Southern",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 188,
+    "rating": -23.6
+  },
+  {
+    "year": 2021,
+    "team": "Western Carolina",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 188,
+    "rating": -23.6
+  },
+  {
+    "year": 2021,
+    "team": "Columbia",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 191,
+    "rating": -24.1
+  },
+  {
+    "year": 2021,
+    "team": "Florida International",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 192,
+    "rating": -24.7
+  },
+  {
+    "year": 2021,
+    "team": "Towson",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 193,
+    "rating": -24.9
+  },
+  {
+    "year": 2021,
+    "team": "North Alabama",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 193,
+    "rating": -24.9
+  },
+  {
+    "year": 2021,
+    "team": "Massachusetts",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 195,
+    "rating": -25.2
+  },
+  {
+    "year": 2021,
+    "team": "UAlbany",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 196,
+    "rating": -26
+  },
+  {
+    "year": 2021,
+    "team": "Northwestern State",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 197,
+    "rating": -26.6
+  },
+  {
+    "year": 2021,
+    "team": "North Carolina A&T",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 198,
+    "rating": -27.1
+  },
+  {
+    "year": 2021,
+    "team": "Northern Colorado",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 199,
+    "rating": -27.9
+  },
+  {
+    "year": 2021,
+    "team": "Davidson",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 200,
+    "rating": -28.1
+  },
+  {
+    "year": 2021,
+    "team": "Gardner-Webb",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 201,
+    "rating": -28.2
+  },
+  {
+    "year": 2021,
+    "team": "New Hampshire",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 202,
+    "rating": -28.3
+  },
+  {
+    "year": 2021,
+    "team": "Campbell",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 203,
+    "rating": -28.4
+  },
+  {
+    "year": 2021,
+    "team": "South Carolina State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 204,
+    "rating": -28.6
+  },
+  {
+    "year": 2021,
+    "team": "Southern Utah",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 205,
+    "rating": -28.9
+  },
+  {
+    "year": 2021,
+    "team": "Fordham",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 206,
+    "rating": -29.1
+  },
+  {
+    "year": 2021,
+    "team": "Tennessee State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 206,
+    "rating": -29.1
+  },
+  {
+    "year": 2021,
+    "team": "Prairie View A&M",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 208,
+    "rating": -29.2
+  },
+  {
+    "year": 2021,
+    "team": "Wofford",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 209,
+    "rating": -29.3
+  },
+  {
+    "year": 2021,
+    "team": "Pennsylvania",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 210,
+    "rating": -29.4
+  },
+  {
+    "year": 2021,
+    "team": "Sacred Heart",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 211,
+    "rating": -29.5
+  },
+  {
+    "year": 2021,
+    "team": "St. Thomas (MN)",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 211,
+    "rating": -29.5
+  },
+  {
+    "year": 2021,
+    "team": "Bryant",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 213,
+    "rating": -29.6
+  },
+  {
+    "year": 2021,
+    "team": "Norfolk State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 214,
+    "rating": -30
+  },
+  {
+    "year": 2021,
+    "team": "Alabama A&M",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 214,
+    "rating": -30
+  },
+  {
+    "year": 2021,
+    "team": "Idaho State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 216,
+    "rating": -30.2
+  },
+  {
+    "year": 2021,
+    "team": "The Citadel",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 217,
+    "rating": -30.3
+  },
+  {
+    "year": 2021,
+    "team": "Utah Tech",
+    "classification": "fcs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 218,
+    "rating": -30.5
+  },
+  {
+    "year": 2021,
+    "team": "Duquesne",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 219,
+    "rating": -30.6
+  },
+  {
+    "year": 2021,
+    "team": "Alcorn State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 220,
+    "rating": -30.7
+  },
+  {
+    "year": 2021,
+    "team": "Saint Francis",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 221,
+    "rating": -30.9
+  },
+  {
+    "year": 2021,
+    "team": "Hampton",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 222,
+    "rating": -31.1
+  },
+  {
+    "year": 2021,
+    "team": "Eastern Illinois",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 223,
+    "rating": -31.9
+  },
+  {
+    "year": 2021,
+    "team": "San Diego",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 224,
+    "rating": -32.5
+  },
+  {
+    "year": 2021,
+    "team": "Lafayette",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 225,
+    "rating": -33.4
+  },
+  {
+    "year": 2021,
+    "team": "Valparaiso",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 225,
+    "rating": -33.4
+  },
+  {
+    "year": 2021,
+    "team": "Dayton",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 227,
+    "rating": -33.6
+  },
+  {
+    "year": 2021,
+    "team": "Cornell",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 228,
+    "rating": -33.7
+  },
+  {
+    "year": 2021,
+    "team": "Morehead State",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 229,
+    "rating": -33.8
+  },
+  {
+    "year": 2021,
+    "team": "North Carolina Central",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 230,
+    "rating": -34.1
+  },
+  {
+    "year": 2021,
+    "team": "Cal Poly",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 231,
+    "rating": -34.2
+  },
+  {
+    "year": 2021,
+    "team": "Houston Christian",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 232,
+    "rating": -34.5
+  },
+  {
+    "year": 2021,
+    "team": "Tennessee Tech",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 233,
+    "rating": -35.1
+  },
+  {
+    "year": 2021,
+    "team": "Central Connecticut",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 234,
+    "rating": -35.4
+  },
+  {
+    "year": 2021,
+    "team": "Brown",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 235,
+    "rating": -35.7
+  },
+  {
+    "year": 2021,
+    "team": "Lamar",
+    "classification": "fcs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 235,
+    "rating": -35.7
+  },
+  {
+    "year": 2021,
+    "team": "Southern",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 237,
+    "rating": -35.9
+  },
+  {
+    "year": 2021,
+    "team": "Merrimack",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 237,
+    "rating": -35.9
+  },
+  {
+    "year": 2021,
+    "team": "Robert Morris",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 239,
+    "rating": -36.2
+  },
+  {
+    "year": 2021,
+    "team": "Bethune-Cookman",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 239,
+    "rating": -36.2
+  },
+  {
+    "year": 2021,
+    "team": "Colgate",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 241,
+    "rating": -36.3
+  },
+  {
+    "year": 2021,
+    "team": "Mississippi Valley State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 242,
+    "rating": -36.6
+  },
+  {
+    "year": 2021,
+    "team": "Grambling",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 243,
+    "rating": -37.6
+  },
+  {
+    "year": 2021,
+    "team": "Marist",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 244,
+    "rating": -38
+  },
+  {
+    "year": 2021,
+    "team": "Alabama State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 244,
+    "rating": -38
+  },
+  {
+    "year": 2021,
+    "team": "Texas Southern",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 246,
+    "rating": -38.2
+  },
+  {
+    "year": 2021,
+    "team": "Lehigh",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 247,
+    "rating": -39.2
+  },
+  {
+    "year": 2021,
+    "team": "Howard",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 248,
+    "rating": -40.6
+  },
+  {
+    "year": 2021,
+    "team": "Drake",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 249,
+    "rating": -42.5
+  },
+  {
+    "year": 2021,
+    "team": "Georgetown",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 250,
+    "rating": -42.8
+  },
+  {
+    "year": 2021,
+    "team": "Delaware State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 251,
+    "rating": -43.4
+  },
+  {
+    "year": 2021,
+    "team": "Arkansas-Pine Bluff",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 252,
+    "rating": -46.1
+  },
+  {
+    "year": 2021,
+    "team": "Stetson",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 253,
+    "rating": -47.2
+  },
+  {
+    "year": 2021,
+    "team": "Morgan State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 254,
+    "rating": -47.4
+  },
+  {
+    "year": 2021,
+    "team": "Long Island University",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 255,
+    "rating": -48.2
+  },
+  {
+    "year": 2021,
+    "team": "Butler",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 256,
+    "rating": -48.7
+  },
+  {
+    "year": 2021,
+    "team": "Bucknell",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 257,
+    "rating": -50.1
+  },
+  {
+    "year": 2021,
+    "team": "Wagner",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 258,
+    "rating": -53.3
+  },
+  {
+    "year": 2021,
+    "team": "Presbyterian",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 259,
+    "rating": -56.4
+  }
+]

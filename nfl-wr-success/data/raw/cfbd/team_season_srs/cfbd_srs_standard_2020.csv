@@ -1,0 +1,78 @@
+year,team,conference,division,ranking,rating,classification,classification_source
+2020,Alabama,SEC,West,1,31.0582224833045,fbs,endpoint_scope_standard_fbs
+2020,Ohio State,Big Ten,East,2,21.595129008065,fbs,endpoint_scope_standard_fbs
+2020,Oklahoma,Big 12,,3,20.1806726475008,fbs,endpoint_scope_standard_fbs
+2020,BYU,FBS Independents,,4,19.6318480224631,fbs,endpoint_scope_standard_fbs
+2020,Georgia,SEC,East,5,18.8521192451951,fbs,endpoint_scope_standard_fbs
+2020,Florida,SEC,East,6,16.2069007886935,fbs,endpoint_scope_standard_fbs
+2020,Iowa,Big Ten,West,7,15.9286736038448,fbs,endpoint_scope_standard_fbs
+2020,Texas A&M,SEC,West,8,14.2574948557961,fbs,endpoint_scope_standard_fbs
+2020,Iowa State,Big 12,,9,14.2052460686979,fbs,endpoint_scope_standard_fbs
+2020,Coastal Carolina,Sun Belt,East,10,13.8720465068665,fbs,endpoint_scope_standard_fbs
+2020,Texas,Big 12,,11,13.2779663603268,fbs,endpoint_scope_standard_fbs
+2020,Indiana,Big Ten,East,12,13.2346175522193,fbs,endpoint_scope_standard_fbs
+2020,Northwestern,Big Ten,West,13,12.2109531677404,fbs,endpoint_scope_standard_fbs
+2020,Oklahoma State,Big 12,,14,9.57416522631929,fbs,endpoint_scope_standard_fbs
+2020,Wisconsin,Big Ten,West,15,9.5036900588794,fbs,endpoint_scope_standard_fbs
+2020,Louisiana,Sun Belt,West,16,9.01024768626245,fbs,endpoint_scope_standard_fbs
+2020,San José State,Mountain West,,17,8.56003648581052,fbs,endpoint_scope_standard_fbs
+2020,App State,Sun Belt,East,18,7.97091235828848,fbs,endpoint_scope_standard_fbs
+2020,Auburn,SEC,West,19,7.93960912775621,fbs,endpoint_scope_standard_fbs
+2020,TCU,Big 12,,20,7.7470153500516,fbs,endpoint_scope_standard_fbs
+2020,Boise State,Mountain West,,21,7.66188599867004,fbs,endpoint_scope_standard_fbs
+2020,Ole Miss,SEC,West,22,6.07206740313876,fbs,endpoint_scope_standard_fbs
+2020,West Virginia,Big 12,,23,5.94838454507169,fbs,endpoint_scope_standard_fbs
+2020,Penn State,Big Ten,East,24,5.31270627110505,fbs,endpoint_scope_standard_fbs
+2020,Air Force,Mountain West,,25,4.72561499186316,fbs,endpoint_scope_standard_fbs
+2020,LSU,SEC,West,26,4.2415153837155,fbs,endpoint_scope_standard_fbs
+2020,UAB,Conference USA,West,27,4.07093515746533,fbs,endpoint_scope_standard_fbs
+2020,Troy,Sun Belt,East,28,3.98250505970007,fbs,endpoint_scope_standard_fbs
+2020,Marshall,Conference USA,East,29,3.9493394802708,fbs,endpoint_scope_standard_fbs
+2020,Kentucky,SEC,East,30,3.86821584913361,fbs,endpoint_scope_standard_fbs
+2020,Arkansas,SEC,West,31,3.31537466462314,fbs,endpoint_scope_standard_fbs
+2020,San Diego State,Mountain West,,32,2.83777126547104,fbs,endpoint_scope_standard_fbs
+2020,Army,FBS Independents,,33,2.47454008115632,fbs,endpoint_scope_standard_fbs
+2020,Nevada,Mountain West,,34,2.14172882260829,fbs,endpoint_scope_standard_fbs
+2020,Georgia State,Sun Belt,East,35,1.86553875047342,fbs,endpoint_scope_standard_fbs
+2020,Baylor,Big 12,,36,1.81899780170614,fbs,endpoint_scope_standard_fbs
+2020,Liberty,FBS Independents,,37,1.71255150821555,fbs,endpoint_scope_standard_fbs
+2020,Mississippi State,SEC,West,38,1.62245430432915,fbs,endpoint_scope_standard_fbs
+2020,Georgia Southern,Sun Belt,East,39,1.24121821897765,fbs,endpoint_scope_standard_fbs
+2020,Kansas State,Big 12,,40,0.990126399320858,fbs,endpoint_scope_standard_fbs
+2020,Nebraska,Big Ten,West,41,0.530818685690857,fbs,endpoint_scope_standard_fbs
+2020,Missouri,SEC,East,42,0.209266331900879,fbs,endpoint_scope_standard_fbs
+2020,Minnesota,Big Ten,West,43,0.110837727455757,fbs,endpoint_scope_standard_fbs
+2020,Tennessee,SEC,East,44,-0.305903277598417,fbs,endpoint_scope_standard_fbs
+2020,Maryland,Big Ten,East,45,-0.359724894460212,fbs,endpoint_scope_standard_fbs
+2020,Purdue,Big Ten,West,46,-0.375781015421765,fbs,endpoint_scope_standard_fbs
+2020,Wyoming,Mountain West,,47,-0.440916754304447,fbs,endpoint_scope_standard_fbs
+2020,Michigan,Big Ten,East,48,-0.583582259901984,fbs,endpoint_scope_standard_fbs
+2020,Texas Tech,Big 12,,49,-1.43100219829385,fbs,endpoint_scope_standard_fbs
+2020,Rutgers,Big Ten,East,50,-2.66773919082159,fbs,endpoint_scope_standard_fbs
+2020,Rice,Conference USA,West,51,-2.96405409915578,fbs,endpoint_scope_standard_fbs
+2020,Hawai'i,Mountain West,,52,-3.32889076904278,fbs,endpoint_scope_standard_fbs
+2020,UTSA,Conference USA,West,53,-3.94989595045029,fbs,endpoint_scope_standard_fbs
+2020,Michigan State,Big Ten,East,54,-4.49560597824984,fbs,endpoint_scope_standard_fbs
+2020,South Carolina,SEC,East,55,-5.35681367405963,fbs,endpoint_scope_standard_fbs
+2020,Fresno State,Mountain West,,56,-6.67384986208882,fbs,endpoint_scope_standard_fbs
+2020,Arkansas State,Sun Belt,West,57,-7.29858762453203,fbs,endpoint_scope_standard_fbs
+2020,Illinois,Big Ten,West,58,-7.36823008644087,fbs,endpoint_scope_standard_fbs
+2020,Florida Atlantic,Conference USA,East,59,-8.23556081079015,fbs,endpoint_scope_standard_fbs
+2020,Texas State,Sun Belt,West,60,-8.38761137110927,fbs,endpoint_scope_standard_fbs
+2020,South Alabama,Sun Belt,West,61,-8.51451684956795,fbs,endpoint_scope_standard_fbs
+2020,Western Kentucky,Conference USA,East,62,-10.2483000885282,fbs,endpoint_scope_standard_fbs
+2020,New Mexico,Mountain West,,63,-11.1074271047414,fbs,endpoint_scope_standard_fbs
+2020,Colorado State,Mountain West,,64,-11.278777338063,fbs,endpoint_scope_standard_fbs
+2020,Louisiana Tech,Conference USA,West,65,-11.4728091664937,fbs,endpoint_scope_standard_fbs
+2020,Middle Tennessee,Conference USA,East,66,-13.5947022766849,fbs,endpoint_scope_standard_fbs
+2020,Vanderbilt,SEC,East,67,-14.4094224483278,fbs,endpoint_scope_standard_fbs
+2020,Kansas,Big 12,,68,-14.6215941836398,fbs,endpoint_scope_standard_fbs
+2020,Charlotte,Conference USA,East,69,-14.798243131477,fbs,endpoint_scope_standard_fbs
+2020,Southern Miss,Conference USA,West,70,-14.9519859387936,fbs,endpoint_scope_standard_fbs
+2020,UTEP,Conference USA,West,71,-17.1998999203922,fbs,endpoint_scope_standard_fbs
+2020,Florida International,Conference USA,East,72,-17.8415029169469,fbs,endpoint_scope_standard_fbs
+2020,UNLV,Mountain West,,73,-19.2340201352576,fbs,endpoint_scope_standard_fbs
+2020,Utah State,Mountain West,,74,-19.2357126480363,fbs,endpoint_scope_standard_fbs
+2020,North Texas,Conference USA,West,75,-19.7938569180364,fbs,endpoint_scope_standard_fbs
+2020,UL Monroe,Sun Belt,West,76,-24.4625607162227,fbs,endpoint_scope_standard_fbs
+2020,Massachusetts,FBS Independents,,77,-26.2081129008315,fbs,endpoint_scope_standard_fbs

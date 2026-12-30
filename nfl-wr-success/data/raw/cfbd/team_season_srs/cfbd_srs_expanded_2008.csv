@@ -1,0 +1,246 @@
+year,team,classification,conference,division,ranking,rating
+2008,Florida,fbs,SEC,East,1,29.5
+2008,Oklahoma,fbs,Big 12,South,2,28.4
+2008,Texas,fbs,Big 12,South,3,25.7
+2008,USC,fbs,Pac-10,,4,25.1
+2008,Penn State,fbs,Big Ten,,5,21.5
+2008,Texas Tech,fbs,Big 12,South,6,18.2
+2008,Alabama,fbs,SEC,West,7,16.1
+2008,TCU,fbs,Mountain West,,8,15.7
+2008,Oklahoma State,fbs,Big 12,South,9,15.4
+2008,Missouri,fbs,Big 12,North,10,14.7
+2008,Ohio State,fbs,Big Ten,,11,14.5
+2008,Oregon,fbs,Pac-10,,12,13.3
+2008,Boise State,fbs,Western Athletic,,13,13.1
+2008,Iowa,fbs,Big Ten,,14,13.0
+2008,Utah,fbs,Mountain West,,14,13.0
+2008,Ole Miss,fbs,SEC,West,16,12.5
+2008,Florida State,fbs,ACC,Atlantic,17,11.7
+2008,Georgia,fbs,SEC,East,18,11.3
+2008,California,fbs,Pac-10,,19,10.8
+2008,Nebraska,fbs,Big 12,North,20,10.5
+2008,Kansas,fbs,Big 12,North,20,10.5
+2008,Arizona,fbs,Pac-10,,22,10.2
+2008,Oregon State,fbs,Pac-10,,23,10.0
+2008,North Carolina,fbs,ACC,Coastal,24,9.8
+2008,Clemson,fbs,ACC,Atlantic,25,9.1
+2008,LSU,fbs,SEC,West,26,8.1
+2008,Pittsburgh,fbs,Big East,,27,8.0
+2008,Tulsa,fbs,Conference USA,West,28,7.6
+2008,West Virginia,fbs,Big East,,29,7.2
+2008,Wake Forest,fbs,ACC,Atlantic,29,7.2
+2008,Virginia Tech,fbs,ACC,Coastal,31,7.1
+2008,Boston College,fbs,ACC,Atlantic,32,6.8
+2008,Michigan State,fbs,Big Ten,,33,6.4
+2008,Rutgers,fbs,Big East,,33,6.4
+2008,Miami,fbs,ACC,Coastal,35,6.2
+2008,South Carolina,fbs,SEC,East,36,5.9
+2008,South Florida,fbs,Big East,,37,5.6
+2008,Georgia Tech,fbs,ACC,Coastal,38,5.5
+2008,UConn,fbs,Big East,,39,5.0
+2008,BYU,fbs,Mountain West,,40,4.9
+2008,Ball State,fbs,Mid-American,West,40,4.9
+2008,Baylor,fbs,Big 12,South,42,4.8
+2008,Cincinnati,fbs,Big East,,43,4.5
+2008,Northwestern,fbs,Big Ten,,44,4.2
+2008,Vanderbilt,fbs,SEC,East,45,3.8
+2008,Houston,fbs,Conference USA,West,46,3.3
+2008,Notre Dame,fbs,FBS Independents,,47,3.2
+2008,Rice,fbs,Conference USA,West,48,2.4
+2008,Virginia,fbs,ACC,Coastal,49,2.1
+2008,Wisconsin,fbs,Big Ten,,50,1.9
+2008,Tennessee,fbs,SEC,East,50,1.9
+2008,Navy,fbs,FBS Independents,,52,1.8
+2008,NC State,fbs,ACC,Atlantic,52,1.8
+2008,Illinois,fbs,Big Ten,,52,1.8
+2008,Arizona State,fbs,Pac-10,,52,1.8
+2008,Kentucky,fbs,SEC,East,56,1.5
+2008,Troy,fbs,Sun Belt,,57,1.4
+2008,Maryland,fbs,ACC,Atlantic,58,1.1
+2008,Duke,fbs,ACC,Coastal,59,0.9
+2008,Air Force,fbs,Mountain West,,60,0.8
+2008,Stanford,fbs,Pac-10,,61,0.7
+2008,Nevada,fbs,Western Athletic,,62,0.6
+2008,East Carolina,fbs,Conference USA,East,63,0.2
+2008,Auburn,fbs,SEC,West,64,0.0
+2008,Southern Miss,fbs,Conference USA,East,65,-0.2
+2008,Minnesota,fbs,Big Ten,,66,-0.7
+2008,Purdue,fbs,Big Ten,,67,-0.8
+2008,Kansas State,fbs,Big 12,North,68,-1.3
+2008,Buffalo,fbs,Mid-American,East,69,-1.8
+2008,Colorado,fbs,Big 12,North,70,-2.0
+2008,Arkansas,fbs,SEC,West,70,-2.0
+2008,Bowling Green,fbs,Mid-American,East,72,-2.2
+2008,James Madison,fcs,CAA,South,73,-3.0
+2008,Temple,fbs,Mid-American,East,74,-3.8
+2008,Richmond,fcs,CAA,South,75,-4.0
+2008,Northern Illinois,fbs,Mid-American,West,76,-4.3
+2008,Western Michigan,fbs,Mid-American,West,77,-4.5
+2008,McNeese,fcs,Southland,,78,-4.8
+2008,New Mexico,fbs,Mountain West,,79,-4.9
+2008,UCLA,fbs,Pac-10,,80,-5.6
+2008,Hawai'i,fbs,Western Athletic,,81,-5.7
+2008,Fresno State,fbs,Western Athletic,,82,-5.8
+2008,Texas A&M,fbs,Big 12,South,83,-5.9
+2008,Michigan,fbs,Big Ten,,84,-6.1
+2008,Central Michigan,fbs,Mid-American,West,85,-6.4
+2008,UTEP,fbs,Conference USA,West,86,-6.6
+2008,App State,fcs,Southern,,87,-6.7
+2008,Colorado State,fbs,Mountain West,,87,-6.7
+2008,Montana,fcs,Big Sky,,89,-6.8
+2008,Iowa State,fbs,Big 12,North,90,-7.0
+2008,Akron,fbs,Mid-American,East,90,-7.0
+2008,Louisiana,fbs,Sun Belt,,92,-7.2
+2008,Louisiana Tech,fbs,Western Athletic,,92,-7.2
+2008,Louisville,fbs,Big East,,94,-7.3
+2008,Memphis,fbs,Conference USA,East,95,-7.9
+2008,Arkansas State,fbs,Sun Belt,,96,-8.1
+2008,Mississippi State,fbs,SEC,West,97,-8.2
+2008,Florida Atlantic,fbs,Sun Belt,,98,-8.3
+2008,Wofford,fcs,Southern,,99,-8.5
+2008,Villanova,fcs,CAA,South,100,-8.6
+2008,Weber State,fcs,Big Sky,,101,-8.9
+2008,UNLV,fbs,Mountain West,,102,-9.1
+2008,Florida International,fbs,Sun Belt,,102,-9.1
+2008,William & Mary,fcs,CAA,South,104,-9.2
+2008,New Hampshire,fcs,CAA,North,105,-9.3
+2008,Marshall,fbs,Conference USA,East,105,-9.3
+2008,Sam Houston,fcs,Southland,,107,-9.5
+2008,Ohio,fbs,Mid-American,East,108,-9.7
+2008,San José State,fbs,Western Athletic,,109,-10.4
+2008,UCF,fbs,Conference USA,East,109,-10.4
+2008,Cal Poly,fcs,Great West,,111,-10.6
+2008,Middle Tennessee,fbs,Sun Belt,,112,-10.8
+2008,Syracuse,fbs,Big East,,113,-10.9
+2008,Utah State,fbs,Western Athletic,,114,-11.7
+2008,Northern Iowa,fcs,MVFC,,115,-11.9
+2008,Indiana,fbs,Big Ten,,116,-12.0
+2008,UAB,fbs,Conference USA,East,117,-12.3
+2008,Kent State,fbs,Mid-American,East,118,-13.5
+2008,Washington,fbs,Pac-10,,119,-13.6
+2008,Toledo,fbs,Mid-American,West,120,-13.7
+2008,Army,fbs,FBS Independents,,120,-13.7
+2008,Wyoming,fbs,Mountain West,,122,-14.5
+2008,UL Monroe,fbs,Sun Belt,,123,-14.6
+2008,Eastern Washington,fcs,Big Sky,,124,-15.3
+2008,Samford,fcs,Southern,,125,-15.8
+2008,Eastern Michigan,fbs,Mid-American,West,125,-15.8
+2008,South Dakota State,fcs,MVFC,,127,-15.9
+2008,Washington State,fbs,Pac-10,,128,-16.0
+2008,Massachusetts,fcs,CAA,North,128,-16.0
+2008,San Diego State,fbs,Mountain West,,130,-16.4
+2008,Southern Illinois,fcs,MVFC,,130,-16.4
+2008,North Dakota State,fcs,MVFC,,130,-16.4
+2008,SMU,fbs,Conference USA,West,133,-16.8
+2008,Elon,fcs,Southern,,134,-16.9
+2008,Liberty,fcs,Big South,,134,-16.9
+2008,Western Kentucky,fbs,FBS Independents,,134,-16.9
+2008,Georgia Southern,fcs,Southern,,137,-17.2
+2008,New Mexico State,fbs,Western Athletic,,138,-17.3
+2008,Tulane,fbs,Conference USA,West,139,-18.0
+2008,Harvard,fcs,Ivy,,140,-18.2
+2008,Furman,fcs,Southern,,141,-18.7
+2008,Holy Cross,fcs,Patriot,,142,-19.0
+2008,Maine,fcs,CAA,North,143,-19.1
+2008,Miami (OH),fbs,Mid-American,East,144,-19.4
+2008,Northern Arizona,fcs,Big Sky,,145,-20.5
+2008,Delaware,fcs,CAA,South,146,-20.6
+2008,Central Arkansas,fcs,Southland,,147,-20.7
+2008,Brown,fcs,Ivy,,148,-20.9
+2008,Western Illinois,fcs,MVFC,,149,-21.0
+2008,Jacksonville State,fcs,OVC,,150,-21.3
+2008,Yale,fcs,Ivy,,151,-22.1
+2008,South Carolina State,fcs,MEAC,,151,-22.1
+2008,Lafayette,fcs,Patriot,,151,-22.1
+2008,Hofstra,fcs,CAA,North,154,-22.4
+2008,The Citadel,fcs,Southern,,155,-23.2
+2008,Pennsylvania,fcs,Ivy,,156,-23.9
+2008,Lehigh,fcs,Patriot,,156,-23.9
+2008,Sacramento State,fcs,Big Sky,,158,-24.2
+2008,Montana State,fcs,Big Sky,,159,-24.4
+2008,UC Davis,fcs,Great West,,160,-24.6
+2008,Northeastern,fcs,CAA,North,161,-24.9
+2008,UT Martin,fcs,OVC,,162,-25.0
+2008,Idaho,fbs,Western Athletic,,163,-25.6
+2008,North Texas,fbs,Sun Belt,,164,-26.0
+2008,UAlbany,fcs,NEC,,164,-26.0
+2008,Colgate,fcs,Patriot,,164,-26.0
+2008,Florida A&M,fcs,MEAC,,167,-26.1
+2008,Texas State,fcs,Southland,,168,-26.4
+2008,Gardner-Webb,fcs,Big South,,169,-26.5
+2008,Tennessee State,fcs,OVC,,170,-27.2
+2008,Grambling,fcs,SWAC,West,171,-27.5
+2008,Nicholls,fcs,Southland,,172,-27.9
+2008,Charleston Southern,fcs,Big South,,173,-28.0
+2008,Eastern Kentucky,fcs,OVC,,173,-28.0
+2008,Portland State,fcs,Big Sky,,175,-28.3
+2008,Rhode Island,fcs,CAA,North,176,-28.5
+2008,Southern Utah,fcs,Great West,,177,-28.6
+2008,VMI,fcs,Big South,,178,-28.7
+2008,Illinois State,fcs,MVFC,,179,-28.9
+2008,Northwestern State,fcs,Southland,,180,-29.1
+2008,Northern Colorado,fcs,Big Sky,,180,-29.1
+2008,Eastern Illinois,fcs,OVC,,182,-29.2
+2008,Coastal Carolina,fcs,Big South,,183,-29.4
+2008,Stony Brook,fcs,Big South,,184,-29.6
+2008,Youngstown State,fcs,MVFC,,185,-29.7
+2008,Monmouth,fcs,NEC,,186,-29.9
+2008,SE Louisiana,fcs,Southland,,187,-30.1
+2008,Princeton,fcs,Ivy,,188,-30.2
+2008,Jacksonville,fcs,Pioneer,,189,-30.3
+2008,San Diego,fcs,Pioneer,,190,-30.4
+2008,South Dakota,fcs,Great West,,191,-30.7
+2008,Fordham,fcs,Patriot,,192,-30.9
+2008,Missouri State,fcs,MVFC,,193,-31.1
+2008,Western Carolina,fcs,Southern,,194,-31.4
+2008,Towson,fcs,CAA,South,195,-31.5
+2008,Central Connecticut,fcs,NEC,,195,-31.5
+2008,Bethune-Cookman,fcs,MEAC,,197,-31.8
+2008,Prairie View A&M,fcs,SWAC,West,198,-32.0
+2008,North Dakota,fcs,Great West,,199,-33.1
+2008,Stephen F. Austin,fcs,Southland,,199,-33.1
+2008,Dayton,fcs,Pioneer,,201,-33.3
+2008,Morgan State,fcs,MEAC,,201,-33.3
+2008,Norfolk State,fcs,MEAC,,203,-33.6
+2008,Hampton,fcs,MEAC,,204,-34.2
+2008,Cornell,fcs,Ivy,,205,-34.3
+2008,Delaware State,fcs,MEAC,,206,-34.5
+2008,Columbia,fcs,Ivy,,207,-35.1
+2008,Southern,fcs,SWAC,West,208,-36.0
+2008,Idaho State,fcs,Big Sky,,209,-36.2
+2008,Presbyterian,fcs,Big South,,210,-37.2
+2008,Southeast Missouri State,fcs,OVC,,211,-37.3
+2008,Sacred Heart,fcs,NEC,,212,-37.5
+2008,Chattanooga,fcs,Southern,,213,-37.6
+2008,Bucknell,fcs,Patriot,,214,-38.3
+2008,Austin Peay,fcs,OVC,,214,-38.3
+2008,Robert Morris,fcs,NEC,,216,-39.1
+2008,Murray State,fcs,OVC,,217,-39.5
+2008,Bryant,fcs,NEC,,218,-39.7
+2008,Jackson State,fcs,SWAC,East,219,-39.9
+2008,Morehead State,fcs,Pioneer,,220,-43.0
+2008,Duquesne,fcs,NEC,,221,-43.3
+2008,Georgetown,fcs,Patriot,,222,-43.4
+2008,Dartmouth,fcs,Ivy,,223,-43.5
+2008,Butler,fcs,Pioneer,,224,-43.8
+2008,Winston-Salem State,fcs,FCS Independents,,225,-43.9
+2008,Marist,fcs,FCS Independents,,226,-44.0
+2008,Alabama A&M,fcs,SWAC,East,226,-44.0
+2008,North Carolina Central,fcs,FCS Independents,,228,-44.5
+2008,Tennessee Tech,fcs,OVC,,228,-44.5
+2008,Alabama State,fcs,SWAC,East,230,-45.4
+2008,Davidson,fcs,Pioneer,,231,-45.6
+2008,Drake,fcs,Pioneer,,232,-45.7
+2008,Howard,fcs,MEAC,,233,-46.1
+2008,Arkansas-Pine Bluff,fcs,SWAC,West,234,-46.7
+2008,Indiana State,fcs,MVFC,,235,-47.1
+2008,North Carolina A&T,fcs,MEAC,,236,-48.9
+2008,Alcorn State,fcs,SWAC,East,237,-49.4
+2008,Wagner,fcs,NEC,,238,-50.9
+2008,Savannah State,fcs,FCS Independents,,238,-50.9
+2008,Saint Francis,fcs,NEC,,240,-56.7
+2008,Iona,fcs,FCS Independents,,241,-56.9
+2008,Valparaiso,fcs,Pioneer,,242,-58.2
+2008,Texas Southern,fcs,SWAC,West,243,-58.3
+2008,Mississippi Valley State,fcs,SWAC,East,244,-59.6
+2008,Campbell,fcs,Pioneer,,245,-69.3

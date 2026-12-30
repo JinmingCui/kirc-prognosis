@@ -1,0 +1,50 @@
+draft_season,draft_pick,player_name,pfr_player_id,missing_feature_count,missing_features
+2010,22,Demaryius Thomas,ThomDe03,5,bench_press;vertical_jump;broad_jump;three_cone;shuttle
+2010,24,Dez Bryant,BryaDe01,5,bench_press;vertical_jump;broad_jump;three_cone;shuttle
+2010,36,Dexter McCluster,McClDe00,1,three_cone
+2010,39,Arrelious Benn,BennAr00,2,three_cone;shuttle
+2010,78,Brandon LaFell,LaFeBr00,1,bench_press
+2010,84,Jordan Shipley,ShipJo00,2,three_cone;shuttle
+2010,87,Eric Decker,DeckEr00,4,vertical_jump;broad_jump;three_cone;shuttle
+2010,99,Mardy Gilyard,GilyMa00,1,bench_press
+2010,159,Riley Cooper,CoopRi00,3,bench_press;three_cone;shuttle
+2010,165,Kerry Meier,MeieKe00,1,three_cone
+2015,4,Amari Cooper,CoopAm00,1,bench_press
+2015,14,DeVante Parker,ParkDe01,2,three_cone;shuttle
+2015,20,Nelson Agholor,AghoNe00,4,vertical_jump;broad_jump;three_cone;shuttle
+2015,26,Breshad Perriman,PerrBr02,6,forty_yard_dash;bench_press;vertical_jump;broad_jump;three_cone;shuttle
+2015,37,Devin Smith,SmitDe04,1,three_cone
+2015,41,Devin Funchess,FuncDe00,2,three_cone;shuttle
+2015,69,Tyler Lockett,LockTy00,1,bench_press
+2015,70,Jaelen Strong,StroJa01,3,bench_press;three_cone;shuttle
+2015,94,Ty Montgomery,MontTy01,1,bench_press
+2015,123,Vince Mayle,MaylVi00,1,bench_press
+2015,132,DeAndre Smelter,SmelDe00,5,bench_press;vertical_jump;broad_jump;three_cone;shuttle
+2015,146,Stefon Diggs,DiggSt00,1,bench_press
+2015,159,JJ Nelson,NelsJJ00,1,bench_press
+2015,175,Keith Mumphery,MumpKe00,1,bench_press
+2020,12,Henry Ruggs III,RuggHe00,3,bench_press;three_cone;shuttle
+2020,15,Jerry Jeudy,JeudJe00,2,bench_press;three_cone
+2020,17,CeeDee Lamb,LambCe00,2,three_cone;shuttle
+2020,22,Justin Jefferson,JeffJu00,3,bench_press;three_cone;shuttle
+2020,25,Brandon Aiyuk,AiyuBr00,2,three_cone;shuttle
+2020,33,Tee Higgins,HiggTe00,6,forty_yard_dash;bench_press;vertical_jump;broad_jump;three_cone;shuttle
+2020,42,Laviska Shenault Jr.,ShenLa00,4,vertical_jump;broad_jump;three_cone;shuttle
+2020,46,KJ Hamler,HamlKJ00,5,forty_yard_dash;vertical_jump;broad_jump;three_cone;shuttle
+2020,49,Chase Claypool,ClayCh01,2,three_cone;shuttle
+2020,57,Van Jefferson,JeffVa00,6,forty_yard_dash;bench_press;vertical_jump;broad_jump;three_cone;shuttle
+2020,80,Lynn Bowden Jr.,BowdLy00,5,forty_yard_dash;vertical_jump;broad_jump;three_cone;shuttle
+2020,81,Bryan Edwards,EdwaBr01,6,forty_yard_dash;bench_press;vertical_jump;broad_jump;three_cone;shuttle
+2020,92,Devin Duvernay,DuveDe00,1,bench_press
+2020,151,Joe Reed,ReedJo03,2,three_cone;shuttle
+2020,161,Tyler Johnson,JohnTy00,6,forty_yard_dash;bench_press;vertical_jump;broad_jump;three_cone;shuttle
+2020,165,Collin Johnson,JohnCo01,5,forty_yard_dash;vertical_jump;broad_jump;three_cone;shuttle
+2020,168,John Hightower,HighJo00,1,bench_press
+2020,171,Isaiah Coulter,CoulIs00,1,bench_press
+2020,173,Darnell Mooney,MoonDa00,2,three_cone;shuttle
+2020,187,Donovan Peoples-Jones,PeopDo00,3,bench_press;three_cone;shuttle
+2020,200,Quez Watkins,WatkQu00,1,bench_press
+2020,201,James Proche,ProcJa00,2,forty_yard_dash;broad_jump
+2020,217,Jauan Jennings,JennJa00,3,bench_press;three_cone;shuttle
+2020,220,K.J. Hill,HillKJ00,2,three_cone;shuttle
+2020,252,Tyrie Cleveland,ClevTy00,2,three_cone;shuttle

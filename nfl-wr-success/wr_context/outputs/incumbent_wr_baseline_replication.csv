@@ -1,0 +1,17 @@
+model,metric,difference,passed
+draft_only,roc_auc,0.0,True
+draft_only,average_precision,0.0,True
+draft_only,accuracy,0.0,True
+draft_only,balanced_accuracy,0.0,True
+draft_only,precision,0.0,True
+draft_only,recall,5.551115123125783e-17,True
+draft_only,f1,5.551115123125783e-17,True
+draft_only,brier,5.551115123125783e-17,True
+height_agility,roc_auc,0.0,True
+height_agility,average_precision,0.0,True
+height_agility,accuracy,0.0,True
+height_agility,balanced_accuracy,0.0,True
+height_agility,precision,0.0,True
+height_agility,recall,5.551115123125783e-17,True
+height_agility,f1,0.0,True
+height_agility,brier,2.7755575615628914e-17,True

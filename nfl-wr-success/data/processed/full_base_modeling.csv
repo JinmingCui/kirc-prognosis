@@ -1,0 +1,542 @@
+draft_season,draft_round,draft_pick,draft_team,player_name,college,gsis_id,pfr_player_id,combine_match_status,combine_position,time_split,draft_pick,age_at_draft,combine_height_inches,combine_weight,forty_yard_dash,bench_press,vertical_jump,broad_jump,three_cone,shuttle,success_500
+2005,1,3,CLE,Braylon Edwards,Michigan,00-0023438,EdwaBr00,matched_pfr_id,WR,train,3,22.0,75.0,211.0,4.45,,,,,,1
+2005,1,7,MIN,Troy Williamson,South Carolina,00-0023442,WillTr01,matched_pfr_id,WR,train,7,22.0,73.0,203.0,4.32,,,,6.99,,0
+2005,1,10,DET,Mike Williams,USC,00-0023452,WillMi03,matched_pfr_id,WR,train,10,21.0,77.0,229.0,4.56,,36.5,,,,0
+2005,1,21,JAX,Matt Jones,Arkansas,00-0023456,JoneMa00,matched_pfr_id,TE,train,21,22.0,78.0,242.0,4.37,,39.5,129.0,,,1
+2005,1,22,BAL,Mark Clayton,Oklahoma,00-0023457,ClayMa01,matched_pfr_id,WR,train,22,23.0,70.0,193.0,4.41,,36.5,118.0,6.95,4.07,1
+2005,1,27,ATL,Roddy White,Ala-Birmingham,00-0023462,WhitRo00,matched_pfr_id,WR,train,27,23.0,73.0,207.0,4.46,,,,,,1
+2005,2,35,PHI,Reggie Brown,Georgia,00-0023470,BrowRe01,matched_pfr_id,WR,train,35,24.0,74.0,196.0,4.45,,41.5,128.0,6.99,3.94,1
+2005,2,39,CHI,Mark Bradley,Oklahoma,00-0023474,BradMa00,matched_pfr_id,WR,train,39,23.0,73.0,201.0,4.37,,39.5,128.0,6.96,3.98,0
+2005,2,55,BUF,Roscoe Parrish,Miami (FL),00-0023490,ParrRo00,matched_pfr_id,WR,train,55,23.0,70.0,168.0,4.37,,,,,,0
+2005,2,58,GNB,Terrence Murphy,Texas A&M,00-0023493,MurpTe00,matched_pfr_id,WR,train,58,22.0,73.0,202.0,4.39,,,,,,0
+2005,2,61,SDG,Vincent Jackson,Northern Colorado,00-0023496,JackVi00,matched_pfr_id,WR,train,61,22.0,77.0,241.0,4.46,,39.0,,,,1
+2005,3,68,TEN,Courtney Roby,Indiana,00-0023503,RobyCo00,matched_pfr_id,WR,train,68,22.0,72.0,189.0,4.41,,36.5,126.0,6.6,3.94,0
+2005,3,83,CIN,Chris Henry,West Virginia,00-0023518,HenrCh00,matched_pfr_id,WR,train,83,22.0,76.0,197.0,4.5,,,,,,1
+2005,3,96,TEN,Brandon Jones,Oklahoma,00-0023531,JoneBr02,matched_pfr_id,WR,train,96,23.0,73.0,210.0,4.42,,37.0,114.0,7.03,4.08,0
+2005,4,114,HOU,Jerome Mathis,Hampton,00-0023549,MathJe00,matched_pfr_id,WR,train,114,22.0,71.0,181.0,4.28,,35.5,123.0,,,0
+2005,4,116,KAN,Craphonso Thorpe,Florida St.,00-0023551,ThorCr00,matched_pfr_id,WR,train,116,22.0,73.0,188.0,4.38,,,,,,0
+2005,4,118,NOR,Chase Lyman,California,,,matched_cfb_id,WR,train,118,,75.0,217.0,4.5,,,,,,0
+2005,4,131,PIT,Fred Gibson,Georgia,,,matched_cfb_id,WR,train,131,,76.0,196.0,4.55,,38.5,126.0,7.03,4.1,0
+2005,5,140,CHI,Airese Currie,Clemson,00-0023574,CurrAi00,matched_pfr_id,WR,train,140,22.0,70.0,186.0,4.49,,38.0,125.0,7.05,4.07,0
+2005,5,174,SFO,Rasheed Marshall,West Virginia,00-0023607,MarsRa00,matched_pfr_id,WR,train,174,24.0,72.0,185.0,4.51,,38.0,121.0,6.81,3.95,0
+2005,6,185,JAX,Chad Owens,Hawaii,00-0023618,OwenCh00,matched_pfr_id,WR,train,185,23.0,67.0,183.0,4.62,,37.0,116.0,6.7,3.94,0
+2005,6,190,CIN,Tab Perry,UCLA,00-0023623,PerrTa00,matched_pfr_id,WR,train,190,23.0,74.0,229.0,4.46,,34.0,116.0,7.0,,0
+2005,6,192,STL,Dante Ridgeway,Ball St.,00-0023625,RidgDa00,matched_manual_alias,WR,train,192,21.0,71.0,212.0,4.57,,33.0,117.0,7.25,4.39,0
+2005,6,195,GNB,Craig Bragg,UCLA,,,matched_cfb_id,WR,train,195,,73.0,196.0,4.46,,36.0,,,,0
+2005,7,225,TAM,Paris Warren,Utah,00-0023657,WarrPa00,matched_pfr_id,WR,train,225,23.0,72.0,219.0,4.71,,31.5,,,,0
+2005,7,226,ARI,LeRon McCoy,Indiana (PA),00-0023658,McCoLe00,matched_pfr_id,WR,train,226,23.0,73.0,211.0,4.4,,37.0,120.0,7.19,4.21,0
+2005,7,253,TAM,J.R. Russell,Louisville,,,matched_manual_alias,WR,train,253,,75.0,206.0,4.56,,34.5,,,,0
+2006,1,25,PIT,Santonio Holmes,Ohio St.,00-0024240,HolmSa00,matched_pfr_id,WR,train,25,22.0,71.0,188.0,4.35,,,,,,1
+2006,2,36,NWE,Chad Jackson,Florida,00-0024251,JackCh00,matched_pfr_id,WR,train,36,21.0,73.0,213.0,4.32,,38.5,122.0,6.73,3.97,0
+2006,2,44,NYG,Sinorice Moss,Miami (FL),00-0024259,MossSi00,matched_pfr_id,WR,train,44,22.0,68.0,185.0,4.38,,,,,,0
+2006,2,52,GNB,Greg Jennings,Western Michigan,00-0024267,JennGr00,matched_pfr_id,WR,train,52,22.0,71.0,197.0,4.42,,36.5,117.0,6.68,4.16,1
+2006,3,78,CLE,Travis Wilson,Oklahoma,00-0024293,WilsTr00,matched_pfr_id,WR,train,78,22.0,74.0,214.0,4.47,,36.5,120.0,6.7,3.99,0
+2006,3,82,MIA,Derek Hagan,Arizona St.,00-0024297,HagaDe00,matched_pfr_id,WR,train,82,21.0,74.0,208.0,4.45,,36.0,124.0,,4.07,0
+2006,3,84,SFO,Brandon Williams,Wisconsin,00-0024299,WillBr01,matched_pfr_id,WR,train,84,22.0,69.0,179.0,4.48,,34.5,115.0,6.87,4.07,0
+2006,3,90,TAM,Maurice Stovall,Notre Dame,00-0024305,StovMa00,matched_pfr_id,WR,train,90,21.0,76.0,217.0,4.57,,35.0,122.0,6.81,4.14,0
+2006,3,95,PIT,Willie Reid,Florida St.,00-0024310,ReidWi00,matched_pfr_id,WR,train,95,23.0,70.0,188.0,4.34,,37.5,117.0,7.06,4.26,0
+2006,4,100,SFO,Michael Robinson,Penn St.,00-0024315,RobiMi00,matched_pfr_id,WR,train,100,23.0,73.0,227.0,4.57,,,,,,0
+2006,4,104,GNB,Cory Rodgers,TCU,,,matched_cfb_id,WR,train,104,,72.0,188.0,4.58,,33.5,110.0,7.37,4.19,0
+2006,4,109,PHI,Jason Avant,Michigan,00-0024324,AvanJa00,matched_pfr_id,WR,train,109,23.0,72.0,212.0,4.62,20.0,37.0,118.0,,,0
+2006,4,111,BAL,Demetrius Williams,Oregon,00-0024326,WillDe03,matched_pfr_id,WR,train,111,23.0,74.0,197.0,4.52,,38.0,127.0,6.84,4.08,0
+2006,4,119,DEN,Brandon Marshall,Central Florida,00-0024334,MarsBr00,matched_pfr_id,WR,train,119,22.0,76.0,229.0,4.52,,37.0,120.0,,,1
+2006,4,125,DAL,Skyler Green,LSU,00-0024340,GreeSk20,matched_pfr_id,WR,train,125,21.0,69.0,192.0,4.53,,34.0,118.0,,,0
+2006,5,144,STL,Marques Hagans,Virginia,00-0024358,HagaMa00,matched_pfr_id,RB,train,144,23.0,69.0,202.0,4.67,,35.0,114.0,7.03,4.38,0
+2006,6,171,NOR,Mike Hass,Oregon St.,00-0024385,HassMi00,matched_pfr_id,WR,train,171,23.0,73.0,208.0,4.59,,32.0,116.0,6.97,4.14,0
+2006,6,172,TEN,Jonathan Orr,Wisconsin,,,matched_cfb_id,WR,train,172,,74.0,198.0,4.44,,35.5,119.0,7.31,4.16,0
+2006,6,175,SFO,Delanie Walker,Central Missouri,00-0024389,WalkHu00,matched_pfr_id,WR,train,175,22.0,73.0,240.0,4.49,,36.5,118.0,,,0
+2006,6,184,ATL,Adam Jennings,Fresno St.,00-0024398,JennAd00,matched_pfr_id,WR,train,184,23.0,69.0,181.0,4.44,,37.5,118.0,6.88,4.12,0
+2006,6,190,KAN,Jeff Webb,San Diego St.,00-0024404,WebbJe00,matched_pfr_id,WR,train,190,24.0,74.0,211.0,4.4,,37.0,126.0,6.81,4.08,0
+2006,7,218,ARI,Todd Watkins,BYU,00-0024432,WatkTo20,matched_pfr_id,WR,train,218,23.0,74.0,202.0,4.4,15.0,36.0,118.0,7.13,4.24,0
+2006,7,233,MIA,Devin Aromashodu,Auburn,00-0024447,AromDe00,matched_pfr_id,WR,train,233,22.0,74.0,201.0,4.35,,39.0,120.0,7.04,4.16,0
+2006,7,249,SEA,Ben Obomanu,Auburn,00-0024463,ObomBe00,matched_pfr_id,WR,train,249,22.0,73.0,205.0,4.45,,38.0,116.0,7.17,4.21,0
+2006,7,251,HOU,David Anderson,Colorado St.,00-0024465,AndeDa01,matched_pfr_id,WR,train,251,23.0,70.0,192.0,4.57,,34.0,116.0,6.88,4.2,0
+2006,7,252,NOR,Marques Colston,Hofstra,00-0024466,ColsMa00,matched_pfr_id,WR,train,252,23.0,77.0,224.0,4.5,16.0,37.0,123.0,6.94,4.43,1
+2007,1,2,DET,Calvin Johnson,Georgia Tech,00-0025389,JohnCa00,matched_pfr_id,WR,train,2,21.0,77.0,239.0,4.35,,,,,,1
+2007,1,9,MIA,Ted Ginn Jr.,Ohio St.,00-0025396,GinnTe00,matched_pfr_id,WR,train,9,22.0,71.0,178.0,4.38,,,,,,1
+2007,1,23,KAN,Dwayne Bowe,LSU,00-0025410,BoweDw00,matched_pfr_id,WR,train,23,22.0,74.0,221.0,4.51,,33.0,125.0,6.81,4.35,1
+2007,1,27,NOR,Robert Meachem,Tennessee,00-0025414,MeacRo00,matched_pfr_id,WR,train,27,22.0,74.0,214.0,4.39,,37.5,121.0,6.97,4.31,1
+2007,1,32,IND,Anthony Gonzalez,Ohio St.,00-0025419,GonzAn00,matched_pfr_id,WR,train,32,22.0,72.0,193.0,4.44,,38.0,123.0,6.54,4.08,1
+2007,2,44,MIN,Sidney Rice,South Carolina,00-0025431,RiceSi01,matched_pfr_id,WR,train,44,21.0,75.0,200.0,4.51,,39.5,119.0,7.09,4.34,1
+2007,2,45,CAR,Dwayne Jarrett,USC,00-0025432,JarrDw00,matched_pfr_id,WR,train,45,20.0,76.0,219.0,4.62,,,,,,0
+2007,2,51,NYG,Steve Smith,USC,00-0025438,SmitSt02,matched_pfr_id,WR,train,51,22.0,72.0,197.0,4.44,,38.0,120.0,6.68,4.19,1
+2007,3,73,HOU,Jacoby Jones,Lane,00-0025460,JoneJa03,matched_pfr_id,WR,train,73,23.0,75.0,210.0,4.5,,34.0,129.0,7.03,4.31,0
+2007,3,74,BAL,Yamon Figurs,Kansas St.,00-0025461,FiguYa00,matched_pfr_id,WR,train,74,24.0,71.0,174.0,4.3,,,123.0,6.85,4.21,0
+2007,3,75,ATL,Laurent Robinson,Illinois St.,00-0025462,RobiLa01,matched_pfr_id,WR,train,75,22.0,74.0,199.0,4.38,19.0,39.0,127.0,6.83,4.28,0
+2007,3,76,SFO,Jason Hill,Washington St.,00-0025463,HillJa00,matched_pfr_id,WR,train,76,22.0,72.0,204.0,4.32,,37.0,123.0,7.02,4.22,0
+2007,3,78,GNB,James Jones,San Jose St.,00-0025465,JoneJa04,matched_pfr_id,WR,train,78,23.0,73.0,207.0,4.54,22.0,34.0,119.0,7.06,4.2,1
+2007,3,79,JAX,Mike Sims-Walker,Central Florida,00-0025466,WalkMi01,matched_pfr_id,WR,train,79,22.0,74.0,209.0,4.35,18.0,36.5,121.0,6.92,4.39,1
+2007,3,80,TEN,Paul Williams,Fresno St.,00-0025467,WillPa00,matched_pfr_id,WR,train,80,23.0,73.0,205.0,4.45,,38.5,125.0,7.03,4.24,0
+2007,3,99,OAK,Johnnie Lee Higgins,Texas-El Paso,00-0025486,HiggJo00,matched_pfr_id,WR,train,99,23.0,71.0,186.0,4.48,,36.5,122.0,6.62,4.32,0
+2007,4,118,CAR,Ryne Robinson,Miami (OH),00-0025505,RobiRy00,matched_pfr_id,WR,train,118,22.0,69.0,179.0,4.47,,35.0,123.0,6.71,4.21,0
+2007,4,128,TEN,Chris Davis,Florida St.,00-0025515,DaviCh02,matched_pfr_id,WR,train,128,23.0,70.0,181.0,4.5,,35.5,115.0,6.66,4.14,0
+2007,5,142,ARI,Steve Breaston,Michigan,00-0025529,BreaSt00,matched_pfr_id,WR,train,142,24.0,72.0,193.0,4.46,,33.0,124.0,6.9,4.29,1
+2007,5,146,MIN,Aundrae Allison,East Carolina,00-0025533,AlliAu00,matched_pfr_id,WR,train,146,21.0,72.0,198.0,4.39,,37.0,127.0,,,0
+2007,5,157,GNB,David Clowney,Virginia Tech,00-0025544,ClowDa00,matched_pfr_id,WR,train,157,22.0,72.0,188.0,4.36,,32.5,123.0,7.0,4.15,0
+2007,5,172,SDG,Legedu Naanee,Boise St.,00-0025559,NaanLe00,matched_pfr_id,WR,train,172,23.0,74.0,225.0,4.41,19.0,40.0,119.0,,,0
+2007,6,188,TEN,Joel Filani,Texas Tech,,,matched_cfb_id,WR,train,188,,74.0,211.0,4.57,17.0,32.5,117.0,,,0
+2007,6,197,SEA,Courtney Taylor,Auburn,00-0025584,TaylCo00,matched_pfr_id,WR,train,197,23.0,74.0,204.0,4.5,,36.0,122.0,7.22,4.28,0
+2007,6,210,SEA,Jordan Kent,Oregon,00-0025597,KentJo20,matched_pfr_id,WR,train,210,23.0,76.0,217.0,4.49,,,,,,0
+2007,7,227,PIT,Dallas Baker,Florida,00-0025614,BakeDa01,matched_pfr_id,WR,train,227,24.0,75.0,208.0,4.53,,36.0,129.0,6.69,4.19,0
+2007,7,233,MIN,Chandler Williams,Florida International,,,matched_cfb_id,WR,train,233,,71.0,184.0,4.42,,32.5,123.0,6.99,4.29,0
+2007,7,234,CLE,Syndric Steptoe,Arizona,00-0025621,StepSy20,matched_pfr_id,WR,train,234,22.0,69.0,194.0,4.59,17.0,33.0,,,,0
+2007,7,235,NYJ,Chansi Stuckey,Clemson,00-0025622,StucCh20,matched_pfr_id,WR,train,235,23.0,71.0,197.0,4.56,,35.0,120.0,6.91,4.14,0
+2007,7,254,OAK,Jonathan Holland,Louisiana Tech,00-0025641,HollJo01,matched_pfr_id,WR,train,254,22.0,72.0,191.0,4.45,15.0,35.5,120.0,7.12,4.4,0
+2008,2,33,STL,Donnie Avery,Houston,00-0026173,AverDo00,matched_pfr_id,WR,train,33,24.0,71.0,192.0,4.43,16.0,,,,,1
+2008,2,34,WAS,Devin Thomas,Michigan St.,00-0026174,ThomDe02,matched_pfr_id,WR,train,34,21.0,74.0,216.0,4.41,,28.0,126.0,7.15,4.26,0
+2008,2,36,GNB,Jordy Nelson,Kansas St.,00-0026176,NelsJo00,matched_pfr_id,WR,train,36,23.0,75.0,217.0,4.51,,31.0,123.0,7.03,4.35,1
+2008,2,41,BUF,James Hardy,Indiana,00-0026181,HardJa00,matched_pfr_id,WR,train,41,22.0,77.0,217.0,4.45,18.0,31.5,125.0,6.84,4.2,0
+2008,2,42,DEN,Eddie Royal,Virginia Tech,00-0026182,RoyaEd00,matched_pfr_id,WR,train,42,22.0,70.0,184.0,4.39,24.0,36.0,124.0,7.07,4.34,1
+2008,2,46,CIN,Jerome Simpson,Coastal Carolina,00-0026186,SimpJe00,matched_pfr_id,WR,train,46,22.0,74.0,199.0,4.42,,37.5,136.0,7.08,4.52,0
+2008,2,49,PHI,DeSean Jackson,California,00-0026189,JackDe00,matched_pfr_id,WR,train,49,21.0,70.0,169.0,4.35,,,120.0,,,1
+2008,2,51,WAS,Malcolm Kelly,Oklahoma,00-0026191,KellMa01,matched_pfr_id,WR,train,51,21.0,76.0,224.0,4.68,,,,,,0
+2008,2,53,PIT,Limas Sweed,Texas,00-0026193,SweeLi00,matched_pfr_id,WR,train,53,23.0,76.0,215.0,4.48,,35.0,,,,0
+2008,2,58,TAM,Dexter Jackson,Appalachian St.,00-0026198,JackDe01,matched_pfr_id,WR,train,58,22.0,69.0,182.0,4.33,,29.5,122.0,6.81,4.38,0
+2008,3,70,CHI,Earl Bennett,Vanderbilt,00-0026210,BennEa00,matched_pfr_id,WR,train,70,21.0,71.0,209.0,4.48,15.0,26.0,110.0,7.15,4.22,1
+2008,3,81,ARI,Early Doucet,LSU,00-0026221,DoucEa00,matched_pfr_id,WR,train,81,22.0,72.0,209.0,4.59,,,,,,0
+2008,3,84,ATL,Harry Douglas,Louisville,00-0026224,DougHa00,matched_pfr_id,WR,train,84,23.0,71.0,176.0,4.51,,31.0,120.0,6.57,4.12,0
+2008,3,95,NYG,Mario Manningham,Michigan,00-0026235,MannMa01,matched_pfr_id,WR,train,95,22.0,72.0,181.0,4.59,16.0,32.0,117.0,7.34,4.27,1
+2008,3,97,CIN,Andre Caldwell,Florida,00-0026237,CaldAn00,matched_pfr_id,WR,train,97,23.0,72.0,204.0,4.35,,33.0,124.0,6.75,4.11,0
+2008,4,105,KAN,Will Franklin,Missouri,00-0026245,FranWi00,matched_pfr_id,WR,train,105,22.0,72.0,214.0,4.37,,34.5,,,,0
+2008,4,106,BAL,Marcus Smith,New Mexico,00-0026246,SmitMa01,matched_pfr_id,WR,train,106,23.0,73.0,221.0,4.51,20.0,26.5,111.0,7.1,4.42,0
+2008,4,125,OAK,Arman Shields,Richmond,00-0026265,ShieAr00,matched_pfr_id,WR,train,125,23.0,73.0,194.0,4.37,19.0,37.5,128.0,6.67,3.96,0
+2008,4,126,TEN,Lavelle Hawkins,California,00-0026266,HawkLa00,matched_pfr_id,WR,train,126,22.0,71.0,187.0,4.57,14.0,,117.0,,,0
+2008,4,128,STL,Keenan Burton,Kentucky,00-0026268,BurtKe00,matched_pfr_id,WR,train,128,23.0,72.0,201.0,4.44,10.0,38.5,125.0,6.77,4.2,0
+2008,5,136,DET,Kenny Moore,Wake Forest,00-0026276,MoorKe00,matched_pfr_id,WR,train,136,23.0,71.0,195.0,4.47,,28.0,120.0,7.09,4.3,0
+2008,6,171,NYJ,Marcus Henry,Kansas,00-0026311,HenrMa00,matched_pfr_id,WR,train,171,22.0,76.0,207.0,4.55,,31.5,126.0,7.08,4.3,0
+2008,6,174,SFO,Josh Morgan,Virginia Tech,00-0026314,MorgJo00,matched_pfr_id,WR,train,174,23.0,72.0,219.0,4.46,,,,,,1
+2008,6,182,KAN,Kevin Robinson,Utah St.,00-0026322,RobiKe00,matched_pfr_id,WR,train,182,23.0,71.0,202.0,4.69,,27.5,115.0,7.31,4.77,0
+2008,6,191,CLE,Paul Hubbard,Wisconsin,00-0026331,HubbPa00,matched_pfr_id,WR,train,191,23.0,75.0,221.0,4.49,15.0,29.5,126.0,,,0
+2008,6,193,MIN,Jaymar Johnson,Jackson St.,00-0026333,JohnJa01,matched_pfr_id,WR,train,193,24.0,71.0,177.0,4.5,14.0,32.0,118.0,6.75,4.18,0
+2008,6,205,IND,Pierre Garcon,Mount Union,00-0026345,GarcPi00,matched_pfr_id,WR,train,205,22.0,72.0,210.0,4.42,20.0,36.5,125.0,6.9,4.19,1
+2008,7,215,BAL,Justin Harper,Virginia Tech,00-0026355,HarpJu01,matched_pfr_id,WR,train,215,23.0,75.0,213.0,4.56,,28.5,120.0,7.03,4.43,0
+2008,7,237,NOR,Adrian Arrington,Michigan,00-0026377,ArriAd00,matched_pfr_id,WR,train,237,22.0,75.0,203.0,4.55,,,,,,0
+2008,7,246,CIN,Mario Urrutia,Louisville,00-0026386,UrruMa00,matched_pfr_id,WR,train,246,22.0,77.0,232.0,4.59,16.0,30.0,115.0,7.07,4.44,0
+2008,7,248,CHI,Marcus Monk,Arkansas,00-0026388,MonkMa00,matched_pfr_id,WR,train,248,22.0,76.0,222.0,4.56,9.0,34.5,119.0,7.08,4.3,0
+2009,1,7,OAK,Darrius Heyward-Bey,Maryland,00-0026983,HeywDa00,matched_pfr_id,WR,train,7,22.0,74.0,210.0,4.3,16.0,38.5,126.0,6.8,4.18,1
+2009,1,10,SFO,Michael Crabtree,Texas Tech,00-0026986,CrabMi00,matched_pfr_id,WR,train,10,21.0,73.0,215.0,4.54,,,,,,1
+2009,1,19,PHI,Jeremy Maclin,Missouri,00-0026995,MaclJe00,matched_pfr_id,WR,train,19,21.0,72.0,198.0,4.43,,,,,,1
+2009,1,22,MIN,Percy Harvin,Florida,00-0026998,HarvPe00,matched_pfr_id,WR,train,22,21.0,71.0,192.0,4.39,19.0,,,,,1
+2009,1,29,NYG,Hakeem Nicks,North Carolina,00-0027005,NickHa01,matched_pfr_id,WR,train,29,21.0,73.0,212.0,4.51,,36.0,,,,1
+2009,1,30,TEN,Kenny Britt,Rutgers,00-0027006,BritKe00,matched_pfr_id,WR,train,30,20.0,75.0,218.0,4.47,23.0,37.0,124.0,,4.47,1
+2009,2,36,CLE,Brian Robiskie,Ohio St.,00-0027012,RobiBr00,matched_pfr_id,WR,train,36,21.0,75.0,209.0,4.46,,37.5,,6.72,4.19,0
+2009,2,50,CLE,Mohamed Massaquoi,Georgia,00-0027026,MassMo00,matched_pfr_id,WR,train,50,22.0,73.0,210.0,4.51,,36.5,127.0,,,1
+2009,3,82,DET,Derrick Williams,Penn St.,00-0027056,WillDe05,matched_pfr_id,WR,train,82,23.0,71.0,194.0,4.47,15.0,33.0,,,,0
+2009,3,83,NWE,Brandon Tate,North Carolina,00-0027057,TateBr00,matched_pfr_id,WR,train,83,21.0,72.0,183.0,4.52,,,,,,0
+2009,3,84,PIT,Mike Wallace,Mississippi,00-0026901,WallMi00,matched_pfr_id,WR,train,84,23.0,72.0,199.0,4.33,14.0,40.0,129.0,6.9,4.27,1
+2009,3,85,NYG,Ramses Barden,Cal Poly-San Luis Obispo,00-0026902,BardRa00,matched_pfr_id,WR,train,85,23.0,78.0,229.0,4.51,17.0,33.5,118.0,,4.26,0
+2009,3,87,MIA,Patrick Turner,USC,00-0027059,TurnPa00,matched_pfr_id,WR,train,87,22.0,77.0,223.0,4.59,,,,,,0
+2009,3,91,SEA,Deon Butler,Penn St.,00-0027063,ButlDe00,matched_pfr_id,WR,train,91,23.0,70.0,182.0,4.31,12.0,34.5,118.0,7.01,4.48,0
+2009,3,99,CHI,Juaquin Iglesias,Oklahoma,00-0026904,IgleJu00,matched_pfr_id,WR,train,99,22.0,73.0,210.0,4.44,,34.5,116.0,,4.4,0
+2009,4,107,JAX,Mike Thomas,Arizona,00-0027076,ThomMi01,matched_pfr_id,WR,train,107,22.0,68.0,195.0,4.3,,40.5,126.0,6.65,4.28,1
+2009,4,108,MIA,Brian Hartline,Ohio St.,00-0027077,HartBr00,matched_pfr_id,WR,train,108,22.0,74.0,195.0,4.49,,34.5,120.0,6.65,4.12,1
+2009,4,124,OAK,Louis Murphy,Florida,00-0027089,MurpLo00,matched_pfr_id,WR,train,124,22.0,74.0,203.0,4.32,12.0,,,,,1
+2009,4,127,IND,Austin Collie,BYU,00-0027092,CollAu00,matched_pfr_id,WR,train,127,23.0,73.0,200.0,4.53,17.0,34.0,120.0,6.78,4.24,1
+2009,5,140,CHI,Johnny Knox,Abilene Christian,00-0026913,KnoxJo00,matched_pfr_id,WR,train,140,22.0,71.0,185.0,4.34,,35.0,122.0,6.81,4.15,1
+2009,5,141,DEN,Kenny McKinley,South Carolina,00-0027102,McKiKe00,matched_pfr_id,WR,train,141,22.0,72.0,189.0,4.37,,37.0,113.0,6.96,4.1,0
+2009,5,144,JAX,Jarett Dillard,Rice,00-0027105,DillJa00,matched_pfr_id,WR,train,144,23.0,70.0,191.0,4.5,13.0,42.5,129.0,7.1,4.41,0
+2009,5,160,STL,Brooks Foster,North Carolina,00-0027111,FostBr00,matched_pfr_id,WR,train,160,23.0,72.0,211.0,4.44,27.0,,,,,0
+2009,6,175,KAN,Quinten Lawrence,McNeese St.,00-0027122,LawrQu00,matched_pfr_id,WR,train,175,24.0,72.0,184.0,4.4,20.0,,,,,0
+2009,6,194,PHI,Brandon Gibson,Washington St.,00-0026937,GibsBr00,matched_pfr_id,WR,train,194,22.0,72.0,210.0,4.59,,,,,,1
+2009,6,206,TEN,Dominique Edison,S.F. Austin,00-0027137,EdisDo00,matched_pfr_id,WR,train,206,23.0,74.0,204.0,4.42,,37.0,120.0,,4.18,0
+2009,7,224,SDG,Demetrius Byrd,LSU,,,matched_cfb_id,WR,train,224,,72.0,199.0,4.35,,31.5,117.0,,,0
+2009,7,229,DAL,Manuel Johnson,Oklahoma,00-0027149,JohnMa04,matched_pfr_id,WR,train,229,22.0,71.0,189.0,4.5,,,,,,0
+2009,7,233,TAM,Sammie Stroughter,Oregon St.,00-0026953,StroSa00,matched_pfr_id,WR,train,233,23.0,69.0,189.0,4.45,13.0,30.0,110.0,7.03,4.28,0
+2009,7,243,WAS,Marko Mitchell,Nevada,00-0026959,MitcMa00,matched_pfr_id,WR,train,243,24.0,76.0,218.0,4.43,9.0,32.0,116.0,7.04,4.33,0
+2009,7,253,JAX,Tiquan Underwood,Rutgers,00-0027156,UndeTi00,matched_pfr_id,WR,train,253,22.0,73.0,184.0,4.31,7.0,41.5,129.0,6.62,4.11,0
+2010,1,22,DEN,Demaryius Thomas,Georgia Tech,00-0027874,ThomDe03,matched_pfr_id,WR,train,22,22.0,75.0,224.0,4.52,,,,,,1
+2010,1,24,DAL,Dez Bryant,Oklahoma St.,00-0027902,BryaDe01,matched_pfr_id,WR,train,24,21.0,74.0,225.0,4.52,,,,,,1
+2010,2,36,KAN,Dexter McCluster,Mississippi,00-0027651,McClDe00,matched_pfr_id,WR,train,36,21.0,69.0,172.0,4.53,20.0,37.5,118.0,,4.06,0
+2010,2,39,TAM,Arrelious Benn,Illinois,00-0027654,BennAr00,matched_pfr_id,WR,train,39,21.0,73.0,219.0,4.57,20.0,37.0,118.0,,,0
+2010,2,60,SEA,Golden Tate,Notre Dame,00-0027891,TateGo00,matched_pfr_id,WR,train,60,22.0,70.0,199.0,4.42,17.0,35.0,120.0,7.12,4.34,1
+2010,3,77,TEN,Damian Williams,USC,00-0027893,WillDa04,matched_pfr_id,WR,train,77,22.0,73.0,197.0,4.52,19.0,38.0,118.0,6.79,4.24,1
+2010,3,78,CAR,Brandon LaFell,LSU,00-0027681,LaFeBr00,matched_pfr_id,WR,train,78,23.0,74.0,211.0,4.58,,36.0,115.0,6.81,4.23,1
+2010,3,82,PIT,Emmanuel Sanders,SMU,00-0027685,SandEm00,matched_pfr_id,WR,train,82,23.0,71.0,186.0,4.4,12.0,39.5,126.0,6.64,4.1,1
+2010,3,84,CIN,Jordan Shipley,Texas,00-0027687,ShipJo00,matched_pfr_id,WR,train,84,24.0,71.0,193.0,4.6,16.0,36.5,116.0,,,1
+2010,3,87,DEN,Eric Decker,Minnesota,00-0027690,DeckEr00,matched_pfr_id,WR,train,87,23.0,75.0,217.0,4.54,15.0,,,,,1
+2010,3,88,ARI,Andre Roberts,The Citadel,00-0027691,RobeAn00,matched_pfr_id,WR,train,88,22.0,71.0,195.0,4.4,15.0,36.0,120.0,6.77,4.15,1
+2010,3,89,CAR,Armanti Edwards,Appalachian St.,00-0027692,EdwaAr00,matched_pfr_id,WR,train,89,22.0,71.0,187.0,4.41,,,,,,0
+2010,3,90,NWE,Taylor Price,Ohio,00-0027693,PricTa00,matched_pfr_id,WR,train,90,22.0,72.0,204.0,4.4,16.0,37.0,114.0,6.82,4.34,0
+2010,4,99,STL,Mardy Gilyard,Cincinnati,00-0027700,GilyMa00,matched_pfr_id,WR,train,99,23.0,72.0,187.0,4.61,,39.0,116.0,6.92,4.4,0
+2010,4,101,TAM,Mike Williams,Syracuse,00-0027702,WillMi04,matched_pfr_id,WR,train,101,23.0,73.0,221.0,4.53,8.0,33.5,116.0,6.9,4.31,1
+2010,4,107,BUF,Marcus Easley,Connecticut,00-0027708,EaslMa00,matched_pfr_id,WR,train,107,22.0,75.0,210.0,4.39,16.0,34.0,123.0,6.94,4.6,0
+2010,4,108,OAK,Jacoby Ford,Clemson,00-0027709,FordJa01,matched_pfr_id,WR,train,108,23.0,69.0,186.0,4.28,15.0,33.5,115.0,7.0,4.44,0
+2010,5,156,BAL,David Reed,Utah,00-0027755,ReedDa00,matched_pfr_id,WR,train,156,23.0,72.0,191.0,4.56,15.0,37.0,114.0,6.95,4.38,0
+2010,5,159,PHI,Riley Cooper,Florida,00-0027758,CoopRi00,matched_pfr_id,WR,train,159,22.0,75.0,222.0,4.53,,33.0,114.0,,,0
+2010,5,165,ATL,Kerry Meier,Kansas,00-0027764,MeieKe00,matched_pfr_id,WR,train,165,23.0,74.0,224.0,4.62,13.0,35.0,115.0,,4.23,0
+2010,6,177,CLE,Carlton Mitchell,South Florida,00-0027776,MitcCa00,matched_pfr_id,WR,train,177,22.0,75.0,215.0,4.46,16.0,36.0,122.0,6.96,4.55,0
+2010,6,191,CIN,Dezmon Briscoe,Kansas,00-0027789,BrisDe00,matched_pfr_id,WR,train,191,21.0,74.0,207.0,4.66,9.0,33.0,115.0,7.1,4.57,0
+2010,6,195,PIT,Antonio Brown,Central Michigan,00-0027793,BrowAn04,matched_pfr_id,WR,train,195,22.0,70.0,186.0,4.56,13.0,33.5,105.0,6.98,4.18,1
+2010,6,197,HOU,Trindon Holliday,LSU,00-0027606,HollTr00,matched_pfr_id,WR,train,197,24.0,65.0,166.0,4.34,10.0,42.0,116.0,6.54,4.48,0
+2010,6,198,CAR,David Gettis,Baylor,00-0027795,GettDa00,matched_pfr_id,WR,train,198,23.0,75.0,217.0,4.43,15.0,34.5,124.0,6.94,4.41,1
+2010,6,206,SFO,Kyle Williams,Arizona St.,00-0027608,WillKy01,matched_pfr_id,WR,train,206,22.0,70.0,188.0,4.4,11.0,33.0,118.0,7.0,4.19,0
+2010,7,227,HOU,Dorin Dickerson,Pittsburgh,00-0027819,DickDo00,matched_pfr_id,TE,train,227,22.0,73.0,226.0,4.4,24.0,43.5,125.0,6.96,4.3,0
+2011,1,4,CIN,A.J. Green,Georgia,00-0027942,GreeA.00,matched_pfr_id,WR,train,4,23.0,76.0,211.0,4.48,18.0,34.5,126.0,6.91,4.21,1
+2011,1,6,ATL,Julio Jones,Alabama,00-0027944,JoneJu02,matched_pfr_id,WR,train,6,22.0,75.0,220.0,4.34,17.0,38.5,135.0,6.66,4.25,1
+2011,1,26,KAN,Jonathan Baldwin,Pittsburgh,00-0027964,BaldJo00,matched_pfr_id,WR,train,26,22.0,76.0,228.0,4.49,20.0,42.0,129.0,7.07,4.34,0
+2011,2,44,DET,Titus Young,Boise St.,00-0027982,YounTi00,matched_pfr_id,WR,train,44,22.0,71.0,174.0,4.43,,,123.0,,,1
+2011,2,58,BAL,Torrey Smith,Maryland,00-0027996,SmitTo02,matched_pfr_id,WR,train,58,22.0,73.0,204.0,4.41,19.0,41.0,126.0,6.72,4.13,1
+2011,2,59,CLE,Greg Little,North Carolina,00-0027997,LittGr00,matched_pfr_id,WR,train,59,22.0,74.0,231.0,4.51,27.0,40.5,129.0,6.8,4.21,1
+2011,2,64,GNB,Randall Cobb,Kentucky,00-0028002,CobbRa00,matched_pfr_id,WR,train,64,21.0,70.0,191.0,4.46,16.0,33.5,115.0,7.08,4.34,1
+2011,3,78,STL,Austin Pettis,Boise St.,00-0028016,PettAu00,matched_pfr_id,WR,train,78,23.0,75.0,209.0,4.56,14.0,33.5,120.0,6.68,3.88,0
+2011,3,79,WAS,Leonard Hankerson,Miami (FL),00-0028017,HankLe00,matched_pfr_id,WR,train,79,22.0,73.0,209.0,4.4,14.0,36.0,117.0,6.94,4.21,1
+2011,3,82,SDG,Vincent Brown,San Diego St.,00-0028020,BrowVi00,matched_pfr_id,WR,train,82,22.0,71.0,187.0,4.68,12.0,33.5,121.0,6.64,4.25,0
+2011,3,83,NYG,Jerrel Jernigan,Troy,00-0028021,JernJe00,matched_pfr_id,WR,train,83,22.0,69.0,185.0,4.46,11.0,37.5,124.0,7.07,4.25,0
+2011,4,111,MIA,Clyde Gates,Abilene Christian,00-0028049,GateCl00,matched_pfr_id,WR,train,111,25.0,72.0,192.0,4.31,16.0,40.0,131.0,,,0
+2011,4,112,STL,Greg Salas,Hawaii,00-0028050,SalaGr00,matched_pfr_id,WR,train,112,23.0,73.0,210.0,4.53,15.0,37.0,120.0,6.65,4.1,0
+2011,4,114,JAX,Cecil Shorts,Mount Union,00-0028052,ShorCe00,matched_pfr_id,WR,train,114,23.0,72.0,205.0,4.5,21.0,34.5,114.0,6.5,4.07,1
+2011,4,123,BAL,Tandon Doss,Indiana,00-0028061,DossTa00,matched_pfr_id,WR,train,123,21.0,74.0,201.0,4.62,14.0,,,,,0
+2011,5,132,CAR,Kealoha Pilares,Hawaii,00-0028070,PilaKe00,matched_pfr_id,WR,train,132,23.0,70.0,199.0,4.42,19.0,,,,,0
+2011,5,148,OAK,Denarius Moore,Tennessee,00-0028086,MoorDe02,matched_pfr_id,WR,train,148,22.0,72.0,194.0,4.43,13.0,36.0,118.0,6.78,4.15,1
+2011,5,153,NYJ,Jeremy Kerley,TCU,00-0028091,KerlJe00,matched_pfr_id,WR,train,153,22.0,69.0,189.0,4.56,16.0,34.5,120.0,,,1
+2011,5,155,WAS,Niles Paul,Nebraska,00-0028093,PaulNi00,matched_pfr_id,WR,train,155,22.0,73.0,224.0,4.45,24.0,34.5,117.0,6.9,4.14,0
+2011,6,167,CIN,Ryan Whalen,Stanford,00-0028105,WhalRy00,matched_pfr_id,WR,train,167,22.0,73.0,202.0,4.53,18.0,38.5,123.0,6.67,4.09,0
+2011,6,176,DAL,Dwayne Harris,East Carolina,00-0028114,HarrDw00,matched_pfr_id,WR,train,176,23.0,70.0,203.0,4.53,10.0,34.0,111.0,6.77,4.21,0
+2011,6,178,WAS,Aldrick Robinson,SMU,00-0028116,RobiAl00,matched_pfr_id,WR,train,178,22.0,70.0,184.0,4.35,17.0,40.0,126.0,6.65,4.09,0
+2011,6,182,SFO,Ronald Johnson,USC,00-0028120,JohnRo05,matched_pfr_id,WR,train,182,23.0,71.0,199.0,4.46,16.0,,,,,0
+2011,7,236,MIN,Stephen Burton,Long Beach CC,00-0028174,BurtSt00,matched_pfr_id,WR,train,236,21.0,73.0,221.0,4.5,19.0,34.5,117.0,7.04,4.31,0
+2011,7,249,ARI,DeMarco Sampson,San Diego St.,00-0028187,SampDe00,matched_pfr_id,WR,train,249,25.0,74.0,204.0,4.41,14.0,,,,,0
+2012,1,5,JAX,Justin Blackmon,Oklahoma St.,00-0029707,BlacJu00,matched_pfr_id,WR,train,5,22.0,73.0,207.0,4.46,14.0,,,,,1
+2012,1,13,ARI,Michael Floyd,Notre Dame,00-0029638,FloyMi00,matched_pfr_id,WR,train,13,22.0,75.0,220.0,4.4,16.0,36.5,122.0,,,1
+2012,1,20,TEN,Kendall Wright,Baylor,00-0029708,WrigKe01,matched_pfr_id,WR,train,20,22.0,70.0,196.0,4.49,,38.5,121.0,6.93,4.18,1
+2012,1,30,SFO,A.J. Jenkins,Illinois,00-0029654,JenkA.00,matched_pfr_id,WR,train,30,22.0,72.0,190.0,4.37,12.0,38.5,124.0,,,0
+2012,2,33,STL,Brian Quick,Appalachian St.,00-0029640,QuicBr00,matched_pfr_id,WR,train,33,23.0,75.0,220.0,4.5,15.0,34.0,119.0,7.1,4.23,0
+2012,2,43,NYJ,Stephen Hill,Georgia Tech,00-0028995,HillSt00,matched_pfr_id,WR,train,43,21.0,76.0,215.0,4.36,14.0,39.5,133.0,6.88,4.48,0
+2012,2,45,CHI,Alshon Jeffery,South Carolina,00-0029137,JeffAl00,matched_pfr_id,WR,train,45,22.0,75.0,216.0,4.48,,,,,,1
+2012,2,54,DET,Ryan Broyles,Oklahoma,00-0029209,BroyRy00,matched_pfr_id,WR,train,54,24.0,70.0,192.0,4.57,21.0,,,,,0
+2012,2,63,NYG,Rueben Randle,LSU,00-0029262,RandRu00,matched_pfr_id,WR,train,63,21.0,75.0,210.0,4.55,15.0,31.0,121.0,6.99,4.36,1
+2012,3,68,HOU,DeVier Posey,Ohio St.,00-0029673,PoseDe00,matched_pfr_id,WR,train,68,22.0,74.0,211.0,4.39,14.0,36.5,123.0,7.03,4.15,0
+2012,3,69,BUF,T.J. Graham,North Carolina St.,00-0029660,GrahT.00,matched_pfr_id,WR,train,69,23.0,71.0,188.0,4.34,8.0,33.5,120.0,6.77,4.18,0
+2012,3,83,CIN,Mohamed Sanu,Rutgers,00-0029632,SanuMo00,matched_pfr_id,WR,train,83,23.0,73.0,211.0,4.62,19.0,36.0,126.0,6.88,4.22,1
+2012,3,92,IND,T.Y. Hilton,Florida International,00-0029608,HiltT.00,matched_pfr_id,WR,train,92,22.0,69.0,183.0,4.34,,,,,,1
+2012,4,96,STL,Chris Givens,Wake Forest,00-0029614,GiveCh00,matched_pfr_id,WR,train,96,22.0,71.0,198.0,4.35,19.0,33.5,118.0,6.97,4.23,1
+2012,4,100,CLE,Travis Benjamin,Miami (FL),00-0029269,BenjTr00,matched_pfr_id,WR,train,100,22.0,70.0,172.0,4.31,14.0,38.0,119.0,,,0
+2012,4,104,CAR,Joe Adams,Arkansas,00-0029271,AdamJo01,matched_pfr_id,WR,train,104,22.0,71.0,179.0,4.51,,36.0,123.0,7.09,,0
+2012,4,107,KAN,Devon Wylie,Fresno St.,00-0029274,WyliDe00,matched_pfr_id,WR,train,107,24.0,69.0,187.0,4.36,17.0,39.0,123.0,,,0
+2012,4,118,MIN,Jarius Wright,Arkansas,00-0029572,WrigJa02,matched_pfr_id,WR,train,118,22.0,70.0,182.0,4.39,11.0,38.0,120.0,6.93,4.03,1
+2012,4,121,HOU,Keshawn Martin,Michigan St.,00-0029415,MartKe01,matched_pfr_id,WR,train,121,22.0,71.0,188.0,4.42,13.0,39.5,122.0,6.85,4.13,0
+2012,4,122,NOR,Nick Toon,Wisconsin,00-0029667,ToonNi00,matched_pfr_id,WR,train,122,23.0,74.0,215.0,4.49,18.0,37.5,,,,0
+2012,4,134,MIN,Greg Childs,Arkansas,00-0029573,ChilGr00,matched_pfr_id,WR,train,134,22.0,75.0,219.0,4.52,19.0,36.5,125.0,,,0
+2012,5,152,DAL,Danny Coale,Virginia Tech,00-0029633,CoalDa00,matched_pfr_id,WR,train,152,24.0,72.0,201.0,4.42,12.0,35.0,115.0,6.69,4.15,0
+2012,5,166,CIN,Marvin Jones,California,00-0029293,JoneMa02,matched_pfr_id,WR,train,166,22.0,74.0,199.0,4.46,22.0,33.0,112.0,6.81,4.11,1
+2012,5,168,OAK,Juron Criner,Arizona,00-0029702,CrinJu00,matched_pfr_id,WR,train,168,22.0,74.0,224.0,4.66,17.0,38.0,117.0,7.15,4.3,0
+2012,6,183,MIA,B.J. Cunningham,Michigan St.,00-0029564,CunnB.00,matched_pfr_id,WR,train,183,23.0,73.0,211.0,4.52,12.0,31.5,116.0,7.1,,0
+2012,6,194,PHI,Marvin McNutt,Iowa,00-0029424,McNuMa00,matched_pfr_id,WR,train,194,23.0,75.0,216.0,4.48,,37.0,122.0,7.15,4.07,0
+2012,6,198,BAL,Tommy Streeter,Miami (FL),00-0029300,StreTo00,matched_pfr_id,WR,train,198,22.0,77.0,219.0,4.37,17.0,33.0,125.0,7.08,,0
+2012,6,206,IND,LaVon Brazill,Ohio,00-0029548,BrazLa00,matched_pfr_id,WR,train,206,23.0,71.0,192.0,4.43,11.0,32.5,,,,0
+2012,7,227,MIA,Rishard Matthews,Nevada,00-0029580,MattRi00,matched_pfr_id,WR,train,227,22.0,72.0,217.0,4.54,20.0,36.0,,6.88,4.19,0
+2012,7,238,KAN,Junior Hemingway,Michigan,00-0029311,HemiJu00,matched_pfr_id,WR,train,238,23.0,73.0,225.0,4.48,21.0,35.5,124.0,6.59,3.98,0
+2012,7,244,NYJ,Jordan White,Western Michigan,00-0029642,WhitJo02,matched_pfr_id,WR,train,244,24.0,72.0,208.0,4.63,14.0,35.0,119.0,6.84,4.13,0
+2013,1,8,STL,Tavon Austin,West Virginia,00-0030525,AustTa00,matched_pfr_id,WR,train,8,23.0,68.0,174.0,4.34,14.0,32.0,120.0,,4.01,0
+2013,1,27,HOU,DeAndre Hopkins,Clemson,00-0030564,HopkDe00,matched_pfr_id,WR,train,27,21.0,73.0,214.0,4.57,15.0,36.0,115.0,,4.5,1
+2013,1,29,MIN,Cordarrelle Patterson,Tennessee,00-0030578,PattCo00,matched_pfr_id,WR,train,29,22.0,74.0,216.0,4.42,,37.0,128.0,,,0
+2013,2,34,TEN,Justin Hunter,Tennessee,00-0030521,HuntJu00,matched_pfr_id,WR,train,34,22.0,76.0,196.0,4.44,,39.5,136.0,,4.33,0
+2013,2,41,BUF,Robert Woods,USC,00-0030431,WoodRo02,matched_pfr_id,WR,train,41,21.0,72.0,201.0,4.51,14.0,33.5,117.0,7.15,4.47,1
+2013,2,59,NWE,Aaron Dobson,Marshall,00-0030540,DobsAa00,matched_pfr_id,WR,train,59,22.0,75.0,210.0,4.37,,,,,,1
+2013,3,74,DAL,Terrance Williams,Baylor,00-0030542,WillTe01,matched_pfr_id,WR,train,74,23.0,74.0,208.0,4.52,11.0,32.5,119.0,7.01,4.32,1
+2013,3,76,SDG,Keenan Allen,California,00-0030279,AlleKe00,matched_pfr_id,WR,train,76,21.0,74.0,206.0,4.58,,,,,,1
+2013,3,78,BUF,Marquise Goodwin,Texas,00-0030068,GoodMa00,matched_pfr_id,WR,train,78,22.0,69.0,183.0,4.27,13.0,,132.0,,,0
+2013,3,79,PIT,Markus Wheaton,Oregon St.,00-0030460,WheaMa00,matched_pfr_id,WR,train,79,22.0,71.0,189.0,4.45,20.0,37.0,120.0,6.8,4.02,1
+2013,3,92,STL,Stedman Bailey,West Virginia,00-0030532,BailSt01,matched_pfr_id,WR,train,92,22.0,70.0,193.0,4.52,11.0,34.5,117.0,6.81,4.09,0
+2013,4,101,JAX,Ace Sanders,South Carolina,00-0030550,SandAc00,matched_pfr_id,WR,train,101,21.0,67.0,173.0,4.58,7.0,32.0,117.0,6.81,4.37,0
+2013,4,102,NWE,Josh Boyce,TCU,00-0030474,BoycJo00,matched_pfr_id,WR,train,102,22.0,71.0,206.0,4.38,22.0,34.0,131.0,6.68,4.1,0
+2013,4,123,SEA,Chris Harper,Kansas St.,00-0030077,HarpCh00,matched_pfr_id,WR,train,123,23.0,73.0,229.0,4.55,20.0,35.5,116.0,6.89,4.39,0
+2013,4,128,SFO,Quinton Patton,Louisiana Tech,00-0030450,PattQu00,matched_pfr_id,WR,train,128,23.0,72.0,204.0,4.53,8.0,33.0,118.0,6.91,4.01,0
+2013,5,135,JAX,Denard Robinson,Michigan,00-0030547,RobiDe00,matched_pfr_id,WR,train,135,22.0,70.0,199.0,4.43,,36.5,123.0,7.09,4.22,0
+2013,5,144,NOR,Kenny Stills,Oklahoma,00-0030085,StilKe00,matched_pfr_id,WR,train,144,21.0,72.0,194.0,4.38,16.0,33.5,124.0,,4.35,1
+2013,5,161,DEN,Tavarres King,Georgia,00-0030091,KingTa00,matched_pfr_id,WR,train,161,23.0,72.0,189.0,4.47,11.0,36.5,123.0,6.91,4.33,0
+2013,6,171,DET,Corey Fuller,Virginia Tech,00-0030095,FullCo00,matched_pfr_id,WR,train,171,23.0,74.0,204.0,4.43,12.0,31.5,120.0,,,0
+2013,6,174,ARI,Ryan Swope,Texas A&M,,SwopRy00,matched_pfr_id,WR,train,174,22.0,72.0,205.0,4.34,16.0,37.0,125.0,6.76,4.25,0
+2013,6,195,HOU,Alan Bonner,Jacksonville St.,00-0030105,BonnAl00,matched_pfr_id,WR,train,195,22.0,70.0,193.0,4.59,14.0,33.0,117.0,,4.15,0
+2013,6,197,CIN,Cobi Hamilton,Arkansas,00-0030290,HamiCo00,matched_pfr_id,WR,train,197,22.0,74.0,212.0,4.56,11.0,29.5,107.0,,4.31,0
+2013,7,236,CHI,Marquess Wilson,Washington St.,00-0030047,WilsMa02,matched_pfr_id,WR,train,236,20.0,75.0,194.0,4.51,7.0,34.5,122.0,6.65,4.33,0
+2013,7,238,BAL,Aaron Mellette,Elon,00-0029896,MellAa00,matched_pfr_id,WR,train,238,23.0,74.0,217.0,4.54,9.0,33.5,123.0,7.11,4.41,0
+2014,1,4,BUF,Sammy Watkins,Clemson,00-0031325,WatkSa00,matched_pfr_id,WR,train,4,21.0,73.0,211.0,4.43,16.0,34.0,126.0,6.95,4.34,1
+2014,1,7,TAM,Mike Evans,Texas A&M,00-0031408,EvanMi00,matched_pfr_id,WR,train,7,21.0,77.0,231.0,4.53,12.0,37.0,,7.08,4.26,1
+2014,1,12,NYG,Odell Beckham Jr.,LSU,00-0031235,BeckOd00,matched_pfr_id,WR,train,12,21.0,71.0,198.0,4.38,7.0,38.5,122.0,6.69,3.94,1
+2014,1,20,NOR,Brandin Cooks,Oregon St.,00-0031236,CookBr00,matched_pfr_id,WR,train,20,20.0,70.0,189.0,4.33,16.0,36.0,120.0,6.76,3.81,1
+2014,1,28,CAR,Kelvin Benjamin,Florida St.,00-0031359,BenjKe00,matched_pfr_id,WR,train,28,23.0,77.0,240.0,4.61,13.0,32.5,119.0,7.33,4.39,1
+2014,2,39,JAX,Marqise Lee,USC,00-0031431,LeexMa00,matched_pfr_id,WR,train,39,22.0,72.0,192.0,4.52,,38.0,127.0,,4.01,1
+2014,2,42,PHI,Jordan Matthews,Vanderbilt,00-0031299,MattJo00,matched_pfr_id,WR,train,42,22.0,75.0,212.0,4.46,21.0,35.5,120.0,6.95,4.18,1
+2014,2,45,SEA,Paul Richardson,Colorado,00-0031257,RichPa01,matched_pfr_id,WR,train,45,22.0,72.0,175.0,4.4,,38.0,124.0,7.09,,0
+2014,2,53,GNB,Davante Adams,Fresno St.,00-0031381,AdamDa01,matched_pfr_id,WR,train,53,21.0,73.0,212.0,4.56,14.0,39.5,123.0,6.82,4.3,1
+2014,2,56,DEN,Cody Latimer,Indiana,00-0031344,LatiCo00,matched_pfr_id,WR,train,56,21.0,74.0,215.0,4.52,23.0,,,,,0
+2014,2,61,JAX,Allen Robinson,Penn St.,00-0031428,RobiAl02,matched_pfr_id,WR,train,61,21.0,75.0,220.0,4.6,,39.0,127.0,7.0,4.0,1
+2014,2,63,MIA,Jarvis Landry,LSU,00-0031382,LandJa00,matched_pfr_id,WR,train,63,21.0,71.0,205.0,4.65,12.0,28.5,110.0,,,1
+2014,3,86,PHI,Josh Huff,Oregon,00-0030990,HuffJo00,matched_pfr_id,WR,train,86,22.0,71.0,206.0,4.51,14.0,35.5,116.0,,,0
+2014,3,90,IND,Donte Moncrief,Mississippi,00-0031339,MoncDo00,matched_pfr_id,WR,train,90,21.0,74.0,221.0,4.4,13.0,39.5,132.0,7.02,4.3,1
+2014,3,91,ARI,John Brown,Pittsburg St.,00-0031051,BrowJo02,matched_pfr_id,WR,train,91,24.0,70.0,179.0,4.34,,36.5,119.0,6.91,4.12,1
+2014,3,97,PIT,Dri Archer,Kent St.,00-0031392,ArchDr00,matched_pfr_id,WR,train,97,23.0,68.0,173.0,4.26,20.0,38.0,122.0,6.86,4.06,0
+2014,4,104,NYJ,Jalen Saunders,Oklahoma,00-0031053,SaunJa00,matched_pfr_id,WR,train,104,21.0,69.0,165.0,4.44,,34.0,122.0,,,0
+2014,4,106,SFO,Bruce Ellington,South Carolina,00-0031326,ElliBr00,matched_pfr_id,WR,train,106,23.0,69.0,197.0,4.45,15.0,39.5,120.0,6.69,3.95,0
+2014,4,115,NYJ,Shaquelle Evans,UCLA,00-0031056,EvanSh00,matched_pfr_id,WR,train,115,23.0,73.0,213.0,4.51,13.0,34.5,122.0,7.07,4.21,0
+2014,4,118,PIT,Martavis Bryant,Clemson,00-0031373,BryaMa00,matched_pfr_id,WR,train,118,22.0,76.0,211.0,4.42,16.0,39.0,124.0,7.18,4.15,1
+2014,4,123,SEA,Kevin Norwood,Alabama,00-0031327,NorwKe00,matched_pfr_id,WR,train,123,24.0,74.0,198.0,4.48,8.0,33.0,121.0,6.68,4.32,0
+2014,5,142,WAS,Ryan Grant,Tulane,00-0031068,GranRy01,matched_pfr_id,WR,train,142,23.0,72.0,199.0,4.64,8.0,35.5,119.0,6.68,4.11,0
+2014,5,146,DAL,Devin Street,Pittsburgh,00-0031310,StreDe00,matched_pfr_id,WR,train,146,23.0,75.0,198.0,4.55,,37.0,124.0,6.89,4.01,0
+2014,5,176,GNB,Jared Abbrederis,Wisconsin,00-0031021,AbbrJa00,matched_pfr_id,WR,train,176,23.0,73.0,195.0,4.5,4.0,30.5,117.0,6.8,4.08,0
+2014,6,185,TAM,Robert Herron,Wyoming,00-0031187,HerrRo00,matched_pfr_id,WR,train,185,22.0,69.0,193.0,4.48,18.0,35.5,125.0,6.84,4.27,0
+2014,6,189,DET,T.J. Jones,Notre Dame,00-0031189,JoneT.00,matched_pfr_id,WR,train,189,22.0,72.0,188.0,4.46,,33.0,119.0,6.82,4.27,0
+2014,6,190,MIA,Matt Hazel,Coastal Carolina,00-0031315,HazeMa01,matched_pfr_id,WR,train,190,22.0,73.0,198.0,4.5,15.0,36.5,118.0,7.08,4.2,0
+2014,6,209,NYJ,Quincy Enunwa,Nebraska,00-0031023,EnunQu00,matched_pfr_id,WR,train,209,22.0,74.0,225.0,4.41,19.0,,,,,1
+2014,7,218,BAL,Michael Campanaro,Wake Forest,00-0031025,CampMi02,matched_pfr_id,WR,train,218,23.0,69.0,192.0,4.46,20.0,39.0,122.0,6.77,4.01,0
+2014,7,236,GNB,Jeff Janis,Saginaw Valley St.,00-0031001,JaniJe00,matched_pfr_id,WR,train,236,23.0,75.0,219.0,4.42,20.0,37.5,123.0,6.64,3.98,0
+2014,7,240,SDG,Tevin Reese,Baylor,00-0031002,ReesTe00,matched_pfr_id,WR,train,240,23.0,70.0,163.0,4.46,,41.0,132.0,6.63,4.18,0
+2014,7,244,NWE,Jeremy Gallon,Michigan,,GallJe00,matched_pfr_id,WR,train,244,24.0,67.0,185.0,4.49,15.0,,,,,0
+2015,1,4,OAK,Amari Cooper,Alabama,00-0031544,CoopAm00,matched_pfr_id,WR,train,4,21.0,73.0,211.0,4.42,,33.0,120.0,6.71,3.98,1
+2015,1,7,CHI,Kevin White,West Virginia,00-0031545,WhitKe00,matched_pfr_id,WR,train,7,23.0,75.0,215.0,4.35,23.0,36.5,123.0,6.92,4.14,0
+2015,1,14,MIA,DeVante Parker,Louisville,00-0031547,ParkDe01,matched_pfr_id,WR,train,14,22.0,75.0,209.0,4.45,17.0,36.5,125.0,,,1
+2015,1,20,PHI,Nelson Agholor,USC,00-0031549,AghoNe00,matched_pfr_id,WR,train,20,22.0,72.0,198.0,4.42,12.0,,,,,1
+2015,1,26,BAL,Breshad Perriman,Central Florida,00-0032054,PerrBr02,matched_pfr_id,WR,train,26,21.0,74.0,212.0,,,,,,,0
+2015,1,29,IND,Phillip Dorsett,Miami (FL),00-0032208,DorsPh00,matched_pfr_id,WR,train,29,22.0,70.0,185.0,4.33,13.0,37.0,122.0,6.7,4.11,1
+2015,2,37,NYJ,Devin Smith,Ohio St.,00-0031934,SmitDe04,matched_pfr_id,WR,train,37,23.0,72.0,196.0,4.42,10.0,39.0,122.0,,4.15,0
+2015,2,40,TEN,Dorial Green-Beckham,Oklahoma,00-0032218,GreeDo00,matched_pfr_id,WR,train,40,22.0,77.0,237.0,4.49,13.0,33.5,119.0,6.89,4.45,1
+2015,2,41,CAR,Devin Funchess,Michigan,00-0032055,FuncDe00,matched_pfr_id,WR,train,41,21.0,76.0,232.0,4.7,17.0,38.5,122.0,,,1
+2015,3,69,SEA,Tyler Lockett,Kansas St.,00-0032211,LockTy00,matched_pfr_id,WR,train,69,22.0,70.0,182.0,4.4,,35.5,121.0,6.89,4.07,1
+2015,3,70,HOU,Jaelen Strong,Arizona St.,00-0031560,StroJa01,matched_pfr_id,WR,train,70,21.0,74.0,217.0,4.44,,42.0,123.0,,,0
+2015,3,76,KAN,Chris Conley,Georgia,00-0032128,ConlCh00,matched_pfr_id,WR,train,76,22.0,74.0,213.0,4.35,18.0,45.0,139.0,7.06,4.3,1
+2015,3,87,PIT,Sammie Coates,Auburn,00-0032166,CoatSa00,matched_pfr_id,WR,train,87,22.0,73.0,212.0,4.43,23.0,41.0,131.0,6.98,4.06,0
+2015,3,94,GNB,Ty Montgomery,Stanford,00-0032200,MontTy01,matched_pfr_id,WR,train,94,22.0,72.0,221.0,4.55,,40.5,121.0,6.97,4.21,0
+2015,4,105,WAS,Jamison Crowder,Duke,00-0031941,CrowJa00,matched_pfr_id,WR,train,105,22.0,68.0,185.0,4.56,10.0,37.0,115.0,7.17,4.32,1
+2015,4,107,ATL,Justin Hardy,East Carolina,00-0031570,HardJu00,matched_pfr_id,WR,train,107,23.0,70.0,192.0,4.56,11.0,36.5,114.0,6.63,4.21,0
+2015,4,123,CLE,Vince Mayle,Washington St.,00-0032188,MaylVi00,matched_pfr_id,WR,train,123,24.0,74.0,224.0,4.67,,35.5,117.0,6.93,4.13,0
+2015,4,132,SFO,DeAndre Smelter,Georgia Tech,00-0032064,SmelDe00,matched_pfr_id,WR,train,132,23.0,74.0,226.0,4.52,,,,,,0
+2015,5,139,JAX,Rashad Greene,Florida St.,00-0032170,GreeRa00,matched_pfr_id,WR,train,139,22.0,71.0,182.0,4.53,,36.5,122.0,6.88,4.12,0
+2015,5,146,MIN,Stefon Diggs,Maryland,00-0031588,DiggSt00,matched_pfr_id,WR,train,146,21.0,72.0,195.0,4.46,,35.0,115.0,7.03,4.32,1
+2015,5,159,ARI,JJ Nelson,Ala-Birmingham,00-0032112,NelsJJ00,matched_pfr_id,WR,train,159,23.0,70.0,156.0,4.28,,36.0,127.0,7.02,4.15,1
+2015,5,162,TAM,Kenny Bell,Nebraska,00-0032113,BellKe02,matched_pfr_id,WR,train,162,23.0,73.0,197.0,4.42,7.0,41.5,129.0,6.66,4.15,0
+2015,5,175,HOU,Keith Mumphery,Michigan St.,00-0031600,MumpKe00,matched_pfr_id,WR,train,175,23.0,72.0,215.0,4.54,,32.5,121.0,7.07,4.25,0
+2015,6,184,TAM,Kaelin Clay,Utah,00-0032115,ClayKa00,matched_pfr_id,WR,train,184,23.0,70.0,195.0,4.51,10.0,33.0,113.0,6.97,4.26,0
+2015,6,186,NYG,Geremy Davis,Connecticut,00-0031953,DaviGe00,matched_pfr_id,WR,train,186,23.0,74.0,216.0,4.49,23.0,36.5,124.0,6.86,4.18,0
+2015,6,204,BAL,Darren Waller,Georgia Tech,00-0031610,WallDa01,matched_pfr_id,WR,train,204,22.0,78.0,238.0,4.46,12.0,37.0,125.0,7.07,4.25,0
+2015,7,233,KAN,Da'Ron Brown,Northern Illinois,00-0031960,BrowDa03,matched_pfr_id,WR,train,233,23.0,72.0,205.0,4.54,17.0,37.0,120.0,7.04,4.11,0
+2015,7,234,BUF,Dezmin Lewis,Central Arkansas,00-0032070,LewiDe02,matched_manual_alias,WR,train,234,22.0,76.0,214.0,4.58,16.0,33.5,119.0,7.11,4.28,0
+2015,7,238,CIN,Mario Alford,West Virginia,00-0031962,AlfoMa00,matched_pfr_id,WR,train,238,23.0,68.0,180.0,4.43,13.0,34.0,121.0,6.64,4.07,0
+2015,7,245,TEN,Tre McBride,William & Mary,00-0032123,McBrTr00,matched_pfr_id,WR,train,245,22.0,72.0,210.0,4.41,16.0,38.0,122.0,6.96,4.08,0
+2016,1,15,CLE,Corey Coleman,Baylor,00-0032966,ColeCo00,matched_pfr_id,WR,validation,15,22.0,71.0,194.0,4.42,17.0,40.5,129.0,,,0
+2016,1,21,HOU,Will Fuller,Notre Dame,00-0033127,FullWi01,matched_pfr_id,WR,validation,21,22.0,72.0,186.0,4.32,10.0,33.5,126.0,6.93,4.27,1
+2016,1,22,WAS,Josh Doctson,TCU,00-0032760,DoctJo00,matched_pfr_id,WR,validation,22,23.0,74.0,202.0,4.5,14.0,41.0,131.0,6.84,4.08,1
+2016,1,23,MIN,Laquon Treadwell,Mississippi,00-0032951,TreaLa00,matched_pfr_id,WR,validation,23,21.0,74.0,221.0,4.52,12.0,33.0,117.0,,,0
+2016,2,40,NYG,Sterling Shepard,Oklahoma,00-0032385,ShepSt00,matched_pfr_id,WR,validation,40,23.0,70.0,194.0,4.48,20.0,41.0,123.0,7.0,4.35,1
+2016,2,47,NOR,Michael Thomas,Ohio St.,00-0032765,ThomMi05,matched_pfr_id,WR,validation,47,23.0,75.0,212.0,4.57,18.0,35.0,126.0,6.8,4.13,1
+2016,2,55,CIN,Tyler Boyd,Pittsburgh,00-0033009,BoydTy00,matched_pfr_id,WR,validation,55,21.0,73.0,197.0,4.58,11.0,34.0,119.0,6.9,4.35,1
+2016,3,85,HOU,Braxton Miller,Ohio St.,00-0033069,MillBr03,matched_pfr_id,WR,validation,85,23.0,73.0,201.0,4.5,17.0,35.0,123.0,6.65,4.07,0
+2016,3,86,MIA,Leonte Carroo,Rutgers,00-0033060,CarrLe00,matched_pfr_id,WR,validation,86,22.0,72.0,211.0,4.5,14.0,35.5,120.0,,,0
+2016,4,107,BAL,Chris Moore,Cincinnati,00-0032398,MoorCh00,matched_pfr_id,WR,validation,107,23.0,73.0,206.0,4.53,10.0,37.0,130.0,6.76,4.2,0
+2016,4,112,NWE,Malcolm Mitchell,Georgia,00-0032400,MitcMa01,matched_pfr_id,WR,validation,112,24.0,72.0,198.0,4.45,15.0,36.0,129.0,6.94,4.34,0
+2016,4,114,CLE,Ricardo Louis,Auburn,00-0033079,LouiRi00,matched_pfr_id,WR,validation,114,22.0,74.0,215.0,4.43,18.0,38.0,132.0,,,0
+2016,4,117,LAR,Pharoh Cooper,South Carolina,00-0033111,CoopPh00,matched_pfr_id,WR,validation,117,21.0,71.0,203.0,4.52,15.0,31.0,115.0,,,0
+2016,4,126,KAN,Demarcus Robinson,Florida,00-0032775,RobiDe01,matched_pfr_id,WR,validation,126,21.0,73.0,203.0,4.59,,34.5,123.0,6.77,4.19,0
+2016,5,140,TEN,Tajae Sharpe,Massachusetts,00-0032778,SharTa00,matched_pfr_id,WR,validation,140,21.0,74.0,194.0,4.55,11.0,33.5,114.0,,,1
+2016,5,154,CLE,Jordan Payton,UCLA,00-0032974,PaytJo00,matched_pfr_id,WR,validation,154,23.0,73.0,207.0,4.47,,34.5,121.0,7.08,4.33,0
+2016,5,163,GNB,Trevor Davis,California,00-0032423,DaviTr03,matched_pfr_id,WR,validation,163,23.0,73.0,188.0,4.42,11.0,38.5,124.0,6.6,4.22,0
+2016,5,172,CLE,Rashard Higgins,Colorado St.,00-0032977,HiggRa00,matched_pfr_id,WR,validation,172,21.0,73.0,196.0,4.64,13.0,32.0,116.0,,,1
+2016,6,192,BUF,Kolby Listenbee,TCU,00-0032957,ListKo00,matched_pfr_id,WR,validation,192,22.0,72.0,197.0,4.39,15.0,35.5,129.0,,,0
+2016,6,199,CIN,Cody Core,Mississippi,00-0032795,CoreCo00,matched_pfr_id,WR,validation,199,22.0,75.0,205.0,4.47,14.0,31.5,119.0,,,0
+2016,6,213,SFO,Aaron Burbridge,Michigan St.,00-0032441,BurbAa00,matched_pfr_id,WR,validation,213,22.0,72.0,206.0,4.56,20.0,30.5,115.0,7.22,4.31,0
+2016,7,229,PIT,Demarcus Ayers,Houston,00-0032365,AyerDe00,matched_pfr_id,WR,validation,229,22.0,69.0,182.0,4.72,,33.0,123.0,,,0
+2016,7,241,NYJ,Charone Peake,Clemson,00-0032959,PeakCh00,matched_pfr_id,WR,validation,241,23.0,74.0,209.0,4.45,12.0,35.5,122.0,6.96,4.46,0
+2016,7,243,SEA,Kenny Lawler,California,00-0032453,LawlKe00,matched_pfr_id,WR,validation,243,22.0,74.0,203.0,4.64,,31.0,111.0,7.13,4.2,0
+2017,1,5,TEN,Corey Davis,Western Michigan,00-0033871,DaviCo03,matched_pfr_id,WR,validation,5,22.0,75.0,209.0,,,,,,,1
+2017,1,7,LAC,Mike Williams,Clemson,00-0033536,WillMi07,matched_pfr_id,WR,validation,7,22.0,76.0,218.0,,15.0,32.5,121.0,,,1
+2017,1,9,CIN,John Ross,Washington,00-0033460,RossJo00,matched_pfr_id,WR,validation,9,21.0,71.0,188.0,4.22,,37.0,133.0,,,1
+2017,2,37,BUF,Zay Jones,East Carolina,00-0033891,JoneZa00,matched_pfr_id,WR,validation,37,22.0,74.0,201.0,4.45,15.0,36.5,133.0,6.79,4.01,1
+2017,2,40,CAR,Curtis Samuel,Ohio St.,00-0033282,SamuCu00,matched_pfr_id,WR,validation,40,21.0,71.0,196.0,4.31,18.0,37.0,119.0,7.09,4.33,1
+2017,2,62,PIT,JuJu Smith-Schuster,USC,00-0033857,SmitJu00,matched_pfr_id,WR,validation,62,20.0,73.0,215.0,4.54,15.0,32.5,120.0,,,1
+2017,3,69,LAR,Cooper Kupp,Eastern Washington,00-0033908,KuppCo00,matched_pfr_id,WR,validation,69,24.0,74.0,204.0,4.62,,31.0,116.0,6.75,4.08,1
+2017,3,72,TEN,Taywan Taylor,Western Kentucky,00-0033911,TaylTa00,matched_pfr_id,WR,validation,72,22.0,71.0,203.0,4.5,13.0,33.5,132.0,6.57,4.21,0
+2017,3,79,NYJ,ArDarius Stewart,Alabama,00-0033916,StewAr00,matched_pfr_id,WR,validation,79,23.0,71.0,204.0,4.49,,34.0,124.0,,,0
+2017,3,82,DEN,Carlos Henderson,Louisiana Tech,00-0033919,HendCa01,matched_pfr_id,WR,validation,82,22.0,71.0,199.0,4.46,13.0,36.0,131.0,7.18,4.35,0
+2017,3,84,TAM,Chris Godwin,Penn St.,00-0033921,GodwCh00,matched_pfr_id,WR,validation,84,21.0,73.0,209.0,4.42,19.0,36.0,126.0,7.01,4.0,1
+2017,3,96,DET,Kenny Golladay,Northern Illinois,00-0033932,GollKe00,matched_pfr_id,WR,validation,96,23.0,76.0,218.0,4.5,18.0,35.5,120.0,7.0,4.15,1
+2017,3,106,SEA,Amara Darboh,Michigan,00-0033937,DarbAm00,matched_pfr_id,WR,validation,106,23.0,74.0,214.0,4.45,17.0,36.0,124.0,,,0
+2017,4,110,JAX,Dede Westbrook,Oklahoma,00-0033839,WestDe00,matched_pfr_id,WR,validation,110,23.0,72.0,178.0,,,,,,,1
+2017,4,117,LAR,Josh Reynolds,Texas A&M,00-0033943,ReynJo00,matched_pfr_id,WR,validation,117,22.0,75.0,194.0,4.52,,37.0,124.0,6.83,4.13,0
+2017,4,118,PHI,Mack Hollins,North Carolina,00-0033555,HollMa00,matched_pfr_id,WR,validation,118,23.0,76.0,221.0,4.53,,,,,,0
+2017,4,128,CIN,Josh Malone,Tennessee,00-0033859,MaloJo00,matched_pfr_id,WR,validation,128,21.0,75.0,208.0,4.4,10.0,30.5,121.0,7.05,4.19,0
+2017,4,133,DAL,Ryan Switzer,North Carolina,00-0033562,SwitRy00,matched_pfr_id,WR,validation,133,22.0,68.0,181.0,4.51,11.0,32.0,116.0,6.77,4.0,0
+2017,4,139,KAN,Jehu Chesson,Michigan,00-0033464,ChesJe00,matched_pfr_id,WR,validation,139,23.0,75.0,204.0,4.47,10.0,35.5,132.0,6.7,4.09,0
+2017,4,141,NYJ,Chad Hansen,California,00-0033840,HansCh00,matched_pfr_id,WR,validation,141,22.0,74.0,202.0,4.53,11.0,35.0,119.0,6.74,4.13,0
+2017,5,166,PHI,Shelton Gibson,West Virginia,00-0033573,GibsSh00,matched_pfr_id,WR,validation,166,23.0,71.0,191.0,4.5,8.0,32.0,118.0,6.83,4.2,0
+2017,5,170,MIN,Rodney Adams,South Florida,00-0033957,AdamRo01,matched_pfr_id,WR,validation,170,22.0,73.0,189.0,4.44,8.0,29.5,125.0,6.98,4.28,0
+2017,5,172,DEN,Isaiah McKenzie,Georgia,00-0033466,McKeIs00,matched_pfr_id,WR,validation,172,22.0,67.0,173.0,4.42,11.0,36.0,123.0,6.64,4.15,0
+2017,5,177,SFO,Trent Taylor,Louisiana Tech,00-0033292,TaylTr02,matched_pfr_id,WR,validation,177,23.0,68.0,181.0,4.63,13.0,33.0,117.0,6.74,4.01,0
+2017,6,209,WAS,Robert Davis,Georgia St.,00-0033530,DaviRo00,matched_pfr_id,WR,validation,209,22.0,75.0,219.0,4.44,19.0,41.0,136.0,6.82,4.28,0
+2017,7,219,MIN,Stacy Coley,Miami (FL),00-0033968,ColeSt00,matched_pfr_id,WR,validation,219,23.0,73.0,195.0,4.45,10.0,34.0,122.0,,,0
+2017,7,237,MIA,Isaiah Ford,Virginia Tech,00-0033471,FordIs00,matched_pfr_id,WR,validation,237,21.0,73.0,194.0,4.61,14.0,35.5,127.0,6.94,4.34,0
+2017,7,239,DAL,Noah Brown,Ohio St.,00-0033591,BrowNo00,matched_pfr_id,WR,validation,239,21.0,74.0,222.0,,19.0,,,7.07,4.33,0
+2017,7,247,GNB,Malachi Dupre,LSU,00-0033305,DuprMa01,matched_pfr_id,WR,validation,247,21.0,74.0,196.0,4.52,11.0,39.5,135.0,7.19,4.26,0
+2018,1,24,CAR,D.J. Moore,Maryland,00-0034827,MoorD.00,matched_pfr_id,WR,validation,24,21.0,72.0,210.0,4.42,15.0,39.5,132.0,6.95,4.07,1
+2018,1,26,ATL,Calvin Ridley,Alabama,00-0034837,RidlCa00,matched_pfr_id,WR,validation,26,23.0,72.0,189.0,4.43,15.0,31.0,110.0,6.88,4.41,1
+2018,2,40,DEN,Courtland Sutton,SMU,00-0034348,SuttCo00,matched_pfr_id,WR,validation,40,22.0,75.0,218.0,4.54,18.0,35.5,124.0,6.57,4.11,1
+2018,2,44,SFO,Dante Pettis,Washington,00-0034860,PettDa00,matched_pfr_id,WR,validation,44,22.0,72.0,186.0,,,,,,,0
+2018,2,47,ARI,Christian Kirk,Texas A&M,00-0034775,KirkCh01,matched_pfr_id,WR,validation,47,21.0,70.0,201.0,4.47,20.0,35.5,115.0,7.09,4.45,1
+2018,2,51,CHI,Anthony Miller,Memphis,00-0034353,MillAn02,matched_pfr_id,WR,validation,51,23.0,71.0,201.0,,22.0,,,,,1
+2018,2,60,PIT,James Washington,Oklahoma St.,00-0034676,WashJa00,matched_pfr_id,WR,validation,60,22.0,71.0,213.0,4.54,14.0,34.5,120.0,7.11,4.32,1
+2018,2,61,JAX,DJ Chark,LSU,00-0034777,CharDJ00,matched_pfr_id,WR,validation,61,21.0,75.0,199.0,4.34,16.0,40.0,129.0,,,1
+2018,3,81,DAL,Michael Gallup,Colorado St.,00-0034764,GallMi00,matched_pfr_id,WR,validation,81,22.0,73.0,205.0,4.51,10.0,36.0,122.0,6.95,4.37,1
+2018,3,91,NOR,Tre'Quan Smith,Central Florida,00-0034765,SmitTr03,matched_manual_alias,WR,validation,91,22.0,74.0,203.0,4.49,12.0,37.5,130.0,6.97,4.5,0
+2018,4,103,HOU,Keke Coutee,Texas Tech,00-0034366,CoutKe00,matched_pfr_id,WR,validation,103,21.0,70.0,181.0,4.43,14.0,34.5,113.0,6.93,4.15,0
+2018,4,105,CLE,Antonio Callaway,Florida,00-0034772,CallAn00,matched_pfr_id,WR,validation,105,21.0,71.0,200.0,4.41,,34.0,121.0,,,1
+2018,4,113,DEN,DaeSean Hamilton,Penn St.,00-0034370,HamiDa01,matched_pfr_id,WR,validation,113,23.0,73.0,203.0,,,34.5,118.0,6.84,4.15,0
+2018,4,132,BAL,Jaleel Scott,New Mexico St.,00-0034267,ScotJa02,matched_pfr_id,WR,validation,132,23.0,77.0,218.0,4.56,16.0,34.5,124.0,7.2,4.4,0
+2018,4,133,GNB,J'Mon Moore,Missouri,00-0034268,MoorJM00,matched_manual_alias,WR,validation,133,23.0,75.0,207.0,4.6,21.0,38.0,120.0,6.56,4.04,0
+2018,5,162,BAL,Jordan Lasley,UCLA,00-0034271,LaslJo00,matched_pfr_id,WR,validation,162,21.0,73.0,203.0,4.5,8.0,34.5,112.0,,4.19,0
+2018,5,174,GNB,Marquez Valdes-Scantling,South Florida,00-0034272,ValdMa00,matched_pfr_id,WR,validation,174,23.0,76.0,206.0,4.37,15.0,30.5,124.0,,,1
+2018,6,185,IND,Deon Cain,Clemson,00-0034406,CainDe00,matched_pfr_id,WR,validation,185,22.0,74.0,202.0,4.43,11.0,33.5,115.0,6.71,4.37,0
+2018,6,187,BUF,Ray-Ray McCloud,Clemson,00-0034407,McClRa00,matched_pfr_id,WR,validation,187,21.0,69.0,190.0,4.53,13.0,34.5,113.0,,,0
+2018,6,191,LAC,Dylan Cantrell,Texas Tech,00-0034409,CantDy00,matched_pfr_id,WR,validation,191,24.0,75.0,226.0,4.59,18.0,38.5,130.0,6.56,4.03,0
+2018,6,207,GNB,Equanimeous St. Brown,Notre Dame,00-0034279,St.BEq00,matched_pfr_id,WR,validation,207,21.0,77.0,214.0,4.48,20.0,,,,,0
+2018,6,208,DAL,Cedrick Wilson Jr.,Boise St.,00-0034418,WilsCe01,matched_pfr_id,WR,validation,208,22.0,74.0,197.0,4.55,9.0,37.0,121.0,6.89,4.23,0
+2018,6,210,NWE,Braxton Berrios,Miami (FL),00-0034419,BerrBr00,matched_pfr_id,WR,validation,210,22.0,69.0,184.0,,11.0,,,,,0
+2018,7,224,CHI,Javon Wims,Georgia,00-0034426,WimsJa00,matched_pfr_id,WR,validation,224,23.0,75.0,215.0,4.53,,33.5,113.0,7.0,,0
+2018,7,228,OAK,Marcell Ateman,Oklahoma St.,00-0034747,AtemMa00,matched_pfr_id,WR,validation,228,23.0,76.0,216.0,4.62,13.0,34.0,121.0,7.07,4.25,0
+2018,7,240,SFO,Richie James,Middle Tenn. St.,00-0034286,JameRi00,matched_pfr_id,WR,validation,240,23.0,70.0,183.0,4.48,6.0,35.5,122.0,6.87,4.16,0
+2018,7,253,CIN,Auden Tate,Florida St.,00-0034686,TateAu00,matched_pfr_id,WR,validation,253,21.0,77.0,228.0,4.68,,31.0,112.0,,,1
+2018,7,256,WAS,Trey Quinn,SMU,00-0034339,QuinTr00,matched_pfr_id,WR,validation,256,22.0,71.0,203.0,4.55,17.0,33.5,116.0,6.91,4.19,0
+2019,1,25,BAL,Marquise Brown,Oklahoma,00-0035662,BrowMa04,matched_pfr_id,WR,test,25,22.0,69.0,166.0,,,,,,,1
+2019,1,32,NWE,N'Keal Harry,Arizona St.,00-0035624,HarrNK00,matched_pfr_id,WR,test,32,21.0,74.0,228.0,4.53,27.0,38.5,122.0,,,0
+2019,2,36,SFO,Deebo Samuel,South Carolina,00-0035719,SamuDe00,matched_pfr_id,WR,test,36,23.0,71.0,214.0,4.48,15.0,39.0,122.0,7.03,4.14,1
+2019,2,51,TEN,A.J. Brown,Mississippi,00-0035676,BrowAJ00,matched_pfr_id,WR,test,51,22.0,72.0,226.0,4.49,19.0,36.5,120.0,,,1
+2019,2,56,KAN,Mecole Hardman,Georgia,00-0035140,HardMe00,matched_pfr_id,WR,test,56,21.0,70.0,187.0,4.33,17.0,36.5,119.0,,,1
+2019,2,57,PHI,JJ Arcega-Whiteside,Stanford,00-0035246,ArceJJ00,matched_pfr_id,WR,test,57,22.0,74.0,225.0,,,,,,,0
+2019,2,59,IND,Parris Campbell,Ohio St.,00-0035639,CampPa00,matched_pfr_id,WR,test,59,22.0,72.0,205.0,4.31,11.0,40.0,135.0,,4.03,0
+2019,2,62,ARI,Andy Isabella,Massachusetts,00-0035527,IsabAn00,matched_pfr_id,WR,test,62,22.0,69.0,188.0,4.31,15.0,36.5,121.0,6.95,4.15,0
+2019,2,64,SEA,D.K. Metcalf,Mississippi,00-0035640,MetcDK00,matched_pfr_id,WR,test,64,21.0,75.0,228.0,4.33,27.0,40.5,134.0,7.38,4.5,1
+2019,3,66,PIT,Diontae Johnson,Toledo,00-0035216,JohnDi01,matched_pfr_id,WR,test,66,23.0,70.0,183.0,4.53,15.0,33.5,123.0,7.09,4.45,1
+2019,3,67,SFO,Jalen Hurd,Baylor,00-0034971,HurdJa00,matched_pfr_id,WR,test,67,23.0,77.0,226.0,,23.0,,,,,0
+2019,3,76,WAS,Terry McLaurin,Ohio St.,00-0035659,McLaTe00,matched_pfr_id,WR,test,76,23.0,72.0,208.0,4.35,18.0,37.5,125.0,7.01,4.15,1
+2019,3,93,BAL,Miles Boykin,Notre Dame,00-0035703,BoykMi00,matched_pfr_id,WR,test,93,22.0,76.0,220.0,4.42,12.0,43.5,140.0,6.77,4.07,0
+2019,4,103,ARI,Hakeem Butler,Iowa St.,00-0035529,ButlHa00,matched_pfr_id,WR,test,103,23.0,77.0,227.0,4.48,18.0,36.0,128.0,,,0
+2019,4,120,SEA,Gary Jennings Jr,West Virginia,00-0035589,JennGa00,matched_pfr_id,WR,test,120,22.0,73.0,214.0,4.42,20.0,37.0,127.0,7.32,4.15,0
+2019,4,126,CHI,Riley Ridley,Georgia,00-0035590,RidlRi00,matched_pfr_id,WR,test,126,23.0,73.0,199.0,4.58,13.0,30.5,124.0,7.22,4.28,0
+2019,5,149,OAK,Hunter Renfrow,Clemson,00-0034983,RenfHu00,matched_pfr_id,WR,test,149,23.0,70.0,184.0,4.59,7.0,35.0,116.0,6.8,4.19,1
+2019,5,171,NYG,Darius Slayton,Auburn,00-0035535,SlayDa01,matched_pfr_id,WR,test,171,22.0,73.0,190.0,4.39,11.0,40.5,135.0,7.0,4.15,1
+2019,6,174,ARI,KeeSean Johnson,Fresno St.,00-0035287,JohnKe07,matched_pfr_id,WR,test,174,22.0,73.0,201.0,4.6,14.0,30.0,117.0,7.28,4.23,0
+2019,6,184,DET,Travis Fulgham,Old Dominion,00-0035592,FulgTr00,matched_pfr_id,WR,test,184,23.0,74.0,215.0,4.58,15.0,36.5,126.0,,,1
+2019,6,206,WAS,Kelvin Harmon,North Carolina St.,00-0035297,HarmKe00,matched_pfr_id,WR,test,206,22.0,74.0,221.0,4.6,18.0,32.5,117.0,7.15,4.32,0
+2019,7,237,CAR,Terry Godwin,Georgia,00-0035313,GodwTe00,matched_pfr_id,WR,test,237,22.0,71.0,184.0,4.55,,36.5,117.0,6.96,,0
+2019,7,239,MIN,Dillon Mitchell,Oregon,00-0035002,MitcDi00,matched_pfr_id,WR,test,239,22.0,73.0,197.0,4.46,12.0,36.5,122.0,,4.29,0
+2019,7,247,MIN,Olabisi Johnson,Colorado St.,00-0035006,JohnOl00,matched_pfr_id,WR,test,247,22.0,72.0,204.0,4.51,14.0,38.0,124.0,6.88,4.16,0
+2020,1,12,LVR,Henry Ruggs III,Alabama,00-0036357,RuggHe00,matched_pfr_id,WR,test,12,21.0,71.0,188.0,4.27,,42.0,131.0,,,0
+2020,1,15,DEN,Jerry Jeudy,Alabama,00-0036407,JeudJe00,matched_pfr_id,WR,test,15,21.0,73.0,193.0,4.45,,35.0,120.0,,4.53,1
+2020,1,17,DAL,CeeDee Lamb,Oklahoma,00-0036358,LambCe00,matched_pfr_id,WR,test,17,21.0,74.0,198.0,4.5,11.0,34.5,124.0,,,1
+2020,1,21,PHI,Jalen Reagor,TCU,00-0036387,ReagJa00,matched_pfr_id,WR,test,21,21.0,71.0,206.0,4.47,17.0,42.0,138.0,7.31,4.46,0
+2020,1,22,MIN,Justin Jefferson,LSU,00-0036322,JeffJu00,matched_pfr_id,WR,test,22,21.0,73.0,202.0,4.43,,37.5,126.0,,,1
+2020,1,25,SFO,Brandon Aiyuk,Arizona St.,00-0036261,AiyuBr00,matched_pfr_id,WR,test,25,22.0,72.0,205.0,4.5,11.0,40.0,128.0,,,1
+2020,2,33,CIN,Tee Higgins,Clemson,00-0036410,HiggTe00,matched_pfr_id,WR,test,33,21.0,76.0,216.0,,,,,,,1
+2020,2,34,IND,Michael Pittman Jr.,USC,00-0036252,PittMi01,matched_pfr_id,WR,test,34,22.0,76.0,223.0,4.52,13.0,36.5,121.0,6.96,4.14,1
+2020,2,42,JAX,Laviska Shenault Jr.,Colorado,00-0036268,ShenLa00,matched_pfr_id,WR,test,42,21.0,73.0,227.0,4.58,17.0,,,,,1
+2020,2,46,DEN,KJ Hamler,Penn St.,00-0036412,HamlKJ00,matched_pfr_id,WR,test,46,21.0,69.0,178.0,,15.0,,,,,0
+2020,2,49,PIT,Chase Claypool,Notre Dame,00-0036326,ClayCh01,matched_pfr_id,WR,test,49,22.0,76.0,238.0,4.42,19.0,40.5,126.0,,,1
+2020,2,57,LAR,Van Jefferson,Florida,00-0036415,JeffVa00,matched_pfr_id,WR,test,57,24.0,73.0,200.0,,,,,,,1
+2020,2,59,NYJ,Denzel Mims,Baylor,00-0036255,MimsDe00,matched_pfr_id,WR,test,59,22.0,75.0,207.0,4.38,16.0,38.5,131.0,6.66,4.43,0
+2020,3,80,LVR,Lynn Bowden Jr.,Kentucky,00-0036364,BowdLy00,matched_pfr_id,WR,test,80,22.0,71.0,204.0,,13.0,,,,,0
+2020,3,81,LVR,Bryan Edwards,South Carolina,00-0036365,EdwaBr01,matched_pfr_id,WR,test,81,21.0,75.0,212.0,,,,,,,1
+2020,3,92,BAL,Devin Duvernay,Texas,00-0036331,DuveDe00,matched_pfr_id,WR,test,92,22.0,70.0,200.0,4.39,,35.5,123.0,7.13,4.2,0
+2020,4,128,BUF,Gabe Davis,Central Florida,00-0036196,DaviGa01,matched_pfr_id,WR,test,128,21.0,74.0,216.0,4.54,14.0,35.0,124.0,7.08,4.59,1
+2020,4,142,WAS,Antonio Gandy-Golden,Liberty,00-0036340,GandAn00,matched_pfr_id,WR,test,142,22.0,76.0,223.0,4.6,22.0,36.0,127.0,7.33,4.55,0
+2020,5,151,LAC,Joe Reed,Virginia,00-0036377,ReedJo03,matched_pfr_id,WR,test,151,22.0,72.0,224.0,4.47,21.0,38.0,123.0,,,0
+2020,5,161,TAM,Tyler Johnson,Minnesota,00-0036427,JohnTy00,matched_pfr_id,WR,test,161,22.0,73.0,206.0,,,,,,,0
+2020,5,165,JAX,Collin Johnson,Texas,00-0036254,JohnCo01,matched_pfr_id,WR,test,165,22.0,78.0,222.0,,17.0,,,,,0
+2020,5,166,DET,Quintez Cephus,Wisconsin,00-0036277,CephQu00,matched_pfr_id,WR,test,166,22.0,73.0,202.0,4.73,23.0,38.5,124.0,7.2,4.33,0
+2020,5,168,PHI,John Hightower,Boise St.,00-0036398,HighJo00,matched_pfr_id,WR,test,168,24.0,73.0,189.0,4.43,,38.5,122.0,7.07,4.21,0
+2020,5,171,HOU,Isaiah Coulter,Rhode Island,00-0036308,CoulIs00,matched_pfr_id,WR,test,171,21.0,74.0,198.0,4.45,,36.0,121.0,7.28,4.62,0
+2020,5,173,CHI,Darnell Mooney,Tulane,00-0036309,MoonDa00,matched_pfr_id,WR,test,173,22.0,70.0,176.0,4.38,9.0,37.0,124.0,,,1
+2020,5,176,MIN,K.J. Osborn,Miami (FL),00-0036345,OsboKJ00,matched_pfr_id,WR,test,176,23.0,71.0,203.0,4.48,18.0,37.5,123.0,7.0,4.35,1
+2020,6,187,CLE,Donovan Peoples-Jones,Michigan,00-0036233,PeopDo00,matched_pfr_id,WR,test,187,21.0,74.0,212.0,4.48,,44.5,139.0,,,1
+2020,6,200,PHI,Quez Watkins,Southern Miss,00-0036271,WatkQu00,matched_pfr_id,WR,test,200,22.0,72.0,185.0,4.35,,36.5,125.0,7.28,4.36,1
+2020,6,201,BAL,James Proche,SMU,00-0036133,ProcJa00,matched_pfr_id,WR,test,201,23.0,71.0,201.0,,20.0,34.5,,7.27,4.4,0
+2020,6,207,BUF,Isaiah Hodgins,Oregon St.,00-0036165,HodgIs00,matched_pfr_id,WR,test,207,21.0,76.0,210.0,4.61,9.0,36.5,124.0,7.01,4.12,0
+2020,6,212,IND,Dezmon Patmon,Washington St.,00-0036228,PatmDe00,matched_pfr_id,WR,test,212,22.0,76.0,225.0,4.48,15.0,36.0,132.0,7.28,4.38,0
+2020,6,214,SEA,Freddie Swain,Florida,00-0036247,SwaiFr00,matched_pfr_id,WR,test,214,22.0,72.0,197.0,4.46,16.0,36.5,124.0,7.05,4.26,0
+2020,7,217,SFO,Jauan Jennings,Tennessee,00-0036259,JennJa00,matched_pfr_id,WR,test,217,23.0,75.0,215.0,4.72,,29.0,119.0,,,0
+2020,7,220,LAC,K.J. Hill,Ohio St.,00-0036382,HillKJ00,matched_pfr_id,WR,test,220,22.0,72.0,196.0,4.6,17.0,32.5,114.0,,,0
+2020,7,252,DEN,Tyrie Cleveland,Florida,00-0036439,ClevTy00,matched_pfr_id,WR,test,252,22.0,74.0,209.0,4.46,13.0,39.5,126.0,,,0
+2021,1,5,CIN,Ja'Marr Chase,LSU,00-0036900,ChasJa00,matched_pfr_id,WR,test,5,21.0,72.0,201.0,4.34,,41.0,132.0,6.96,3.99,1
+2021,1,20,NYG,Kadarius Toney,Florida,00-0036913,ToneKa00,matched_pfr_id,WR,test,20,22.0,71.0,193.0,4.39,9.0,39.5,136.0,6.88,4.25,0
+2021,1,27,BAL,Rashod Bateman,Minnesota,00-0036550,BateRa00,matched_pfr_id,WR,test,27,21.0,72.0,190.0,4.39,,36.0,123.0,,,1
+2021,2,34,NYJ,Elijah Moore,Mississippi,00-0036980,MoorEl00,matched_pfr_id,WR,test,34,21.0,,,4.35,17.0,36.0,121.0,6.63,4.07,1
+2021,2,49,ARI,Rondale Moore,Purdue,00-0036936,MoorRo02,matched_pfr_id,WR,test,49,21.0,67.0,180.0,4.28,,42.5,,6.65,4.06,0
+2021,2,56,SEA,D'Wayne Eskridge,Western Michigan,00-0036620,EskrDW00,matched_pfr_id,WR,test,56,24.0,68.0,190.0,4.38,,35.0,124.0,6.93,4.22,0
+2021,2,57,LAR,Tutu Atwell,Louisville,00-0036849,AtweTu00,matched_pfr_id,WR,test,57,21.0,68.0,155.0,4.42,,33.0,117.0,6.89,4.14,0
+2021,2,59,CAR,Terrace Marshall Jr.,LSU,00-0036955,MarsTe00,matched_cfb_id,WR,test,59,21.0,74.0,205.0,4.4,19.0,39.0,125.0,,,0
+2021,3,82,WAS,Dyami Brown,North Carolina,00-0036626,BrowDy00,matched_pfr_id,WR,test,82,21.0,72.0,189.0,4.46,18.0,35.0,128.0,6.87,4.35,0
+2021,3,85,GNB,Amari Rodgers,Clemson,00-0036991,RodgAm00,matched_pfr_id,WR,test,85,21.0,69.0,212.0,4.52,19.0,33.0,121.0,7.07,4.31,0
+2021,3,89,HOU,Nico Collins,Michigan,00-0036554,CollNi00,matched_pfr_id,WR,test,89,22.0,76.0,215.0,4.43,14.0,37.5,125.0,6.78,4.29,1
+2021,3,91,CLE,Anthony Schwartz,Auburn,00-0036999,SchwAn00,matched_pfr_id,WR,test,91,21.0,72.0,186.0,4.27,,32.0,123.0,7.13,4.25,0
+2021,4,109,TEN,Dez Fitzpatrick,Louisville,00-0036627,FitzDe00,matched_pfr_id,WR,test,109,23.0,73.0,208.0,4.43,,35.0,,7.09,4.26,0
+2021,4,112,DET,Amon-Ra St. Brown,USC,00-0036963,StxxAm00,matched_pfr_id,WR,test,112,21.0,71.0,197.0,4.51,20.0,38.5,127.0,6.88,4.17,1
+2021,4,129,TAM,Jaelon Darden,North Texas,00-0036877,DardJa00,matched_pfr_id,WR,test,129,22.0,67.0,174.0,4.47,,35.5,122.0,6.66,3.98,0
+2021,4,131,BAL,Tylan Wallace,Oklahoma St.,00-0036630,WallTy00,matched_pfr_id,WR,test,131,22.0,71.0,194.0,4.48,11.0,33.0,112.0,6.97,4.25,0
+2021,4,141,LAR,Jacob Harris,Central Florida,00-0036918,HarrJa03,matched_cfb_id,WR,test,141,24.0,77.0,219.0,4.39,15.0,40.5,133.0,6.54,4.31,0
+2021,5,157,MIN,Ihmir Smith-Marsette,Iowa,00-0036635,SmitIh00,matched_pfr_id,WR,test,157,22.0,72.0,181.0,4.43,,37.0,124.0,7.0,4.2,0
+2021,5,179,DAL,Simi Fehoko,Stanford,00-0036646,FehoSi00,matched_pfr_id,WR,test,179,23.0,75.0,222.0,4.44,16.0,34.5,120.0,6.78,4.26,0
+2021,5,181,KAN,Cornell Powell,Clemson,00-0036647,PoweCo00,matched_pfr_id,WR,test,181,23.0,72.0,204.0,4.53,16.0,36.5,128.0,7.03,4.21,0
+2021,6,187,ATL,Frank Darby,Arizona St.,00-0036951,DarbFr00,matched_pfr_id,WR,test,187,23.0,72.0,201.0,4.56,19.0,34.5,117.0,7.05,4.25,0
+2021,6,203,BUF,Marquez Stevenson,Houston,00-0036571,StevMa00,matched_pfr_id,WR,test,203,23.0,70.0,180.0,4.48,,33.0,122.0,6.76,4.14,0
+2021,6,205,TEN,Racey McMath,LSU,00-0036652,McMaRa00,matched_pfr_id,WR,test,205,22.0,74.0,217.0,4.36,,34.0,124.0,7.38,4.38,0
+2021,6,209,JAX,Jalen Camp,Georgia Tech,00-0036858,CampJa03,matched_cfb_id,WR,test,209,23.0,73.0,226.0,4.48,29.0,39.5,125.0,7.0,4.14,0
+2021,6,219,DEN,Seth Williams,Auburn,00-0036657,WillSe00,matched_pfr_id,WR,test,219,21.0,75.0,211.0,4.49,12.0,37.0,124.0,7.2,4.43,0
+2021,6,221,CHI,Dazz Newsome,North Carolina,00-0036907,NewsDa00,matched_pfr_id,WR,test,221,22.0,70.0,190.0,4.59,12.0,34.0,121.0,7.38,4.38,0
+2021,7,242,NWE,Tre Nixon,Central Florida,00-0036536,NixoTr01,matched_pfr_id,WR,test,242,23.0,72.0,187.0,4.44,18.0,35.5,125.0,6.81,4.27,0
+2021,7,249,LAR,Ben Skowronek,Notre Dame,00-0036862,SkowBe00,matched_cfb_id,WR,test,249,24.0,74.0,220.0,,13.0,,,,,0
+2021,7,255,NOR,Kawaan Baker,South Alabama,00-0036939,BakeKa00,matched_cfb_id,WR,test,255,23.0,72.0,210.0,4.44,21.0,39.5,129.0,7.42,4.41,0
+2021,7,258,WAS,Dax Milne,BYU,00-0036671,MilnDa00,matched_pfr_id,WR,test,258,22.0,,,4.54,14.0,31.0,114.0,,4.19,0
+2022,1,8,ATL,Drake London,USC,00-0037238,LondDr00,matched_pfr_id,WR,test,8,21.0,76.0,219.0,,,,,,,1
+2022,1,10,NYJ,Garrett Wilson,Ohio St.,00-0037740,WilsGa00,matched_pfr_id,WR,test,10,22.0,72.0,183.0,4.38,,36.0,123.0,,4.36,1
+2022,1,11,NOR,Chris Olave,Ohio St.,00-0037239,OlavCh00,matched_pfr_id,WR,test,11,22.0,72.0,187.0,4.39,,32.0,124.0,,,1
+2022,1,12,DET,Jameson Williams,Alabama,00-0037240,WillJa11,matched_pfr_id,WR,test,12,21.0,74.0,179.0,,,,,,,1
+2022,1,16,WAS,Jahan Dotson,Penn St.,00-0037741,DotsJa00,matched_pfr_id,WR,test,16,22.0,71.0,178.0,4.43,,36.0,121.0,7.28,,1
+2022,1,18,TEN,Treylon Burks,Arkansas,00-0037742,BurkTr00,matched_pfr_id,WR,test,18,22.0,74.0,225.0,4.55,,33.0,122.0,7.28,,0
+2022,2,34,GNB,Christian Watson,North Dakota St.,00-0038124,WatsCh00,matched_pfr_id,WR,test,34,23.0,76.0,208.0,4.36,,38.5,136.0,,,1
+2022,2,43,NYG,Wan'Dale Robinson,Kentucky,00-0038117,RobiWa01,matched_pfr_id,WR,test,43,21.0,68.0,178.0,4.44,,34.5,118.0,,,1
+2022,2,44,HOU,John Metchie,Alabama,00-0037614,MetcJo00,matched_pfr_id,WR,test,44,22.0,71.0,187.0,,,,,,,0
+2022,2,50,NWE,Tyquan Thornton,Baylor,00-0038104,ThorTy00,matched_pfr_id,WR,test,50,22.0,74.0,181.0,4.28,,36.5,130.0,,,0
+2022,2,52,PIT,George Pickens,Georgia,00-0037247,PickGe00,matched_pfr_id,WR,test,52,21.0,75.0,195.0,4.47,,33.0,125.0,,,1
+2022,2,53,IND,Alec Pierce,Cincinnati,00-0037664,PierAl00,matched_pfr_id,WR,test,53,22.0,75.0,211.0,4.41,,40.5,129.0,7.13,4.28,1
+2022,2,54,KAN,Skyy Moore,Western Michigan,00-0038090,MoorSk01,matched_pfr_id,WR,test,54,21.0,70.0,195.0,4.41,,34.5,125.0,7.13,4.32,0
+2022,3,71,CHI,Velus Jones Jr.,Tennessee,00-0037745,JoneVe00,matched_pfr_id,WR,test,71,25.0,72.0,204.0,4.31,,33.0,121.0,,,0
+2022,3,88,DAL,Jalen Tolbert,South Alabama,00-0037666,TolbJa00,matched_pfr_id,WR,test,88,23.0,73.0,194.0,4.49,,36.0,123.0,7.08,,1
+2022,3,99,CLE,David Bell,Purdue,00-0037257,BellDa02,matched_pfr_id,WR,test,99,21.0,73.0,212.0,4.65,,33.0,118.0,7.14,4.57,0
+2022,3,105,SFO,Danny Gray,SMU,00-0037828,GrayDa02,matched_pfr_id,WR,test,105,23.0,72.0,186.0,4.33,,34.0,126.0,,,0
+2022,4,125,MIA,Erik Ezukanma,Texas Tech,00-0038092,EzukEr00,matched_pfr_id,WR,test,125,22.0,74.0,209.0,,,36.5,126.0,,4.38,0
+2022,4,132,GNB,Romeo Doubs,Nevada,00-0037816,DoubRo00,matched_pfr_id,WR,test,132,22.0,74.0,201.0,,,,,,,1
+2022,4,138,PIT,Calvin Austin III,Memphis,00-0037837,AustCa00,matched_pfr_id,WR,test,138,23.0,68.0,170.0,4.32,,39.0,135.0,6.65,4.07,1
+2022,5,148,BUF,Khalil Shakir,Boise St.,00-0037261,ShakKh00,matched_pfr_id,WR,test,148,22.0,72.0,196.0,4.43,,34.5,124.0,7.28,4.21,1
+2022,5,163,TEN,Kyle Philips,UCLA,00-0037273,PhilKy01,matched_pfr_id,WR,test,163,23.0,71.0,189.0,4.58,,33.5,124.0,,,0
+2022,6,191,MIN,Jalen Nailor,Michigan St.,00-0037291,NailJa00,matched_pfr_id,WR,test,191,23.0,71.0,186.0,4.5,,38.0,128.0,7.03,4.28,0
+2022,6,202,CLE,Michael Woods II,Oklahoma,00-0037300,WoodMi00,matched_pfr_id,WR,test,202,22.0,73.0,204.0,4.55,,34.5,125.0,,,0
+2022,7,229,SEA,Bo Melton,Rutgers,00-0037091,MeltBo00,matched_pfr_id,WR,test,229,23.0,71.0,189.0,4.34,,38.0,121.0,6.98,,0
+2023,1,20,SEA,Jaxon Smith-Njigba,Ohio St.,00-0038543,SmitJa06,matched_pfr_id,WR,test,20,21.0,73.0,196.0,,,35.0,125.0,6.57,3.93,1
+2023,1,21,LAC,Quentin Johnston,TCU,00-0038544,JohnQu02,matched_pfr_id,WR,test,21,22.0,75.0,208.0,,,40.5,134.0,,,1
+2023,1,22,BAL,Zay Flowers,Boston Col.,00-0039064,FlowZa00,matched_pfr_id,WR,test,22,22.0,69.0,182.0,4.42,,35.5,127.0,,,1
+2023,1,23,MIN,Jordan Addison,USC,00-0038994,AddiJo00,matched_pfr_id,WR,test,23,21.0,71.0,173.0,4.49,,34.0,122.0,,,1
+2023,2,39,CAR,Jonathan Mingo,Mississippi,00-0039062,MingJo00,matched_pfr_id,WR,test,39,22.0,74.0,220.0,4.46,22.0,39.5,129.0,,,0
+2023,2,50,GNB,Jayden Reed,Michigan St.,00-0039146,ReedJa03,matched_pfr_id,WR,test,50,23.0,71.0,187.0,4.45,,33.5,121.0,,4.29,1
+2023,2,55,KAN,Rashee Rice,SMU,00-0039067,RiceRa01,matched_pfr_id,WR,test,55,23.0,73.0,204.0,4.51,,41.0,128.0,,,1
+2023,2,63,DEN,Marvin Mims,Oklahoma,00-0038976,MimsMa00,matched_pfr_id,WR,test,63,21.0,71.0,183.0,4.38,,39.5,129.0,6.9,,1
+2023,3,69,HOU,Tank Dell,Houston,00-0038977,DellNa00,matched_pfr_id,WR,test,69,23.0,68.0,165.0,4.49,,,121.0,,,1
+2023,3,73,NYG,Jalin Hyatt,Tennessee,00-0038938,HyatJa00,matched_pfr_id,WR,test,73,21.0,72.0,176.0,4.4,,40.0,135.0,,,0
+2023,3,74,CLE,Cedric Tillman,Tennessee,00-0038979,TillCe01,matched_pfr_id,WR,test,74,23.0,75.0,213.0,4.54,,37.0,128.0,,,0
+2023,3,79,IND,Josh Downs,North Carolina,00-0038997,DownJo00,matched_pfr_id,WR,test,79,22.0,69.0,171.0,4.48,,38.5,131.0,,,1
+2023,3,94,ARI,Michael Wilson,Stanford,00-0038559,WilsMi02,matched_pfr_id,WR,test,94,23.0,74.0,213.0,4.58,23.0,37.5,125.0,,4.27,1
+2023,3,100,LVR,Tre Tucker,Cincinnati,00-0038563,TuckTr00,matched_pfr_id,WR,test,100,22.0,69.0,182.0,4.4,,37.5,124.0,,,1
+2023,4,125,LAC,Derius Davis,TCU,00-0038573,DaviDe02,matched_pfr_id,WR,test,125,22.0,68.0,165.0,4.36,,,,,4.38,0
+2023,4,131,CIN,Charlie Jones,Purdue,00-0038576,JoneCh11,matched_pfr_id,WR,test,131,24.0,71.0,175.0,4.43,13.0,36.5,124.0,,,0
+2023,4,133,CHI,Tyler Scott,Cincinnati,00-0038941,ScotTy00,matched_pfr_id,WR,test,133,21.0,70.0,177.0,4.44,,39.5,133.0,,,0
+2023,5,150,BUF,Justin Shorter,Florida,00-0038590,ShorJu00,matched_pfr_id,WR,test,150,23.0,76.0,229.0,4.55,18.0,35.5,126.0,,,0
+2023,5,159,GNB,Dontayvion Wicks,Virginia,00-0038393,WickDo00,matched_pfr_id,WR,test,159,22.0,73.0,206.0,4.62,,39.0,130.0,,,1
+2023,5,177,LAR,Puka Nacua,BYU,00-0039075,NacuPu00,matched_pfr_id,WR,test,177,22.0,74.0,201.0,,,,,,,1
+2023,6,185,JAX,Parker Washington,Penn St.,00-0038606,WashPa01,matched_pfr_id,WR,test,185,21.0,70.0,204.0,,16.0,,,,,1
+2023,6,187,NWE,Kayshon Boutte,LSU,00-0038608,BoutKa00,matched_pfr_id,WR,test,187,21.0,71.0,195.0,4.5,,29.0,118.0,,4.25,1
+2023,6,191,TAM,Trey Palmer,Nebraska,00-0039052,PalmTr00,matched_pfr_id,WR,test,191,22.0,72.0,192.0,4.33,,,,,,0
+2023,6,195,NOR,A.T. Perry,Wake Forest,00-0038612,PerrAT00,matched_pfr_id,WR,test,195,23.0,76.0,198.0,4.47,,35.0,133.0,,,0
+2023,6,197,MIA,Elijah Higgins,Stanford,00-0039041,HiggEl00,matched_pfr_id,WR,test,197,22.0,75.0,235.0,4.54,,35.0,126.0,7.01,,0
+2023,6,205,HOU,Xavier Hutchinson,Iowa St.,00-0038618,HutcXa00,matched_pfr_id,WR,test,205,23.0,74.0,203.0,4.53,,36.0,116.0,6.91,4.35,0
+2023,6,206,CIN,Andrei Iosivas,Princeton,00-0038619,IosiAn00,matched_manual_alias,WR,test,206,23.0,75.0,205.0,4.43,19.0,39.0,128.0,6.85,4.12,0
+2023,6,210,NWE,DeMario Douglas,Liberty,00-0038621,DougDe00,matched_cfb_id,WR,test,210,22.0,68.0,179.0,4.44,,39.5,134.0,,4.29,1
+2023,7,219,DET,Antoine Green,North Carolina,00-0038627,GreeAn00,matched_pfr_id,WR,test,219,23.0,74.0,199.0,4.47,,33.5,123.0,6.99,4.27,0
+2023,7,244,DAL,Jalen Brooks,South Carolina,00-0038640,BrooJa03,matched_pfr_id,WR,test,244,23.0,73.0,201.0,4.69,,35.0,130.0,7.15,4.31,0
+2023,7,253,SFO,Ronnie Bell,Michigan,00-0038647,BellRo01,matched_pfr_id,WR,test,253,23.0,72.0,191.0,4.54,14.0,38.5,120.0,6.98,4.15,0
+2023,7,256,GNB,Grant Dubose,Charlotte,00-0038507,DuboGr00,matched_cfb_id,WR,test,256,22.0,74.0,201.0,4.57,,35.0,125.0,6.89,4.32,0

@@ -1,0 +1,2288 @@
+[
+  {
+    "year": 2016,
+    "team": "Alabama",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 1,
+    "rating": 28.5
+  },
+  {
+    "year": 2016,
+    "team": "Clemson",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 2,
+    "rating": 22.3
+  },
+  {
+    "year": 2016,
+    "team": "Washington",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 3,
+    "rating": 21.9
+  },
+  {
+    "year": 2016,
+    "team": "Michigan",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 4,
+    "rating": 20.2
+  },
+  {
+    "year": 2016,
+    "team": "Ohio State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 5,
+    "rating": 19.3
+  },
+  {
+    "year": 2016,
+    "team": "LSU",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 6,
+    "rating": 17.8
+  },
+  {
+    "year": 2016,
+    "team": "Florida State",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 7,
+    "rating": 17.7
+  },
+  {
+    "year": 2016,
+    "team": "USC",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 8,
+    "rating": 17.3
+  },
+  {
+    "year": 2016,
+    "team": "Oklahoma",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 9,
+    "rating": 16.5
+  },
+  {
+    "year": 2016,
+    "team": "Miami",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 10,
+    "rating": 15.7
+  },
+  {
+    "year": 2016,
+    "team": "Wisconsin",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 11,
+    "rating": 15.3
+  },
+  {
+    "year": 2016,
+    "team": "Penn State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 12,
+    "rating": 15.2
+  },
+  {
+    "year": 2016,
+    "team": "Louisville",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 13,
+    "rating": 14.2
+  },
+  {
+    "year": 2016,
+    "team": "Oklahoma State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 14,
+    "rating": 13.9
+  },
+  {
+    "year": 2016,
+    "team": "Auburn",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 15,
+    "rating": 13.1
+  },
+  {
+    "year": 2016,
+    "team": "Colorado",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 16,
+    "rating": 12.8
+  },
+  {
+    "year": 2016,
+    "team": "Virginia Tech",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 17,
+    "rating": 12.1
+  },
+  {
+    "year": 2016,
+    "team": "Stanford",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 18,
+    "rating": 11.9
+  },
+  {
+    "year": 2016,
+    "team": "Western Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 19,
+    "rating": 11.8
+  },
+  {
+    "year": 2016,
+    "team": "North Carolina",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 20,
+    "rating": 11.6
+  },
+  {
+    "year": 2016,
+    "team": "Washington State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 21,
+    "rating": 11.2
+  },
+  {
+    "year": 2016,
+    "team": "Tennessee",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 22,
+    "rating": 11.1
+  },
+  {
+    "year": 2016,
+    "team": "Florida",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 23,
+    "rating": 11
+  },
+  {
+    "year": 2016,
+    "team": "Texas A&M",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 24,
+    "rating": 10.6
+  },
+  {
+    "year": 2016,
+    "team": "West Virginia",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 25,
+    "rating": 10.4
+  },
+  {
+    "year": 2016,
+    "team": "Kansas State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 26,
+    "rating": 9.9
+  },
+  {
+    "year": 2016,
+    "team": "Pittsburgh",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 27,
+    "rating": 9.2
+  },
+  {
+    "year": 2016,
+    "team": "Temple",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "East",
+    "ranking": 28,
+    "rating": 8.7
+  },
+  {
+    "year": 2016,
+    "team": "Iowa",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 29,
+    "rating": 8.1
+  },
+  {
+    "year": 2016,
+    "team": "NC State",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 29,
+    "rating": 8.1
+  },
+  {
+    "year": 2016,
+    "team": "Western Kentucky",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 31,
+    "rating": 7.8
+  },
+  {
+    "year": 2016,
+    "team": "South Florida",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "East",
+    "ranking": 31,
+    "rating": 7.8
+  },
+  {
+    "year": 2016,
+    "team": "Utah",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 31,
+    "rating": 7.8
+  },
+  {
+    "year": 2016,
+    "team": "Minnesota",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 34,
+    "rating": 7.5
+  },
+  {
+    "year": 2016,
+    "team": "BYU",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 35,
+    "rating": 7
+  },
+  {
+    "year": 2016,
+    "team": "Tulsa",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "West",
+    "ranking": 36,
+    "rating": 6.8
+  },
+  {
+    "year": 2016,
+    "team": "App State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 37,
+    "rating": 6.6
+  },
+  {
+    "year": 2016,
+    "team": "Northwestern",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 38,
+    "rating": 6.5
+  },
+  {
+    "year": 2016,
+    "team": "Boise State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 39,
+    "rating": 6.3
+  },
+  {
+    "year": 2016,
+    "team": "Georgia Tech",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 40,
+    "rating": 6
+  },
+  {
+    "year": 2016,
+    "team": "Nebraska",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 41,
+    "rating": 5.9
+  },
+  {
+    "year": 2016,
+    "team": "Houston",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "West",
+    "ranking": 42,
+    "rating": 5.8
+  },
+  {
+    "year": 2016,
+    "team": "Toledo",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 42,
+    "rating": 5.8
+  },
+  {
+    "year": 2016,
+    "team": "Ole Miss",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 44,
+    "rating": 5.6
+  },
+  {
+    "year": 2016,
+    "team": "Notre Dame",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 44,
+    "rating": 5.6
+  },
+  {
+    "year": 2016,
+    "team": "San Diego State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 46,
+    "rating": 5.3
+  },
+  {
+    "year": 2016,
+    "team": "Baylor",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 47,
+    "rating": 5
+  },
+  {
+    "year": 2016,
+    "team": "TCU",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 48,
+    "rating": 4.4
+  },
+  {
+    "year": 2016,
+    "team": "Texas Tech",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 49,
+    "rating": 3.5
+  },
+  {
+    "year": 2016,
+    "team": "Texas",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 50,
+    "rating": 3.2
+  },
+  {
+    "year": 2016,
+    "team": "Arkansas",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 50,
+    "rating": 3.2
+  },
+  {
+    "year": 2016,
+    "team": "Navy",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "West",
+    "ranking": 52,
+    "rating": 2.8
+  },
+  {
+    "year": 2016,
+    "team": "Memphis",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "West",
+    "ranking": 53,
+    "rating": 2.5
+  },
+  {
+    "year": 2016,
+    "team": "UCLA",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 54,
+    "rating": 2.3
+  },
+  {
+    "year": 2016,
+    "team": "Georgia",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 55,
+    "rating": 2
+  },
+  {
+    "year": 2016,
+    "team": "Mississippi State",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 56,
+    "rating": 1.9
+  },
+  {
+    "year": 2016,
+    "team": "Troy",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 57,
+    "rating": 1.6
+  },
+  {
+    "year": 2016,
+    "team": "California",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 58,
+    "rating": 1.5
+  },
+  {
+    "year": 2016,
+    "team": "North Dakota State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 59,
+    "rating": 1.4
+  },
+  {
+    "year": 2016,
+    "team": "Colorado State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 60,
+    "rating": 1
+  },
+  {
+    "year": 2016,
+    "team": "Louisiana Tech",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 61,
+    "rating": 0.8
+  },
+  {
+    "year": 2016,
+    "team": "Vanderbilt",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 62,
+    "rating": 0.5
+  },
+  {
+    "year": 2016,
+    "team": "Air Force",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 62,
+    "rating": 0.5
+  },
+  {
+    "year": 2016,
+    "team": "Oregon",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 64,
+    "rating": 0.3
+  },
+  {
+    "year": 2016,
+    "team": "Eastern Washington",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 65,
+    "rating": -0.2
+  },
+  {
+    "year": 2016,
+    "team": "UCF",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "East",
+    "ranking": 65,
+    "rating": -0.2
+  },
+  {
+    "year": 2016,
+    "team": "Indiana",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 65,
+    "rating": -0.2
+  },
+  {
+    "year": 2016,
+    "team": "Oregon State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 68,
+    "rating": -0.3
+  },
+  {
+    "year": 2016,
+    "team": "Boston College",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 68,
+    "rating": -0.3
+  },
+  {
+    "year": 2016,
+    "team": "Wake Forest",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 70,
+    "rating": -0.4
+  },
+  {
+    "year": 2016,
+    "team": "Duke",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 71,
+    "rating": -0.7
+  },
+  {
+    "year": 2016,
+    "team": "Kentucky",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 72,
+    "rating": -0.9
+  },
+  {
+    "year": 2016,
+    "team": "Michigan State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 73,
+    "rating": -1.1
+  },
+  {
+    "year": 2016,
+    "team": "Iowa State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 74,
+    "rating": -1.8
+  },
+  {
+    "year": 2016,
+    "team": "Maryland",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 75,
+    "rating": -2
+  },
+  {
+    "year": 2016,
+    "team": "Arkansas State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 75,
+    "rating": -2
+  },
+  {
+    "year": 2016,
+    "team": "Wyoming",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 77,
+    "rating": -2.1
+  },
+  {
+    "year": 2016,
+    "team": "Arizona State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 78,
+    "rating": -2.7
+  },
+  {
+    "year": 2016,
+    "team": "James Madison",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 79,
+    "rating": -2.9
+  },
+  {
+    "year": 2016,
+    "team": "Old Dominion",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 80,
+    "rating": -3.3
+  },
+  {
+    "year": 2016,
+    "team": "Army",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 80,
+    "rating": -3.3
+  },
+  {
+    "year": 2016,
+    "team": "New Mexico",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 82,
+    "rating": -3.6
+  },
+  {
+    "year": 2016,
+    "team": "South Carolina",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 83,
+    "rating": -3.8
+  },
+  {
+    "year": 2016,
+    "team": "Ohio",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 84,
+    "rating": -4
+  },
+  {
+    "year": 2016,
+    "team": "Missouri",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 85,
+    "rating": -4.2
+  },
+  {
+    "year": 2016,
+    "team": "Idaho",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 86,
+    "rating": -4.5
+  },
+  {
+    "year": 2016,
+    "team": "Northern Illinois",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 87,
+    "rating": -5
+  },
+  {
+    "year": 2016,
+    "team": "Syracuse",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 88,
+    "rating": -5.1
+  },
+  {
+    "year": 2016,
+    "team": "Youngstown State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 89,
+    "rating": -5.4
+  },
+  {
+    "year": 2016,
+    "team": "SMU",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "West",
+    "ranking": 90,
+    "rating": -5.7
+  },
+  {
+    "year": 2016,
+    "team": "Arizona",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 90,
+    "rating": -5.7
+  },
+  {
+    "year": 2016,
+    "team": "Chattanooga",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 92,
+    "rating": -6.5
+  },
+  {
+    "year": 2016,
+    "team": "Northern Iowa",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 93,
+    "rating": -6.6
+  },
+  {
+    "year": 2016,
+    "team": "Utah State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 94,
+    "rating": -6.7
+  },
+  {
+    "year": 2016,
+    "team": "Georgia Southern",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 94,
+    "rating": -6.7
+  },
+  {
+    "year": 2016,
+    "team": "Central Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 96,
+    "rating": -6.8
+  },
+  {
+    "year": 2016,
+    "team": "Southern Miss",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 97,
+    "rating": -6.9
+  },
+  {
+    "year": 2016,
+    "team": "Tulane",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "West",
+    "ranking": 98,
+    "rating": -7.1
+  },
+  {
+    "year": 2016,
+    "team": "South Dakota State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 99,
+    "rating": -7.3
+  },
+  {
+    "year": 2016,
+    "team": "Middle Tennessee",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 100,
+    "rating": -7.4
+  },
+  {
+    "year": 2016,
+    "team": "Virginia",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 101,
+    "rating": -7.8
+  },
+  {
+    "year": 2016,
+    "team": "UTSA",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 102,
+    "rating": -7.9
+  },
+  {
+    "year": 2016,
+    "team": "Eastern Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 103,
+    "rating": -8
+  },
+  {
+    "year": 2016,
+    "team": "Jacksonville State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 104,
+    "rating": -8.1
+  },
+  {
+    "year": 2016,
+    "team": "Wofford",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 105,
+    "rating": -8.3
+  },
+  {
+    "year": 2016,
+    "team": "Illinois",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 106,
+    "rating": -8.4
+  },
+  {
+    "year": 2016,
+    "team": "Miami (OH)",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 107,
+    "rating": -8.7
+  },
+  {
+    "year": 2016,
+    "team": "Louisiana",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 108,
+    "rating": -8.8
+  },
+  {
+    "year": 2016,
+    "team": "Sam Houston",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 109,
+    "rating": -9.1
+  },
+  {
+    "year": 2016,
+    "team": "Charleston Southern",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 109,
+    "rating": -9.1
+  },
+  {
+    "year": 2016,
+    "team": "Akron",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 111,
+    "rating": -9.4
+  },
+  {
+    "year": 2016,
+    "team": "Hawai'i",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 112,
+    "rating": -9.6
+  },
+  {
+    "year": 2016,
+    "team": "East Carolina",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "East",
+    "ranking": 113,
+    "rating": -9.8
+  },
+  {
+    "year": 2016,
+    "team": "Rutgers",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "East",
+    "ranking": 114,
+    "rating": -10.2
+  },
+  {
+    "year": 2016,
+    "team": "Cincinnati",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "East",
+    "ranking": 114,
+    "rating": -10.2
+  },
+  {
+    "year": 2016,
+    "team": "Ball State",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 116,
+    "rating": -10.7
+  },
+  {
+    "year": 2016,
+    "team": "South Alabama",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 117,
+    "rating": -11
+  },
+  {
+    "year": 2016,
+    "team": "The Citadel",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 118,
+    "rating": -11.1
+  },
+  {
+    "year": 2016,
+    "team": "Kansas",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 118,
+    "rating": -11.1
+  },
+  {
+    "year": 2016,
+    "team": "Coastal Carolina",
+    "classification": "fcs",
+    "conference": "FCS Independents",
+    "division": null,
+    "ranking": 120,
+    "rating": -11.6
+  },
+  {
+    "year": 2016,
+    "team": "Central Arkansas",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 121,
+    "rating": -11.8
+  },
+  {
+    "year": 2016,
+    "team": "Villanova",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 122,
+    "rating": -11.9
+  },
+  {
+    "year": 2016,
+    "team": "Illinois State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 122,
+    "rating": -11.9
+  },
+  {
+    "year": 2016,
+    "team": "Kent State",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 124,
+    "rating": -12
+  },
+  {
+    "year": 2016,
+    "team": "Purdue",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "West",
+    "ranking": 125,
+    "rating": -12.1
+  },
+  {
+    "year": 2016,
+    "team": "Samford",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 126,
+    "rating": -12.2
+  },
+  {
+    "year": 2016,
+    "team": "Georgia State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 127,
+    "rating": -12.3
+  },
+  {
+    "year": 2016,
+    "team": "UNLV",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 127,
+    "rating": -12.3
+  },
+  {
+    "year": 2016,
+    "team": "Bowling Green",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 129,
+    "rating": -12.4
+  },
+  {
+    "year": 2016,
+    "team": "Nevada",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 130,
+    "rating": -12.6
+  },
+  {
+    "year": 2016,
+    "team": "San José State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 131,
+    "rating": -13.4
+  },
+  {
+    "year": 2016,
+    "team": "North Dakota",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 132,
+    "rating": -14.4
+  },
+  {
+    "year": 2016,
+    "team": "Massachusetts",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 133,
+    "rating": -14.8
+  },
+  {
+    "year": 2016,
+    "team": "Richmond",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 134,
+    "rating": -15.1
+  },
+  {
+    "year": 2016,
+    "team": "Western Illinois",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 135,
+    "rating": -15.2
+  },
+  {
+    "year": 2016,
+    "team": "Lehigh",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 135,
+    "rating": -15.2
+  },
+  {
+    "year": 2016,
+    "team": "Cal Poly",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 137,
+    "rating": -15.5
+  },
+  {
+    "year": 2016,
+    "team": "South Dakota",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 138,
+    "rating": -15.6
+  },
+  {
+    "year": 2016,
+    "team": "North Texas",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 139,
+    "rating": -15.7
+  },
+  {
+    "year": 2016,
+    "team": "Montana",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 140,
+    "rating": -15.9
+  },
+  {
+    "year": 2016,
+    "team": "UL Monroe",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 141,
+    "rating": -16.1
+  },
+  {
+    "year": 2016,
+    "team": "UConn",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": "East",
+    "ranking": 141,
+    "rating": -16.1
+  },
+  {
+    "year": 2016,
+    "team": "Marshall",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 143,
+    "rating": -16.2
+  },
+  {
+    "year": 2016,
+    "team": "Charlotte",
+    "classification": null,
+    "conference": null,
+    "division": null,
+    "ranking": 144,
+    "rating": -16.3
+  },
+  {
+    "year": 2016,
+    "team": "Charlotte",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 144,
+    "rating": -16.3
+  },
+  {
+    "year": 2016,
+    "team": "Southern Utah",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 146,
+    "rating": -16.5
+  },
+  {
+    "year": 2016,
+    "team": "New Mexico State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 147,
+    "rating": -16.7
+  },
+  {
+    "year": 2016,
+    "team": "Southern Illinois",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 148,
+    "rating": -16.8
+  },
+  {
+    "year": 2016,
+    "team": "Florida Atlantic",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 148,
+    "rating": -16.8
+  },
+  {
+    "year": 2016,
+    "team": "Furman",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 150,
+    "rating": -16.9
+  },
+  {
+    "year": 2016,
+    "team": "Florida International",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 151,
+    "rating": -17.2
+  },
+  {
+    "year": 2016,
+    "team": "Princeton",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 152,
+    "rating": -17.3
+  },
+  {
+    "year": 2016,
+    "team": "Fresno State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 153,
+    "rating": -17.4
+  },
+  {
+    "year": 2016,
+    "team": "Kennesaw State",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 154,
+    "rating": -17.5
+  },
+  {
+    "year": 2016,
+    "team": "San Diego",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 155,
+    "rating": -17.7
+  },
+  {
+    "year": 2016,
+    "team": "Grambling",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 155,
+    "rating": -17.7
+  },
+  {
+    "year": 2016,
+    "team": "New Hampshire",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 157,
+    "rating": -17.9
+  },
+  {
+    "year": 2016,
+    "team": "UTEP",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 157,
+    "rating": -17.9
+  },
+  {
+    "year": 2016,
+    "team": "Rice",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 159,
+    "rating": -18.3
+  },
+  {
+    "year": 2016,
+    "team": "Liberty",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 160,
+    "rating": -18.7
+  },
+  {
+    "year": 2016,
+    "team": "UAlbany",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 161,
+    "rating": -18.8
+  },
+  {
+    "year": 2016,
+    "team": "Mercer",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 162,
+    "rating": -19.5
+  },
+  {
+    "year": 2016,
+    "team": "UT Martin",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 163,
+    "rating": -19.7
+  },
+  {
+    "year": 2016,
+    "team": "Northern Arizona",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 164,
+    "rating": -19.9
+  },
+  {
+    "year": 2016,
+    "team": "McNeese",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 165,
+    "rating": -20.3
+  },
+  {
+    "year": 2016,
+    "team": "Colgate",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 166,
+    "rating": -20.9
+  },
+  {
+    "year": 2016,
+    "team": "Duquesne",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 167,
+    "rating": -21.2
+  },
+  {
+    "year": 2016,
+    "team": "Indiana State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 168,
+    "rating": -21.3
+  },
+  {
+    "year": 2016,
+    "team": "Saint Francis",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 169,
+    "rating": -21.6
+  },
+  {
+    "year": 2016,
+    "team": "Buffalo",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 170,
+    "rating": -21.7
+  },
+  {
+    "year": 2016,
+    "team": "Maine",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 170,
+    "rating": -21.7
+  },
+  {
+    "year": 2016,
+    "team": "Nicholls",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 172,
+    "rating": -22
+  },
+  {
+    "year": 2016,
+    "team": "Gardner-Webb",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 173,
+    "rating": -22.6
+  },
+  {
+    "year": 2016,
+    "team": "Northern Colorado",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 174,
+    "rating": -22.9
+  },
+  {
+    "year": 2016,
+    "team": "Montana State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 175,
+    "rating": -23.2
+  },
+  {
+    "year": 2016,
+    "team": "Eastern Illinois",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 176,
+    "rating": -23.3
+  },
+  {
+    "year": 2016,
+    "team": "Weber State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 177,
+    "rating": -23.4
+  },
+  {
+    "year": 2016,
+    "team": "Fordham",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 178,
+    "rating": -23.5
+  },
+  {
+    "year": 2016,
+    "team": "Stony Brook",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 179,
+    "rating": -23.7
+  },
+  {
+    "year": 2016,
+    "team": "Tennessee Tech",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 179,
+    "rating": -23.7
+  },
+  {
+    "year": 2016,
+    "team": "William & Mary",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 181,
+    "rating": -23.9
+  },
+  {
+    "year": 2016,
+    "team": "Texas State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 181,
+    "rating": -23.9
+  },
+  {
+    "year": 2016,
+    "team": "Portland State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 183,
+    "rating": -24.1
+  },
+  {
+    "year": 2016,
+    "team": "Pennsylvania",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 183,
+    "rating": -24.1
+  },
+  {
+    "year": 2016,
+    "team": "SE Louisiana",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 185,
+    "rating": -24.2
+  },
+  {
+    "year": 2016,
+    "team": "Missouri State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 186,
+    "rating": -24.3
+  },
+  {
+    "year": 2016,
+    "team": "Dayton",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 187,
+    "rating": -24.8
+  },
+  {
+    "year": 2016,
+    "team": "Delaware",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 188,
+    "rating": -25.2
+  },
+  {
+    "year": 2016,
+    "team": "Southeast Missouri State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 189,
+    "rating": -25.4
+  },
+  {
+    "year": 2016,
+    "team": "North Carolina A&T",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 189,
+    "rating": -25.4
+  },
+  {
+    "year": 2016,
+    "team": "VMI",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 191,
+    "rating": -25.7
+  },
+  {
+    "year": 2016,
+    "team": "Wagner",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 192,
+    "rating": -26.4
+  },
+  {
+    "year": 2016,
+    "team": "UC Davis",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 193,
+    "rating": -26.9
+  },
+  {
+    "year": 2016,
+    "team": "Towson",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 193,
+    "rating": -26.9
+  },
+  {
+    "year": 2016,
+    "team": "Western Carolina",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 195,
+    "rating": -27.2
+  },
+  {
+    "year": 2016,
+    "team": "Bryant",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 196,
+    "rating": -27.4
+  },
+  {
+    "year": 2016,
+    "team": "Harvard",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 197,
+    "rating": -27.6
+  },
+  {
+    "year": 2016,
+    "team": "Southern",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 198,
+    "rating": -28.4
+  },
+  {
+    "year": 2016,
+    "team": "Tennessee State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 199,
+    "rating": -29.2
+  },
+  {
+    "year": 2016,
+    "team": "Bucknell",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 200,
+    "rating": -30.4
+  },
+  {
+    "year": 2016,
+    "team": "Dartmouth",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 201,
+    "rating": -30.6
+  },
+  {
+    "year": 2016,
+    "team": "Monmouth",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 202,
+    "rating": -30.7
+  },
+  {
+    "year": 2016,
+    "team": "Sacred Heart",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 203,
+    "rating": -31.1
+  },
+  {
+    "year": 2016,
+    "team": "Murray State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 204,
+    "rating": -31.2
+  },
+  {
+    "year": 2016,
+    "team": "Stephen F. Austin",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 205,
+    "rating": -31.4
+  },
+  {
+    "year": 2016,
+    "team": "East Tennessee State",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 206,
+    "rating": -31.5
+  },
+  {
+    "year": 2016,
+    "team": "North Carolina Central",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 207,
+    "rating": -31.8
+  },
+  {
+    "year": 2016,
+    "team": "Lamar",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 207,
+    "rating": -31.8
+  },
+  {
+    "year": 2016,
+    "team": "South Carolina State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 209,
+    "rating": -31.9
+  },
+  {
+    "year": 2016,
+    "team": "Eastern Kentucky",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 210,
+    "rating": -32.1
+  },
+  {
+    "year": 2016,
+    "team": "Prairie View A&M",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 211,
+    "rating": -33.5
+  },
+  {
+    "year": 2016,
+    "team": "Abilene Christian",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 212,
+    "rating": -34
+  },
+  {
+    "year": 2016,
+    "team": "Sacramento State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 212,
+    "rating": -34
+  },
+  {
+    "year": 2016,
+    "team": "Idaho State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 214,
+    "rating": -34.4
+  },
+  {
+    "year": 2016,
+    "team": "Alcorn State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 215,
+    "rating": -34.5
+  },
+  {
+    "year": 2016,
+    "team": "Cornell",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 216,
+    "rating": -34.8
+  },
+  {
+    "year": 2016,
+    "team": "Columbia",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 217,
+    "rating": -34.9
+  },
+  {
+    "year": 2016,
+    "team": "Holy Cross",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 218,
+    "rating": -35.4
+  },
+  {
+    "year": 2016,
+    "team": "Drake",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 218,
+    "rating": -35.4
+  },
+  {
+    "year": 2016,
+    "team": "Houston Christian",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 220,
+    "rating": -36.3
+  },
+  {
+    "year": 2016,
+    "team": "Rhode Island",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 221,
+    "rating": -36.6
+  },
+  {
+    "year": 2016,
+    "team": "Robert Morris",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 222,
+    "rating": -36.8
+  },
+  {
+    "year": 2016,
+    "team": "Northwestern State",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 223,
+    "rating": -37
+  },
+  {
+    "year": 2016,
+    "team": "Central Connecticut",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 224,
+    "rating": -37.2
+  },
+  {
+    "year": 2016,
+    "team": "Yale",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 224,
+    "rating": -37.2
+  },
+  {
+    "year": 2016,
+    "team": "Presbyterian",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 226,
+    "rating": -37.3
+  },
+  {
+    "year": 2016,
+    "team": "Brown",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 227,
+    "rating": -37.7
+  },
+  {
+    "year": 2016,
+    "team": "Bethune-Cookman",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 228,
+    "rating": -38.5
+  },
+  {
+    "year": 2016,
+    "team": "Alabama State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 228,
+    "rating": -38.5
+  },
+  {
+    "year": 2016,
+    "team": "Elon",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 228,
+    "rating": -38.5
+  },
+  {
+    "year": 2016,
+    "team": "Incarnate Word",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 231,
+    "rating": -38.6
+  },
+  {
+    "year": 2016,
+    "team": "Lafayette",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 232,
+    "rating": -38.8
+  },
+  {
+    "year": 2016,
+    "team": "Texas Southern",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 233,
+    "rating": -38.9
+  },
+  {
+    "year": 2016,
+    "team": "Georgetown",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 234,
+    "rating": -39
+  },
+  {
+    "year": 2016,
+    "team": "Jacksonville",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 235,
+    "rating": -39.2
+  },
+  {
+    "year": 2016,
+    "team": "Morehead State",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 236,
+    "rating": -39.9
+  },
+  {
+    "year": 2016,
+    "team": "Austin Peay",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 237,
+    "rating": -40.4
+  },
+  {
+    "year": 2016,
+    "team": "Hampton",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 238,
+    "rating": -41
+  },
+  {
+    "year": 2016,
+    "team": "Marist",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 239,
+    "rating": -42
+  },
+  {
+    "year": 2016,
+    "team": "Alabama A&M",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 240,
+    "rating": -44.7
+  },
+  {
+    "year": 2016,
+    "team": "Norfolk State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 241,
+    "rating": -45
+  },
+  {
+    "year": 2016,
+    "team": "Florida A&M",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 241,
+    "rating": -45
+  },
+  {
+    "year": 2016,
+    "team": "Stetson",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 243,
+    "rating": -45.5
+  },
+  {
+    "year": 2016,
+    "team": "Campbell",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 244,
+    "rating": -45.6
+  },
+  {
+    "year": 2016,
+    "team": "Jackson State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 245,
+    "rating": -45.8
+  },
+  {
+    "year": 2016,
+    "team": "Valparaiso",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 246,
+    "rating": -46.8
+  },
+  {
+    "year": 2016,
+    "team": "Butler",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 247,
+    "rating": -47.2
+  },
+  {
+    "year": 2016,
+    "team": "Howard",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 248,
+    "rating": -49
+  },
+  {
+    "year": 2016,
+    "team": "Savannah State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 249,
+    "rating": -50.8
+  },
+  {
+    "year": 2016,
+    "team": "Morgan State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 250,
+    "rating": -53.1
+  },
+  {
+    "year": 2016,
+    "team": "Mississippi Valley State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 251,
+    "rating": -54.3
+  },
+  {
+    "year": 2016,
+    "team": "Delaware State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 252,
+    "rating": -55.5
+  },
+  {
+    "year": 2016,
+    "team": "Davidson",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 253,
+    "rating": -57.1
+  },
+  {
+    "year": 2016,
+    "team": "Arkansas-Pine Bluff",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 254,
+    "rating": -57.5
+  }
+]

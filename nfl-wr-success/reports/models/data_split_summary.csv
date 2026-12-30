@@ -1,0 +1,3 @@
+split,draft_seasons,players,success_500,not_success_500,success_rate
+train,2010;2015,52,21,31,0.403846
+test,2020,35,15,20,0.428571

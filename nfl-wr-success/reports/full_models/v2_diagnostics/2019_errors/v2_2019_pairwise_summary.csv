@@ -1,0 +1,4 @@
+baseline,candidate,baseline_auc,candidate_auc,delta_auc,improved_pairs,worsened_pairs,unchanged_pairs,pair_count
+draft_age,draft_age_efficiency,0.65,0.5357142857142857,-0.11428571428571432,0,16,124,140
+draft_age,draft_age_strength,0.65,0.6214285714285714,-0.02857142857142858,2,6,132,140
+draft_age,draft_age_college_all,0.65,0.5142857142857143,-0.13571428571428568,1,20,119,140

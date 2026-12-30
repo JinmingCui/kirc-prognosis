@@ -1,0 +1,12 @@
+draft_season,draft_pick,pfr_player_id,cfbd_player_id,cfbd_player_name,cfbd_team,cfbd_season,source_url,note
+2015,40,GreeDo00,531380,Dorial Green-Beckham,Missouri,2013,https://www.tennesseetitans.com/news/titans-agree-to-terms-with-wr-dorial-green-beckham-15354096,2014 年转学至 Oklahoma 后因转学规则不能参赛；最后实际参赛赛季为 2013 年 Missouri
+2020,128,DaviGa01,4243537,Gabriel Davis,UCF,2019,https://ucfknights.com/sports/football/roster/player/gabriel-davis,选秀姓名 Gabe Davis 是 Gabriel Davis 的常用简称；UCF 官方名单与 2019 赛季记录一致
+2011,59,LittGr00,237135,Greg Little,North Carolina,2009,https://api.collegefootballdata.com/stats/player/season?year=2009&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；最后实际参赛赛季为 2009 年 North Carolina
+2018,105,CallAn00,3915097,Antonio Callaway,Florida,2016,https://api.collegefootballdata.com/stats/player/season?year=2016&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；最后实际参赛赛季为 2016 年 Florida
+2018,208,WilsCe01,4036335,Cedrick Wilson,Boise State,2017,https://api.collegefootballdata.com/stats/player/season?year=2017&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；选秀姓名的后缀 Jr. 未出现在 CFBD 姓名中
+2019,120,JennGa00,3916071,Gary Jennings,West Virginia,2018,https://api.collegefootballdata.com/stats/player/season?year=2018&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；选秀姓名的后缀 Jr 未出现在 CFBD 姓名中
+2021,5,ChasJa00,4362628,Ja'Marr Chase,LSU,2019,https://api.collegefootballdata.com/stats/player/season?year=2019&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；最后实际参赛赛季为 2019 年 LSU
+2021,57,AtweTu00,4360797,Chatarius Atwell,Louisville,2020,https://api.collegefootballdata.com/stats/player/season?year=2020&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；Tutu Atwell 在 CFBD 中使用本名 Chatarius Atwell
+2021,89,CollNi00,4258173,Nico Collins,Michigan,2019,https://api.collegefootballdata.com/stats/player/season?year=2019&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；最后实际参赛赛季为 2019 年 Michigan
+2022,202,WoodMi00,4360174,Michael Woods,Oklahoma,2021,https://api.collegefootballdata.com/stats/player/season?year=2021&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；选秀姓名的后缀 II 未出现在 CFBD 姓名中
+2023,69,DellNa00,4366031,Nathaniel Dell,Houston,2022,https://api.collegefootballdata.com/stats/player/season?year=2022&category=receiving&seasonType=both,CFBD 原始表已核实为同一球员；Tank Dell 在 CFBD 中使用本名 Nathaniel Dell

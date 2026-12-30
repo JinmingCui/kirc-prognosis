@@ -1,0 +1,11 @@
+rule,value
+evaluation,same rolling origin 2016-2021 as 2.0
+label,success_500_snap_adjusted
+primary_players,248
+primary_successes,90
+weak_school_formula_fixed_before_backtest,"clip(0.70+0.03*SRS,0.20,1.00)"
+heavy_discount_applied_to,"last/career YPR, last/career TD per reception, last team yards share"
+raw_college_totals_used,no
+nfl_labels_used_for_discount,no
+final_model_trained,no; development comparison only
+unseen_test_claim,no

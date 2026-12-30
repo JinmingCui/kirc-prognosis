@@ -1,0 +1,6 @@
+draft_season,draft_pick,player_name,college,pfr_player_id,college_match_status,college_review_reason,decision,exclusion_reason,source_url,note
+2010,88,Andre Roberts,The Citadel,RobeAn00,not_matched,not_matched,exclude_college_features,cfbd_player_missing,https://citadelsports.com/sports/football/roster/andre-roberts/818,CFBD 2009 接球表没有该球员；学校官方资料确认其大学位置为 WR；保留缺失而不填 0
+2010,89,Armanti Edwards,Appalachian St.,EdwaAr00,not_matched,not_matched,exclude_college_features,college_position_qb_and_cfbd_missing,https://www.nfl.com/news/injuries-claim-panthers-qb-moore-lb-connor-for-season-09000d5d81bf5c9b,大学主要担任 QB 且进入 NFL 后转 WR；当前 CFBD 接球表亦无记录；不使用大学接球特征
+2010,198,David Gettis,Baylor,GettDa00,not_matched,not_matched,exclude_college_features,cfbd_player_missing,https://baylorbears.com/sports/track-and-field/roster/david-gettis/2798,CFBD 没有该球员但 Baylor 官方有大学接球数据；保留缺失而不填 0
+2015,139,Rashad Greene,Florida St.,GreeRa00,not_matched,not_matched,exclude_college_features,cfbd_player_missing,https://seminoles.com/honors/florida-state-athletics-hall-of-fame/rashad-greene/390,CFBD 没有该球员但 Florida State 官方有大学接球数据；保留缺失而不填 0
+2015,245,Tre McBride,William & Mary,McBrTr00,not_matched,not_matched,exclude_college_features,cfbd_player_missing,https://tribeathletics.com/sports/football/roster/tre-mcbride/5877,CFBD 没有该球员但 William & Mary 官方有大学接球数据；保留缺失而不填 0

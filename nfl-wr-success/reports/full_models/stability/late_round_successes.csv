@@ -1,0 +1,53 @@
+sample,draft_season,draft_pick,player_name,pfr_player_id,success_500,draft_only_probability_x,draft_only_prediction_x,draft_only_probability_y,draft_only_prediction_y,draft_age_probability,draft_age_prediction,draft_college_probability,draft_college_prediction
+base,2019,66,Diontae Johnson,JohnDi01,1,0.506757,1.000000,,,,,,
+base,2019,76,Terry McLaurin,McLaTe00,1,0.460728,0.000000,,,,,,
+base,2019,149,Hunter Renfrow,RenfHu00,1,0.181853,0.000000,,,,,,
+base,2019,171,Darius Slayton,SlayDa01,1,0.129024,0.000000,,,,,,
+base,2019,184,Travis Fulgham,FulgTr00,1,0.104388,0.000000,,,,,,
+base,2020,81,Bryan Edwards,EdwaBr01,1,0.437914,0.000000,,,,,,
+base,2020,128,Gabe Davis,DaviGa01,1,0.246659,0.000000,,,,,,
+base,2020,173,Darnell Mooney,MoonDa00,1,0.124935,0.000000,,,,,,
+base,2020,176,K.J. Osborn,OsboKJ00,1,0.119010,0.000000,,,,,,
+base,2020,187,Donovan Peoples-Jones,PeopDo00,1,0.099327,0.000000,,,,,,
+base,2020,200,Quez Watkins,WatkQu00,1,0.079842,0.000000,,,,,,
+base,2021,89,Nico Collins,CollNi00,1,0.401989,0.000000,,,,,,
+base,2021,112,Amon-Ra St. Brown,StxxAm00,1,0.305466,0.000000,,,,,,
+base,2022,88,Jalen Tolbert,TolbJa00,1,0.406430,0.000000,,,,,,
+base,2022,132,Romeo Doubs,DoubRo00,1,0.233207,0.000000,,,,,,
+base,2022,138,Calvin Austin III,AustCa00,1,0.214004,0.000000,,,,,,
+base,2022,148,Khalil Shakir,ShakKh00,1,0.184614,0.000000,,,,,,
+base,2023,69,Tank Dell,DellNa00,1,0.492925,0.000000,,,,,,
+base,2023,79,Josh Downs,DownJo00,1,0.447014,0.000000,,,,,,
+base,2023,94,Michael Wilson,WilsMi02,1,0.380033,0.000000,,,,,,
+base,2023,100,Tre Tucker,TuckTr00,1,0.354327,0.000000,,,,,,
+base,2023,159,Dontayvion Wicks,WickDo00,1,0.156002,0.000000,,,,,,
+base,2023,177,Puka Nacua,NacuPu00,1,0.117090,0.000000,,,,,,
+base,2023,185,Parker Washington,WashPa01,1,0.102676,0.000000,,,,,,
+base,2023,187,Kayshon Boutte,BoutKa00,1,0.099327,0.000000,,,,,,
+base,2023,210,DeMario Douglas,DougDe00,1,0.067299,0.000000,,,,,,
+college,2019,66,Diontae Johnson,JohnDi01,1,,,0.552922,1.000000,0.440778,0.000000,0.419244,0.000000
+college,2019,76,Terry McLaurin,McLaTe00,1,,,0.502035,1.000000,0.394311,0.000000,0.063280,0.000000
+college,2019,149,Hunter Renfrow,RenfHu00,1,,,0.184888,0.000000,0.138818,0.000000,0.032042,0.000000
+college,2019,171,Darius Slayton,SlayDa01,1,,,0.126404,0.000000,0.144745,0.000000,0.064713,0.000000
+college,2019,184,Travis Fulgham,FulgTr00,1,,,0.099860,0.000000,0.076250,0.000000,0.052197,0.000000
+college,2020,81,Bryan Edwards,EdwaBr01,1,,,0.476510,0.000000,0.602040,1.000000,0.746297,1.000000
+college,2020,128,Gabe Davis,DaviGa01,1,,,0.258371,0.000000,0.381127,0.000000,0.344465,0.000000
+college,2020,173,Darnell Mooney,MoonDa00,1,,,0.121960,0.000000,0.140075,0.000000,0.143385,0.000000
+college,2020,176,K.J. Osborn,OsboKJ00,1,,,0.115546,0.000000,0.087749,0.000000,0.044986,0.000000
+college,2020,187,Donovan Peoples-Jones,PeopDo00,1,,,0.094483,0.000000,0.166176,0.000000,0.076092,0.000000
+college,2020,200,Quez Watkins,WatkQu00,1,,,0.074074,0.000000,0.088591,0.000000,0.073917,0.000000
+college,2021,89,Nico Collins,CollNi00,1,,,0.435977,0.000000,0.448086,0.000000,0.202747,0.000000
+college,2021,112,Amon-Ra St. Brown,StxxAm00,1,,,0.325744,0.000000,0.455415,0.000000,0.620527,1.000000
+college,2022,88,Jalen Tolbert,TolbJa00,1,,,0.441008,0.000000,0.341034,0.000000,0.513324,1.000000
+college,2022,132,Romeo Doubs,DoubRo00,1,,,0.243021,0.000000,0.262956,0.000000,0.201418,0.000000
+college,2022,138,Calvin Austin III,AustCa00,1,,,0.221181,0.000000,0.165924,0.000000,0.147382,0.000000
+college,2022,148,Khalil Shakir,ShakKh00,1,,,0.187988,0.000000,0.208067,0.000000,0.304604,0.000000
+college,2023,69,Tank Dell,DellNa00,1,,,0.537724,1.000000,0.426690,0.000000,0.660048,1.000000
+college,2023,79,Josh Downs,DownJo00,1,,,0.486713,0.000000,0.495703,0.000000,0.437409,0.000000
+college,2023,94,Michael Wilson,WilsMi02,1,,,0.411037,0.000000,0.315739,0.000000,0.077424,0.000000
+college,2023,100,Tre Tucker,TuckTr00,1,,,0.381713,0.000000,0.396815,0.000000,0.159862,0.000000
+college,2023,159,Dontayvion Wicks,WickDo00,1,,,0.156050,0.000000,0.175526,0.000000,0.111004,0.000000
+college,2023,177,Puka Nacua,NacuPu00,1,,,0.113474,0.000000,0.131112,0.000000,0.055315,0.000000
+college,2023,185,Parker Washington,WashPa01,1,,,0.098038,0.000000,0.171543,0.000000,0.092932,0.000000
+college,2023,187,Kayshon Boutte,BoutKa00,1,,,0.094483,0.000000,0.166176,0.000000,0.066255,0.000000
+college,2023,210,DeMario Douglas,DougDe00,1,,,0.061222,0.000000,0.074317,0.000000,0.123738,0.000000

@@ -1,0 +1,246 @@
+year,team,classification,conference,division,ranking,rating
+2009,Alabama,fbs,SEC,West,1,24.7
+2009,Florida,fbs,SEC,East,2,22.7
+2009,Texas,fbs,Big 12,South,3,21.8
+2009,Virginia Tech,fbs,ACC,Coastal,4,20.1
+2009,TCU,fbs,Mountain West,,5,18.4
+2009,Oklahoma,fbs,Big 12,South,6,16.2
+2009,Oregon,fbs,Pac-10,,7,14.8
+2009,Ohio State,fbs,Big Ten,,8,14.6
+2009,Arkansas,fbs,SEC,West,9,14.0
+2009,Nebraska,fbs,Big 12,North,10,13.9
+2009,Boise State,fbs,Western Athletic,,10,13.9
+2009,Cincinnati,fbs,Big East,,12,13.8
+2009,Penn State,fbs,Big Ten,,13,13.7
+2009,Georgia Tech,fbs,ACC,Coastal,14,12.9
+2009,LSU,fbs,SEC,West,15,12.8
+2009,Pittsburgh,fbs,Big East,,16,12.5
+2009,Clemson,fbs,ACC,Atlantic,17,12.4
+2009,Miami,fbs,ACC,Coastal,18,12.2
+2009,Texas Tech,fbs,Big 12,South,19,11.8
+2009,Ole Miss,fbs,SEC,West,20,11.7
+2009,Stanford,fbs,Pac-10,,21,10.8
+2009,Auburn,fbs,SEC,West,22,9.3
+2009,Tennessee,fbs,SEC,East,23,9.2
+2009,Iowa,fbs,Big Ten,,24,9.0
+2009,USC,fbs,Pac-10,,25,8.6
+2009,North Carolina,fbs,ACC,Coastal,26,8.4
+2009,UConn,fbs,Big East,,26,8.4
+2009,Air Force,fbs,Mountain West,,28,8.1
+2009,BYU,fbs,Mountain West,,29,8.0
+2009,Georgia,fbs,SEC,East,29,8.0
+2009,Oklahoma State,fbs,Big 12,South,31,7.7
+2009,Utah,fbs,Mountain West,,32,7.2
+2009,Wisconsin,fbs,Big Ten,,33,7.1
+2009,Oregon State,fbs,Pac-10,,33,7.1
+2009,Arizona,fbs,Pac-10,,35,6.5
+2009,Notre Dame,fbs,FBS Independents,,36,6.2
+2009,Boston College,fbs,ACC,Atlantic,37,6.1
+2009,West Virginia,fbs,Big East,,37,6.1
+2009,South Carolina,fbs,SEC,East,39,6.0
+2009,Florida State,fbs,ACC,Atlantic,40,5.9
+2009,California,fbs,Pac-10,,41,5.3
+2009,Missouri,fbs,Big 12,North,42,4.9
+2009,Kentucky,fbs,SEC,East,43,4.7
+2009,Central Michigan,fbs,Mid-American,West,44,4.5
+2009,Mississippi State,fbs,SEC,West,44,4.5
+2009,Rutgers,fbs,Big East,,46,4.2
+2009,Navy,fbs,FBS Independents,,46,4.2
+2009,South Florida,fbs,Big East,,48,3.9
+2009,Houston,fbs,Conference USA,West,49,3.7
+2009,Michigan State,fbs,Big Ten,,49,3.7
+2009,Wake Forest,fbs,ACC,Atlantic,51,3.6
+2009,Texas A&M,fbs,Big 12,South,51,3.6
+2009,East Carolina,fbs,Conference USA,East,53,3.4
+2009,Washington,fbs,Pac-10,,54,2.9
+2009,UCLA,fbs,Pac-10,,55,2.7
+2009,Kansas,fbs,Big 12,North,56,2.4
+2009,Villanova,fcs,CAA,South,57,1.7
+2009,Troy,fbs,Sun Belt,,58,1.2
+2009,Nevada,fbs,Western Athletic,,59,1.1
+2009,Fresno State,fbs,Western Athletic,,60,0.8
+2009,Arizona State,fbs,Pac-10,,60,0.8
+2009,Middle Tennessee,fbs,Sun Belt,,62,0.1
+2009,Purdue,fbs,Big Ten,,63,-0.1
+2009,Minnesota,fbs,Big Ten,,64,-0.5
+2009,Kansas State,fbs,Big 12,North,65,-0.7
+2009,Southern Miss,fbs,Conference USA,East,66,-0.9
+2009,William & Mary,fcs,CAA,South,67,-1.3
+2009,Michigan,fbs,Big Ten,,67,-1.3
+2009,Virginia,fbs,ACC,Coastal,69,-1.5
+2009,Temple,fbs,Mid-American,East,70,-2.2
+2009,Louisiana Tech,fbs,Western Athletic,,71,-2.3
+2009,Iowa State,fbs,Big 12,North,72,-2.5
+2009,Baylor,fbs,Big 12,South,73,-2.6
+2009,Duke,fbs,ACC,Coastal,74,-2.8
+2009,Northwestern,fbs,Big Ten,,75,-3.0
+2009,NC State,fbs,ACC,Atlantic,75,-3.0
+2009,UCF,fbs,Conference USA,East,75,-3.0
+2009,Richmond,fcs,CAA,South,75,-3.0
+2009,Ohio,fbs,Mid-American,East,79,-3.8
+2009,Bowling Green,fbs,Mid-American,East,80,-4.1
+2009,Colorado,fbs,Big 12,North,81,-4.2
+2009,Northern Illinois,fbs,Mid-American,West,82,-4.3
+2009,SMU,fbs,Conference USA,West,82,-4.3
+2009,Tulsa,fbs,Conference USA,West,84,-4.4
+2009,Vanderbilt,fbs,SEC,East,85,-4.7
+2009,Marshall,fbs,Conference USA,East,86,-4.9
+2009,Illinois,fbs,Big Ten,,86,-4.9
+2009,Syracuse,fbs,Big East,,88,-6.0
+2009,Maryland,fbs,ACC,Atlantic,89,-6.2
+2009,Southern Illinois,fcs,MVFC,,90,-6.4
+2009,Wyoming,fbs,Mountain West,,91,-6.5
+2009,Northern Iowa,fcs,MVFC,,92,-6.6
+2009,Indiana,fbs,Big Ten,,93,-7.0
+2009,UAB,fbs,Conference USA,East,94,-7.1
+2009,Elon,fcs,Southern,,95,-7.4
+2009,Buffalo,fbs,Mid-American,East,95,-7.4
+2009,Montana,fcs,Big Sky,,97,-7.5
+2009,UTEP,fbs,Conference USA,West,98,-7.7
+2009,App State,fcs,Southern,,99,-7.8
+2009,Louisville,fbs,Big East,,100,-7.9
+2009,Utah State,fbs,Western Athletic,,100,-7.9
+2009,Idaho,fbs,Western Athletic,,102,-8.0
+2009,UNLV,fbs,Mountain West,,103,-8.2
+2009,UL Monroe,fbs,Sun Belt,,104,-8.8
+2009,Colorado State,fbs,Mountain West,,105,-9.4
+2009,San Diego State,fbs,Mountain West,,106,-9.5
+2009,South Dakota State,fcs,MVFC,,107,-9.6
+2009,Hawai'i,fbs,Western Athletic,,108,-10.1
+2009,New Hampshire,fcs,CAA,North,109,-10.3
+2009,James Madison,fcs,CAA,South,110,-10.5
+2009,Arkansas State,fbs,Sun Belt,,111,-10.7
+2009,Jacksonville State,fcs,OVC,,112,-10.9
+2009,Florida Atlantic,fbs,Sun Belt,,113,-11.0
+2009,Delaware,fcs,CAA,South,114,-11.6
+2009,Western Michigan,fbs,Mid-American,West,114,-11.6
+2009,Massachusetts,fcs,CAA,North,116,-11.7
+2009,Kent State,fbs,Mid-American,East,117,-12.6
+2009,Toledo,fbs,Mid-American,West,118,-13.0
+2009,Weber State,fcs,Big Sky,,119,-13.1
+2009,Florida International,fbs,Sun Belt,,120,-13.2
+2009,Louisiana,fbs,Sun Belt,,121,-13.8
+2009,Pennsylvania,fcs,Ivy,,122,-14.0
+2009,Liberty,fcs,Big South,,123,-14.6
+2009,Memphis,fbs,Conference USA,East,124,-14.8
+2009,North Texas,fbs,Sun Belt,,125,-15.1
+2009,Army,fbs,FBS Independents,,126,-15.6
+2009,Akron,fbs,Mid-American,East,127,-16.0
+2009,Ball State,fbs,Mid-American,West,127,-16.0
+2009,Eastern Washington,fcs,Big Sky,,129,-16.1
+2009,South Carolina State,fcs,MEAC,,130,-16.5
+2009,Hofstra,fcs,CAA,North,131,-16.8
+2009,Maine,fcs,CAA,North,131,-16.8
+2009,Lafayette,fcs,Patriot,,133,-17.1
+2009,Northern Arizona,fcs,Big Sky,,134,-17.2
+2009,Holy Cross,fcs,Patriot,,135,-17.6
+2009,New Mexico,fbs,Mountain West,,136,-17.8
+2009,Harvard,fcs,Ivy,,137,-17.9
+2009,Furman,fcs,Southern,,138,-18.1
+2009,San José State,fbs,Western Athletic,,138,-18.1
+2009,Miami (OH),fbs,Mid-American,East,140,-18.2
+2009,Washington State,fbs,Pac-10,,141,-18.5
+2009,Samford,fcs,Southern,,142,-18.6
+2009,Stephen F. Austin,fcs,Southland,,143,-19.0
+2009,Rice,fbs,Conference USA,West,144,-19.1
+2009,Montana State,fcs,Big Sky,,145,-19.4
+2009,Tulane,fbs,Conference USA,West,146,-19.7
+2009,South Dakota,fcs,Great West,,147,-19.8
+2009,Southern Utah,fcs,Great West,,148,-20.4
+2009,Colgate,fcs,Patriot,,149,-21.3
+2009,McNeese,fcs,Southland,,150,-21.4
+2009,Central Arkansas,fcs,Southland,,151,-21.5
+2009,Youngstown State,fcs,MVFC,,152,-21.6
+2009,Brown,fcs,Ivy,,153,-21.9
+2009,New Mexico State,fbs,Western Athletic,,154,-22.1
+2009,UAlbany,fcs,NEC,,155,-22.6
+2009,North Dakota State,fcs,MVFC,,156,-22.7
+2009,Western Kentucky,fbs,Sun Belt,,156,-22.7
+2009,UC Davis,fcs,Great West,,158,-22.8
+2009,Chattanooga,fcs,Southern,,159,-22.9
+2009,The Citadel,fcs,Southern,,160,-23.4
+2009,Illinois State,fcs,MVFC,,161,-23.5
+2009,Cal Poly,fcs,Great West,,162,-23.6
+2009,Georgia Southern,fcs,Southern,,163,-23.7
+2009,Texas State,fcs,Southland,,164,-24.0
+2009,Stony Brook,fcs,Big South,,165,-24.4
+2009,North Dakota,fcs,Great West,,166,-24.5
+2009,Missouri State,fcs,MVFC,,167,-24.6
+2009,Eastern Michigan,fbs,Mid-American,West,168,-24.8
+2009,Wofford,fcs,Southern,,169,-25.1
+2009,Eastern Illinois,fcs,OVC,,170,-25.2
+2009,Fordham,fcs,Patriot,,171,-25.3
+2009,Lehigh,fcs,Patriot,,172,-25.5
+2009,Florida A&M,fcs,MEAC,,173,-25.6
+2009,Columbia,fcs,Ivy,,174,-26.5
+2009,Yale,fcs,Ivy,,175,-26.6
+2009,Prairie View A&M,fcs,SWAC,West,176,-26.7
+2009,Central Connecticut,fcs,NEC,,176,-26.7
+2009,Eastern Kentucky,fcs,OVC,,178,-27.1
+2009,Norfolk State,fcs,MEAC,,179,-27.4
+2009,Northern Colorado,fcs,Big Sky,,180,-29.0
+2009,Sacramento State,fcs,Big Sky,,181,-29.1
+2009,Dayton,fcs,Pioneer,,182,-29.3
+2009,Northeastern,fcs,CAA,North,182,-29.3
+2009,Grambling,fcs,SWAC,West,184,-29.4
+2009,Jacksonville,fcs,Pioneer,,185,-29.5
+2009,Rhode Island,fcs,CAA,North,186,-30.1
+2009,Coastal Carolina,fcs,Big South,,186,-30.1
+2009,Old Dominion,fcs,FCS Independents,,188,-30.3
+2009,Western Carolina,fcs,Southern,,189,-30.7
+2009,SE Louisiana,fcs,Southland,,190,-31.1
+2009,Monmouth,fcs,NEC,,191,-31.6
+2009,Bryant,fcs,NEC,,191,-31.6
+2009,Gardner-Webb,fcs,Big South,,193,-31.8
+2009,Tennessee Tech,fcs,OVC,,193,-31.8
+2009,Robert Morris,fcs,NEC,,193,-31.8
+2009,Drake,fcs,Pioneer,,196,-32.6
+2009,Western Illinois,fcs,MVFC,,196,-32.6
+2009,Portland State,fcs,Big Sky,,198,-33.1
+2009,Charleston Southern,fcs,Big South,,198,-33.1
+2009,VMI,fcs,Big South,,200,-33.9
+2009,Towson,fcs,CAA,South,200,-33.9
+2009,Dartmouth,fcs,Ivy,,202,-34.8
+2009,Hampton,fcs,MEAC,,203,-35.0
+2009,Tennessee State,fcs,OVC,,204,-35.1
+2009,Delaware State,fcs,MEAC,,205,-35.3
+2009,Cornell,fcs,Ivy,,206,-35.4
+2009,Princeton,fcs,Ivy,,207,-35.7
+2009,Wagner,fcs,NEC,,207,-35.7
+2009,Butler,fcs,Pioneer,,209,-35.9
+2009,Sam Houston,fcs,Southland,,210,-36.0
+2009,Marist,fcs,Pioneer,,211,-36.2
+2009,Southeast Missouri State,fcs,OVC,,212,-36.3
+2009,Bucknell,fcs,Patriot,,213,-36.9
+2009,Alabama A&M,fcs,SWAC,East,214,-37.2
+2009,Nicholls,fcs,Southland,,215,-37.5
+2009,Morgan State,fcs,MEAC,,216,-37.8
+2009,North Carolina A&T,fcs,MEAC,,217,-37.9
+2009,Davidson,fcs,Pioneer,,218,-38.0
+2009,San Diego,fcs,Pioneer,,218,-38.0
+2009,UT Martin,fcs,OVC,,220,-38.2
+2009,Southern,fcs,SWAC,West,221,-38.5
+2009,Austin Peay,fcs,OVC,,221,-38.5
+2009,Texas Southern,fcs,SWAC,West,223,-38.7
+2009,North Carolina Central,fcs,FCS Independents,,224,-39.1
+2009,Saint Francis,fcs,NEC,,225,-39.2
+2009,Idaho State,fcs,Big Sky,,226,-39.8
+2009,Indiana State,fcs,MVFC,,227,-40.2
+2009,Duquesne,fcs,NEC,,228,-40.3
+2009,Bethune-Cookman,fcs,MEAC,,229,-40.6
+2009,Sacred Heart,fcs,NEC,,229,-40.6
+2009,Jackson State,fcs,SWAC,East,231,-41.7
+2009,Arkansas-Pine Bluff,fcs,SWAC,West,232,-42.3
+2009,Winston-Salem State,fcs,FCS Independents,,233,-42.8
+2009,Georgetown,fcs,Patriot,,234,-43.4
+2009,Northwestern State,fcs,Southland,,235,-43.5
+2009,Alcorn State,fcs,SWAC,East,236,-43.8
+2009,Presbyterian,fcs,Big South,,237,-44.2
+2009,Morehead State,fcs,Pioneer,,238,-46.7
+2009,Howard,fcs,MEAC,,239,-47.3
+2009,Alabama State,fcs,SWAC,East,240,-47.6
+2009,Campbell,fcs,Pioneer,,241,-48.7
+2009,Murray State,fcs,OVC,,242,-51.4
+2009,Savannah State,fcs,FCS Independents,,243,-54.7
+2009,Mississippi Valley State,fcs,SWAC,East,244,-56.1
+2009,Valparaiso,fcs,Pioneer,,245,-60.9

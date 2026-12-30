@@ -1,0 +1,5 @@
+sample,split,split_window,players,success_500,not_success_500,success_rate
+base,final_fit,2005-2018,395,135,260,0.341772
+base,test,2019-2023,146,59,87,0.404110
+college,final_fit,2005-2018,233,86,147,0.369099
+college,test,2019-2023,145,58,87,0.400000

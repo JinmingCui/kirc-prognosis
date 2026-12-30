@@ -1,0 +1,243 @@
+year,team,classification,conference,division,ranking,rating
+2006,USC,fbs,Pac-10,,1,21.0
+2006,Louisville,fbs,Big East,,2,20.7
+2006,Ohio State,fbs,Big Ten,,3,20.3
+2006,Florida,fbs,SEC,East,4,19.8
+2006,LSU,fbs,SEC,West,5,19.5
+2006,BYU,fbs,Mountain West,,6,18.0
+2006,West Virginia,fbs,Big East,,7,17.7
+2006,California,fbs,Pac-10,,8,17.5
+2006,Michigan,fbs,Big Ten,,9,17.3
+2006,Boise State,fbs,Western Athletic,,10,14.9
+2006,Rutgers,fbs,Big East,,11,14.4
+2006,Tennessee,fbs,SEC,East,12,13.9
+2006,Texas,fbs,Big 12,South,13,13.8
+2006,Arkansas,fbs,SEC,West,14,13.4
+2006,Oklahoma,fbs,Big 12,South,15,13.2
+2006,Virginia Tech,fbs,ACC,Coastal,16,12.8
+2006,Wisconsin,fbs,Big Ten,,17,12.4
+2006,Auburn,fbs,SEC,West,18,12.3
+2006,TCU,fbs,Mountain West,,19,12.0
+2006,Hawai'i,fbs,Western Athletic,,20,11.3
+2006,Notre Dame,fbs,FBS Independents,,21,10.2
+2006,South Carolina,fbs,SEC,East,22,9.9
+2006,Boston College,fbs,ACC,Atlantic,23,9.8
+2006,Nebraska,fbs,Big 12,North,24,9.6
+2006,Georgia,fbs,SEC,East,25,9.4
+2006,Oregon State,fbs,Pac-10,,26,9.0
+2006,Clemson,fbs,ACC,Atlantic,27,8.8
+2006,UCLA,fbs,Pac-10,,28,8.7
+2006,Penn State,fbs,Big Ten,,29,8.2
+2006,Missouri,fbs,Big 12,North,30,8.1
+2006,Oregon,fbs,Pac-10,,31,7.8
+2006,Oklahoma State,fbs,Big 12,South,32,7.2
+2006,Arizona State,fbs,Pac-10,,33,6.6
+2006,Pittsburgh,fbs,Big East,,34,6.4
+2006,Wake Forest,fbs,ACC,Atlantic,35,6.0
+2006,Alabama,fbs,SEC,West,36,5.9
+2006,Texas A&M,fbs,Big 12,South,36,5.9
+2006,Texas Tech,fbs,Big 12,South,38,5.7
+2006,Florida State,fbs,ACC,Atlantic,38,5.7
+2006,Utah,fbs,Mountain West,,40,5.5
+2006,Georgia Tech,fbs,ACC,Coastal,41,5.3
+2006,South Florida,fbs,Big East,,42,5.2
+2006,Washington State,fbs,Pac-10,,43,4.7
+2006,Iowa,fbs,Big Ten,,44,4.4
+2006,Cincinnati,fbs,Big East,,45,4.2
+2006,Kentucky,fbs,SEC,East,46,4.1
+2006,Arizona,fbs,Pac-10,,46,4.1
+2006,Navy,fbs,FBS Independents,,48,4.0
+2006,Houston,fbs,Conference USA,West,49,3.6
+2006,Minnesota,fbs,Big Ten,,50,3.3
+2006,Tulsa,fbs,Conference USA,West,51,3.0
+2006,Nevada,fbs,Western Athletic,,52,2.9
+2006,Central Michigan,fbs,Mid-American,West,53,2.2
+2006,Washington,fbs,Pac-10,,54,2.1
+2006,Southern Miss,fbs,Conference USA,East,55,1.9
+2006,Miami,fbs,ACC,Coastal,56,1.8
+2006,Vanderbilt,fbs,SEC,East,57,0.8
+2006,Wyoming,fbs,Mountain West,,58,0.1
+2006,Kansas,fbs,Big 12,North,59,-0.4
+2006,Maryland,fbs,ACC,Atlantic,60,-0.6
+2006,Kansas State,fbs,Big 12,North,61,-1.1
+2006,East Carolina,fbs,Conference USA,East,61,-1.1
+2006,Air Force,fbs,Mountain West,,63,-1.2
+2006,San José State,fbs,Western Athletic,,64,-2.2
+2006,Syracuse,fbs,Big East,,65,-2.4
+2006,Michigan State,fbs,Big Ten,,65,-2.4
+2006,Northern Illinois,fbs,Mid-American,West,67,-2.5
+2006,Purdue,fbs,Big Ten,,68,-2.6
+2006,Mississippi State,fbs,SEC,West,69,-2.9
+2006,North Dakota State,fcs,Great West,,70,-3.0
+2006,Western Michigan,fbs,Mid-American,West,70,-3.0
+2006,UConn,fbs,Big East,,72,-3.4
+2006,Massachusetts,fcs,Atlantic 10,North,73,-3.5
+2006,App State,fcs,Southern,,74,-3.7
+2006,Virginia,fbs,ACC,Coastal,74,-3.7
+2006,Middle Tennessee,fbs,Sun Belt,,76,-4.0
+2006,NC State,fbs,ACC,Atlantic,76,-4.0
+2006,New Mexico,fbs,Mountain West,,78,-4.1
+2006,Ole Miss,fbs,SEC,West,79,-4.4
+2006,James Madison,fcs,Atlantic 10,South,80,-4.5
+2006,Ball State,fbs,Mid-American,West,81,-4.6
+2006,Ohio,fbs,Mid-American,East,82,-4.9
+2006,Youngstown State,fcs,Gateway Football,,83,-5.0
+2006,Colorado,fbs,Big 12,North,84,-5.1
+2006,North Dakota,ii,North Central,,85,-5.2
+2006,Indiana,fbs,Big Ten,,86,-5.5
+2006,Illinois,fbs,Big Ten,,87,-6.1
+2006,Rice,fbs,Conference USA,West,88,-6.2
+2006,SMU,fbs,Conference USA,West,89,-6.4
+2006,Fresno State,fbs,Western Athletic,,90,-6.5
+2006,Marshall,fbs,Conference USA,East,90,-6.5
+2006,Baylor,fbs,Big 12,South,92,-6.6
+2006,Colorado State,fbs,Mountain West,,92,-6.6
+2006,Troy,fbs,Sun Belt,,94,-6.9
+2006,Northwestern,fbs,Big Ten,,94,-6.9
+2006,UL Monroe,fbs,Sun Belt,,96,-7.3
+2006,Illinois State,fcs,Gateway Football,,97,-8.3
+2006,UAB,fbs,Conference USA,East,98,-8.7
+2006,UC Davis,fcs,Great West,,99,-8.8
+2006,UTEP,fbs,Conference USA,West,100,-9.4
+2006,Akron,fbs,Mid-American,East,101,-9.5
+2006,UCF,fbs,Conference USA,East,101,-9.5
+2006,Montana,fcs,Big Sky,,101,-9.5
+2006,North Carolina,fbs,ACC,Coastal,104,-9.8
+2006,Stanford,fbs,Pac-10,,105,-10.0
+2006,Kent State,fbs,Mid-American,East,106,-10.3
+2006,New Hampshire,fcs,Atlantic 10,North,106,-10.3
+2006,San Diego State,fbs,Mountain West,,108,-10.6
+2006,Iowa State,fbs,Big 12,North,109,-10.7
+2006,Portland State,fcs,Big Sky,,110,-11.0
+2006,Toledo,fbs,Mid-American,West,110,-11.0
+2006,Maine,fcs,Atlantic 10,North,112,-11.1
+2006,New Mexico State,fbs,Western Athletic,,113,-11.3
+2006,UNLV,fbs,Mountain West,,114,-11.5
+2006,Memphis,fbs,Conference USA,East,115,-11.6
+2006,Northern Iowa,fcs,Gateway Football,,116,-11.7
+2006,Southern Illinois,fcs,Gateway Football,,116,-11.7
+2006,Army,fbs,FBS Independents,,118,-11.8
+2006,Cal Poly,fcs,Great West,,119,-12.1
+2006,Wofford,fcs,Southern,,120,-12.4
+2006,Louisiana,fbs,Sun Belt,,121,-12.7
+2006,Miami (OH),fbs,Mid-American,East,122,-12.8
+2006,Florida Atlantic,fbs,Sun Belt,,123,-13.0
+2006,Tulane,fbs,Conference USA,West,124,-13.1
+2006,Arkansas State,fbs,Sun Belt,,125,-14.6
+2006,Bowling Green,fbs,Mid-American,East,126,-15.2
+2006,San Diego,fcs,Pioneer,,127,-15.6
+2006,Northern Arizona,fcs,Big Sky,,127,-15.6
+2006,Richmond,fcs,Atlantic 10,South,129,-15.7
+2006,Duke,fbs,ACC,Coastal,130,-15.9
+2006,Idaho,fbs,Western Athletic,,131,-16.1
+2006,Grambling,fcs,SWAC,West,132,-16.2
+2006,Montana State,fcs,Big Sky,,133,-17.2
+2006,Alabama A&M,fcs,SWAC,East,134,-17.3
+2006,Hampton,fcs,MEAC,,135,-17.4
+2006,Eastern Michigan,fbs,Mid-American,West,136,-17.6
+2006,Furman,fcs,Southern,,137,-17.7
+2006,Towson,fcs,Atlantic 10,South,138,-17.9
+2006,North Texas,fbs,Sun Belt,,139,-18.1
+2006,Villanova,fcs,Atlantic 10,South,140,-18.6
+2006,Northeastern,fcs,Atlantic 10,North,141,-18.7
+2006,Buffalo,fbs,Mid-American,East,142,-18.8
+2006,Jacksonville State,fcs,OVC,,143,-19.1
+2006,Western Illinois,fcs,Gateway Football,,144,-19.2
+2006,Utah State,fbs,Western Athletic,,145,-20.0
+2006,Temple,fbs,FBS Independents,,145,-20.0
+2006,Eastern Illinois,fcs,OVC,,145,-20.0
+2006,Delaware,fcs,Atlantic 10,South,148,-20.2
+2006,UT Martin,fcs,OVC,,149,-20.3
+2006,Harvard,fcs,Ivy,,149,-20.3
+2006,Western Kentucky,fcs,Gateway Football,,149,-20.3
+2006,Coastal Carolina,fcs,Big South,,152,-20.5
+2006,Florida International,fbs,Sun Belt,,153,-21.1
+2006,Yale,fcs,Ivy,,154,-21.2
+2006,Louisiana Tech,fbs,Western Athletic,,155,-21.3
+2006,Hofstra,fcs,Atlantic 10,North,156,-21.7
+2006,William & Mary,fcs,Atlantic 10,South,157,-22.2
+2006,Eastern Washington,fcs,Big Sky,,158,-22.3
+2006,Princeton,fcs,Ivy,,159,-22.7
+2006,Lehigh,fcs,Patriot,,160,-22.8
+2006,Alcorn State,fcs,SWAC,East,160,-22.8
+2006,South Dakota State,fcs,Great West,,162,-23.1
+2006,Georgia Southern,fcs,Southern,,163,-23.3
+2006,Liberty,fcs,Big South,,164,-23.7
+2006,South Carolina State,fcs,MEAC,,165,-23.8
+2006,The Citadel,fcs,Southern,,166,-24.0
+2006,Stephen F. Austin,fcs,Southland,,167,-24.1
+2006,Central Arkansas,fcs,FCS Independents,,168,-24.2
+2006,Pennsylvania,fcs,Ivy,,169,-24.3
+2006,Sacramento State,fcs,Big Sky,,170,-25.2
+2006,Lafayette,fcs,Patriot,,171,-25.9
+2006,Eastern Kentucky,fcs,OVC,,171,-25.9
+2006,Weber State,fcs,Big Sky,,173,-26.1
+2006,Chattanooga,fcs,Southern,,174,-26.5
+2006,Tennessee State,fcs,OVC,,175,-26.8
+2006,Elon,fcs,Southern,,176,-26.9
+2006,McNeese,fcs,Southland,,177,-27.2
+2006,Jackson State,fcs,SWAC,East,178,-27.8
+2006,Monmouth,fcs,NEC,,179,-27.9
+2006,Delaware State,fcs,MEAC,,180,-28.1
+2006,Rhode Island,fcs,Atlantic 10,North,181,-28.6
+2006,Sam Houston,fcs,Southland,,182,-28.8
+2006,Texas State,fcs,Southland,,183,-29.2
+2006,Holy Cross,fcs,Patriot,,184,-29.6
+2006,UAlbany,fcs,NEC,,185,-29.7
+2006,Central Connecticut,fcs,NEC,,186,-29.8
+2006,Missouri State,fcs,Gateway Football,,187,-30.0
+2006,Cornell,fcs,Ivy,,187,-30.0
+2006,Idaho State,fcs,Big Sky,,189,-30.1
+2006,Northwestern State,fcs,Southland,,189,-30.1
+2006,Charleston Southern,fcs,Big South,,191,-30.6
+2006,Drake,fcs,Pioneer,,192,-31.1
+2006,Colgate,fcs,Patriot,,193,-31.2
+2006,Southern Utah,fcs,Great West,,194,-32.0
+2006,Brown,fcs,Ivy,,195,-32.8
+2006,Columbia,fcs,Ivy,,196,-33.1
+2006,Stony Brook,fcs,NEC,,196,-33.1
+2006,Florida A&M,fcs,MEAC,,198,-33.7
+2006,Gardner-Webb,fcs,Big South,,199,-33.8
+2006,Southern,fcs,SWAC,West,200,-34.1
+2006,Indiana State,fcs,Gateway Football,,201,-34.9
+2006,Western Carolina,fcs,Southern,,202,-35.0
+2006,Bethune-Cookman,fcs,MEAC,,203,-35.1
+2006,Tennessee Tech,fcs,OVC,,204,-35.7
+2006,Robert Morris,fcs,NEC,,204,-35.7
+2006,Howard,fcs,MEAC,,206,-35.8
+2006,Samford,fcs,OVC,,207,-36.0
+2006,Southeast Missouri State,fcs,OVC,,208,-36.1
+2006,Winston-Salem State,fcs,FCS Independents,,209,-36.2
+2006,Dartmouth,fcs,Ivy,,209,-36.2
+2006,Davidson,fcs,Pioneer,,211,-36.6
+2006,Northern Colorado,fcs,Big Sky,,212,-36.7
+2006,Nicholls,fcs,Southland,,213,-36.8
+2006,Morgan State,fcs,MEAC,,213,-36.8
+2006,Bucknell,fcs,Patriot,,215,-37.0
+2006,Duquesne,fcs,Metro Atlantic Athletic,,216,-37.6
+2006,SE Louisiana,fcs,Southland,,217,-38.8
+2006,Norfolk State,fcs,MEAC,,218,-39.6
+2006,Arkansas-Pine Bluff,fcs,SWAC,West,219,-39.7
+2006,Murray State,fcs,OVC,,220,-39.9
+2006,VMI,fcs,Big South,,221,-41.4
+2006,Austin Peay,fcs,FCS Independents,,222,-42.1
+2006,Alabama State,fcs,SWAC,East,223,-42.4
+2006,Dayton,fcs,Pioneer,,224,-43.2
+2006,Fordham,fcs,Patriot,,225,-43.5
+2006,Georgetown,fcs,Patriot,,226,-45.0
+2006,Presbyterian,ii,South Atlantic,,227,-45.5
+2006,South Dakota,ii,North Central,,228,-45.7
+2006,Texas Southern,fcs,SWAC,West,229,-46.0
+2006,Jacksonville,fcs,Pioneer,,230,-46.2
+2006,Morehead State,fcs,Pioneer,,231,-46.6
+2006,Wagner,fcs,NEC,,232,-49.6
+2006,Sacred Heart,fcs,NEC,,232,-49.6
+2006,Saint Francis,fcs,NEC,,234,-52.3
+2006,Marist,fcs,Metro Atlantic Athletic,,235,-52.8
+2006,Savannah State,fcs,FCS Independents,,236,-54.3
+2006,Butler,fcs,Pioneer,,237,-54.5
+2006,Iona,fcs,Metro Atlantic Athletic,,238,-55.2
+2006,North Carolina A&T,fcs,MEAC,,239,-55.7
+2006,Valparaiso,fcs,Pioneer,,240,-57.7
+2006,St. Peter's,fcs,Metro Atlantic Athletic,,241,-64.1
+2006,La Salle,fcs,Metro Atlantic Athletic,,242,-64.7

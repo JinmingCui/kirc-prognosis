@@ -1,0 +1,19 @@
+draft_season,draft_pick,pfr_player_id,decision,exclusion_reason,source_url,note
+2010,88,RobeAn00,exclude_college_features,cfbd_player_missing,https://citadelsports.com/sports/football/roster/andre-roberts/818,CFBD 2009 接球表没有该球员；学校官方资料确认其大学位置为 WR；保留缺失而不填 0
+2010,89,EdwaAr00,exclude_college_features,college_position_qb_and_cfbd_missing,https://www.nfl.com/news/injuries-claim-panthers-qb-moore-lb-connor-for-season-09000d5d81bf5c9b,大学主要担任 QB 且进入 NFL 后转 WR；当前 CFBD 接球表亦无记录；不使用大学接球特征
+2010,198,GettDa00,exclude_college_features,cfbd_player_missing,https://baylorbears.com/sports/track-and-field/roster/david-gettis/2798,CFBD 没有该球员但 Baylor 官方有大学接球数据；保留缺失而不填 0
+2015,139,GreeRa00,exclude_college_features,cfbd_player_missing,https://seminoles.com/honors/florida-state-athletics-hall-of-fame/rashad-greene/390,CFBD 没有该球员但 Florida State 官方有大学接球数据；保留缺失而不填 0
+2015,245,McBrTr00,exclude_college_features,cfbd_player_missing,https://tribeathletics.com/sports/football/roster/tre-mcbride/5877,CFBD 没有该球员但 William & Mary 官方有大学接球数据；保留缺失而不填 0
+2011,111,GateCl00,exclude_college_features,cfbd_player_missing,https://acusports.com/news/2023/7/31/general-2023-acu-sports-hall-of-fame-class-announced,CFBD 接球表无 Edmond（Clyde）Gates 等姓名记录；Abilene Christian 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2011,114,ShorCe00,exclude_college_features,cfbd_player_missing,https://athletics.mountunion.edu/sports/football/roster/cecil-shorts-iii/865,CFBD 接球表无该球员；Mount Union 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2011,236,BurtSt00,exclude_college_features,cfbd_player_missing,https://gobuffsgo.com/sports/football/roster/stephen-burton/2416,CFBD 接球表无该球员；官方资料确认其曾在 Long Beach CC 和 West Texas A&M 打球；保留缺失而不填 0
+2012,33,QuicBr00,exclude_college_features,cfbd_player_missing,https://appstatesports.com/sports/football/roster/brian-quick/1585,CFBD 接球表无该球员；App State 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2012,69,GrahT.00,exclude_college_features,cfbd_player_missing,https://gopack.com/sports/football/roster/tj-graham/1009,CFBD 接球表无可确认本人的记录；NC State 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2012,166,JoneMa02,exclude_college_features,cfbd_player_missing,https://calbears.com/sports/football/roster/marvin-jones/5759,CFBD 接球表无该球员；Cal 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2013,195,BonnAl00,exclude_college_features,cfbd_player_missing,https://jaxstatesports.com/news/2013/2/7/FB_0207135843,CFBD 接球表无该球员；Jacksonville State 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2013,238,MellAa00,exclude_college_features,cfbd_player_missing,https://elonphoenix.com/sports/football/roster/aaron-mellette/2428,CFBD 接球表无 Aaron 或 Merle Mellette 的记录；Elon 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2014,91,BrowJo02,exclude_college_features,cfbd_player_missing,https://pittstategorillas.com/sports/football/roster/john-brown/1120,CFBD 接球表无可确认本人的记录；Pittsburg State 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2014,115,EvanSh00,exclude_college_features,cfbd_player_missing,https://uclabruins.com/sports/football/roster/player/shaquelle-evans,CFBD 接球表无 Shaquelle 或 Shaq Evans 的记录；UCLA 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2014,236,JaniJe00,exclude_college_features,cfbd_player_missing,https://svsucardinals.com/sports/football/roster/jeff-janis/1331,CFBD 接球表无 Jeff 或 Jeffrey Janis 的记录；Saginaw Valley State 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2016,21,FullWi01,exclude_college_features,cfbd_player_missing,https://fightingirish.com/sports/football/roster/player/will-fuller,CFBD 接球表无 Will 或 William Fuller（含 V 后缀）的记录；Notre Dame 官方资料确认其大学 WR 经历；保留缺失而不填 0
+2022,34,WatsCh00,exclude_college_features,cfbd_player_missing,https://gobison.com/sports/football/roster/christian-watson/17524,CFBD 接球表无该球员；NDSU 官方资料确认其大学 WR 经历；保留缺失而不填 0

@@ -1,0 +1,9 @@
+{
+  "selection_rule": "AP and ROC AUC must increase and Brier must decrease versus height_agility; among eligible choose highest AP",
+  "eligible_candidates": [],
+  "selected_candidate": null,
+  "promote_to_final_model": false,
+  "selection_caveat": "QB candidates are development comparisons on the previously used rolling seasons; no untouched independent test remains",
+  "no_post_draft_qb_features_used": true,
+  "qb_feature_timing": "draft season minus one, drafted team's prior regular season"
+}

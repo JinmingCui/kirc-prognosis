@@ -1,0 +1,240 @@
+year,team,classification,conference,division,ranking,rating
+2004,USC,fbs,Pac-10,,1,29.1
+2004,Utah,fbs,Mountain West,,2,24.2
+2004,California,fbs,Pac-10,,3,23.2
+2004,Oklahoma,fbs,Big 12,South,4,21.4
+2004,Miami,fbs,ACC,,5,19.1
+2004,Louisville,fbs,Conference USA,,6,18.9
+2004,Texas,fbs,Big 12,South,7,18.6
+2004,Auburn,fbs,SEC,West,8,17.0
+2004,Florida State,fbs,ACC,,9,15.8
+2004,Arizona State,fbs,Pac-10,,10,15.3
+2004,Virginia Tech,fbs,ACC,,11,14.7
+2004,Virginia,fbs,ACC,,12,14.4
+2004,Boise State,fbs,Western Athletic,,13,13.8
+2004,Texas Tech,fbs,Big 12,South,14,13.4
+2004,Georgia,fbs,SEC,East,15,13.3
+2004,Purdue,fbs,Big Ten,,15,13.3
+2004,Oregon State,fbs,Pac-10,,17,13.2
+2004,Iowa,fbs,Big Ten,,18,12.4
+2004,Texas A&M,fbs,Big 12,South,19,11.9
+2004,Michigan,fbs,Big Ten,,20,11.5
+2004,Fresno State,fbs,Western Athletic,,21,11.3
+2004,LSU,fbs,SEC,West,22,10.9
+2004,UCLA,fbs,Pac-10,,23,10.7
+2004,Ohio State,fbs,Big Ten,,23,10.7
+2004,Florida,fbs,SEC,East,25,10.4
+2004,Oklahoma State,fbs,Big 12,South,26,10.0
+2004,Stanford,fbs,Pac-10,,27,8.1
+2004,West Virginia,fbs,Big East,,28,7.6
+2004,Wisconsin,fbs,Big Ten,,29,7.4
+2004,Notre Dame,fbs,FBS Independents,,30,7.2
+2004,Arkansas,fbs,SEC,West,30,7.2
+2004,NC State,fbs,ACC,,32,7.1
+2004,Tennessee,fbs,SEC,East,33,6.8
+2004,Alabama,fbs,SEC,West,33,6.8
+2004,Boston College,fbs,Big East,,35,6.3
+2004,Georgia Tech,fbs,ACC,,36,5.9
+2004,Clemson,fbs,ACC,,37,5.6
+2004,UTEP,fbs,Western Athletic,,38,5.4
+2004,Minnesota,fbs,Big Ten,,39,5.2
+2004,Kansas,fbs,Big 12,North,40,5.1
+2004,North Carolina,fbs,ACC,,41,5.0
+2004,Bowling Green,fbs,Mid-American,West,42,4.9
+2004,BYU,fbs,Mountain West,,42,4.9
+2004,New Mexico,fbs,Mountain West,,44,4.8
+2004,Oregon,fbs,Pac-10,,45,4.7
+2004,Colorado,fbs,Big 12,North,46,4.0
+2004,Penn State,fbs,Big Ten,,47,3.2
+2004,Maryland,fbs,ACC,,48,3.1
+2004,South Carolina,fbs,SEC,East,49,2.9
+2004,Michigan State,fbs,Big Ten,,50,2.8
+2004,Wyoming,fbs,Mountain West,,51,2.6
+2004,Pittsburgh,fbs,Big East,,52,2.2
+2004,Kansas State,fbs,Big 12,North,53,2.1
+2004,Washington State,fbs,Pac-10,,53,2.1
+2004,Harvard,fcs,Ivy,,53,2.1
+2004,Air Force,fbs,Mountain West,,53,2.1
+2004,Navy,fbs,FBS Independents,,57,1.7
+2004,Cincinnati,fbs,Conference USA,,58,1.6
+2004,UConn,fbs,Big East,,59,1.4
+2004,Missouri,fbs,Big 12,North,60,1.1
+2004,Iowa State,fbs,Big 12,North,61,0.8
+2004,Northwestern,fbs,Big Ten,,62,0.6
+2004,Georgia Southern,fcs,Southern,,63,0.5
+2004,Nebraska,fbs,Big 12,North,64,0.4
+2004,Wake Forest,fbs,ACC,,64,0.4
+2004,Arizona,fbs,Pac-10,,66,0.3
+2004,Syracuse,fbs,Big East,,67,0.0
+2004,Northern Illinois,fbs,Mid-American,West,67,0.0
+2004,New Hampshire,fcs,Atlantic 10,North,69,-0.3
+2004,Troy,fbs,Sun Belt,,70,-0.4
+2004,Colorado State,fbs,Mountain West,,70,-0.4
+2004,Memphis,fbs,Conference USA,,72,-1.1
+2004,Hawai'i,fbs,Western Athletic,,73,-1.7
+2004,Southern Miss,fbs,Conference USA,,74,-2.0
+2004,Louisiana Tech,fbs,Western Athletic,,75,-2.4
+2004,San Diego State,fbs,Mountain West,,76,-2.5
+2004,UAB,fbs,Conference USA,,77,-3.2
+2004,Southern Illinois,fcs,Gateway Football,,78,-3.7
+2004,Miami (OH),fbs,Mid-American,East,79,-3.9
+2004,Ole Miss,fbs,SEC,West,80,-4.0
+2004,William & Mary,fcs,Atlantic 10,South,81,-4.2
+2004,TCU,fbs,Conference USA,,82,-4.4
+2004,Marshall,fbs,Mid-American,East,83,-4.7
+2004,Villanova,fcs,Atlantic 10,South,84,-4.8
+2004,Toledo,fbs,Mid-American,West,84,-4.8
+2004,James Madison,fcs,Atlantic 10,,86,-4.9
+2004,Delaware,fcs,Atlantic 10,,87,-5.1
+2004,Indiana,fbs,Big Ten,,88,-5.2
+2004,Furman,fcs,Southern,,89,-5.6
+2004,Northeastern,fcs,Atlantic 10,,90,-5.8
+2004,Washington,fbs,Pac-10,,91,-6.6
+2004,Hofstra,fcs,Atlantic 10,,92,-6.8
+2004,Illinois,fbs,Big Ten,,93,-6.9
+2004,Florida Atlantic,fbs,FBS Independents,,93,-6.9
+2004,Eastern Washington,fcs,Big Sky,,95,-7.0
+2004,Rutgers,fbs,Big East,,96,-7.1
+2004,Vanderbilt,fbs,SEC,East,97,-7.4
+2004,Mississippi State,fbs,SEC,West,97,-7.4
+2004,New Mexico State,fbs,Sun Belt,,99,-7.5
+2004,Duke,fbs,ACC,,100,-7.7
+2004,Tulsa,fbs,Western Athletic,,101,-7.9
+2004,Houston,fbs,Conference USA,,102,-8.0
+2004,Pennsylvania,fcs,Ivy,,103,-8.5
+2004,Kent State,fbs,Mid-American,East,104,-8.9
+2004,Montana,fcs,Big Sky,,104,-8.9
+2004,UNLV,fbs,Mountain West,,106,-9.0
+2004,North Texas,fbs,Sun Belt,,107,-9.1
+2004,Maine,fcs,Atlantic 10,North,108,-9.2
+2004,Tulane,fbs,Conference USA,,108,-9.2
+2004,Lehigh,fcs,Patriot,,110,-9.3
+2004,Massachusetts,fcs,Atlantic 10,,111,-9.7
+2004,Kentucky,fbs,SEC,East,111,-9.7
+2004,Rice,fbs,Western Athletic,,111,-9.7
+2004,Baylor,fbs,Big 12,South,114,-10.4
+2004,South Florida,fbs,Conference USA,,115,-10.7
+2004,Sam Houston,fcs,Southland,,116,-11.0
+2004,Nevada,fbs,Western Athletic,,117,-11.1
+2004,Middle Tennessee,fbs,Sun Belt,,118,-11.3
+2004,Portland State,fcs,Big Sky,,119,-11.7
+2004,Temple,fbs,Big East,,120,-11.9
+2004,Cal Poly,fcs,Great West,,121,-12.1
+2004,Akron,fbs,Mid-American,East,122,-12.5
+2004,Army,fbs,Conference USA,,123,-12.6
+2004,Lafayette,fcs,Patriot,,124,-12.9
+2004,Bucknell,fcs,Patriot,,125,-13.0
+2004,Louisiana,fbs,Sun Belt,,126,-13.6
+2004,Northern Iowa,fcs,Gateway Football,,127,-13.7
+2004,Brown,fcs,Ivy,,127,-13.7
+2004,Western Kentucky,fcs,Gateway Football,,129,-14.0
+2004,North Dakota State,fcs,Great West,,130,-14.2
+2004,SMU,fbs,Western Athletic,,131,-14.4
+2004,Princeton,fcs,Ivy,,131,-14.4
+2004,Northwestern State,fcs,Southland,,133,-15.0
+2004,Hampton,fcs,MEAC,,133,-15.0
+2004,East Carolina,fbs,Conference USA,,135,-15.6
+2004,Colgate,fcs,Patriot,,136,-15.7
+2004,Ohio,fbs,Mid-American,East,137,-15.9
+2004,Jacksonville State,fcs,OVC,,138,-16.1
+2004,Utah State,fbs,Sun Belt,,139,-16.4
+2004,UL Monroe,fbs,Sun Belt,,139,-16.4
+2004,San José State,fbs,Western Athletic,,141,-16.5
+2004,App State,fcs,Southern,,142,-16.7
+2004,Alabama State,fcs,SWAC,East,143,-17.2
+2004,Cornell,fcs,Ivy,,144,-17.6
+2004,Richmond,fcs,Atlantic 10,South,144,-17.6
+2004,Yale,fcs,Ivy,,146,-17.7
+2004,Arkansas State,fbs,Sun Belt,,147,-18.4
+2004,Wofford,fcs,Southern,,147,-18.4
+2004,Ball State,fbs,Mid-American,West,149,-18.6
+2004,Fordham,fcs,Patriot,,150,-19.5
+2004,UC Davis,fcs,Great West,,151,-19.7
+2004,Rhode Island,fcs,Atlantic 10,North,151,-19.7
+2004,Dayton,fcs,Pioneer,,153,-19.8
+2004,Texas State,fcs,Southland,,154,-20.3
+2004,Bethune-Cookman,fcs,MEAC,,154,-20.3
+2004,Nicholls,fcs,Southland,,154,-20.3
+2004,Idaho,fbs,Sun Belt,,157,-20.5
+2004,Montana State,fcs,Big Sky,,158,-21.2
+2004,Eastern Michigan,fbs,Mid-American,West,159,-21.8
+2004,Western Michigan,fbs,Mid-American,West,160,-22.1
+2004,Stephen F. Austin,fcs,Southland,,161,-22.2
+2004,Central Michigan,fbs,Mid-American,West,162,-22.3
+2004,South Dakota State,fcs,Great West,,162,-22.3
+2004,UCF,fbs,Mid-American,East,164,-22.7
+2004,Florida International,fcs,FCS Independents,,165,-22.8
+2004,Eastern Kentucky,fcs,OVC,,166,-23.1
+2004,Coastal Carolina,fcs,Big South,,167,-23.3
+2004,South Carolina State,fcs,MEAC,,168,-23.5
+2004,Northern Arizona,fcs,Big Sky,,169,-23.8
+2004,Dartmouth,fcs,Ivy,,170,-23.9
+2004,Southern Utah,fcs,Great West,,171,-24.2
+2004,Buffalo,fbs,Mid-American,East,171,-24.2
+2004,The Citadel,fcs,Southern,,173,-24.4
+2004,Columbia,fcs,Ivy,,174,-24.6
+2004,Western Carolina,fcs,Southern,,175,-24.8
+2004,Towson,fcs,Atlantic 10,South,176,-24.9
+2004,San Diego,fcs,Pioneer,,177,-25.9
+2004,Youngstown State,fcs,Gateway Football,,178,-26.2
+2004,Murray State,fcs,OVC,,179,-27.3
+2004,Northern Colorado,fcs,Great West,,179,-27.3
+2004,Idaho State,fcs,Big Sky,,181,-27.4
+2004,Missouri State,fcs,Gateway Football,,182,-27.7
+2004,Florida A&M,fbs,FBS Independents,,183,-27.9
+2004,Tennessee Tech,fcs,OVC,,184,-28.0
+2004,Liberty,fcs,Big South,,185,-28.2
+2004,SE Louisiana,fcs,FCS Independents,,186,-28.6
+2004,Duquesne,fcs,Metro Atlantic Athletic,,187,-29.0
+2004,Gardner-Webb,fcs,Big South,,188,-29.8
+2004,Jackson State,fcs,SWAC,East,189,-30.1
+2004,Illinois State,fcs,Gateway Football,,190,-30.3
+2004,Central Connecticut,fcs,NEC,,191,-30.4
+2004,Elon,fcs,Southern,,192,-30.6
+2004,Alcorn State,fcs,SWAC,East,193,-30.9
+2004,Monmouth,fcs,NEC,,194,-31.0
+2004,Holy Cross,fcs,Patriot,,195,-31.2
+2004,Samford,fcs,OVC,,196,-31.3
+2004,Weber State,fcs,Big Sky,,197,-31.6
+2004,Eastern Illinois,fcs,OVC,,198,-31.7
+2004,Robert Morris,fcs,NEC,,199,-31.8
+2004,Morgan State,fcs,MEAC,,199,-31.8
+2004,McNeese,fcs,Southland,,201,-32.1
+2004,Howard,fcs,MEAC,,202,-32.2
+2004,Tennessee State,fcs,OVC,,203,-32.4
+2004,Drake,fcs,Pioneer,,204,-32.7
+2004,Arkansas-Pine Bluff,fcs,SWAC,West,205,-33.3
+2004,Chattanooga,fcs,Southern,,206,-33.4
+2004,UAlbany,fcs,NEC,,206,-33.4
+2004,Stony Brook,fcs,NEC,,208,-34.2
+2004,North Carolina Central,ii,CIAA,,208,-34.2
+2004,Southeast Missouri State,fcs,OVC,,210,-34.3
+2004,Grambling,fcs,SWAC,West,211,-34.6
+2004,Delaware State,fcs,MEAC,,212,-35.1
+2004,Georgetown,fcs,Patriot,,213,-35.2
+2004,Sacred Heart,fcs,NEC,,213,-35.2
+2004,Indiana State,fcs,Gateway Football,,215,-35.3
+2004,Sacramento State,fcs,Big Sky,,216,-35.4
+2004,Western Illinois,fcs,Gateway Football,,217,-36.2
+2004,Presbyterian,ii,South Atlantic,,218,-36.3
+2004,North Carolina A&T,fcs,MEAC,,219,-37.8
+2004,Wagner,fcs,NEC,,220,-38.9
+2004,VMI,fcs,Big South,,221,-39.5
+2004,Morehead State,fcs,Pioneer,,222,-40.1
+2004,Texas Southern,fcs,SWAC,West,223,-42.0
+2004,Mississippi Valley State,fcs,SWAC,East,224,-42.1
+2004,Alabama A&M,fcs,SWAC,East,225,-42.4
+2004,Charleston Southern,fcs,Big South,,226,-44.0
+2004,Davidson,fcs,Pioneer,,227,-44.3
+2004,Saint Francis,fcs,NEC,,228,-46.4
+2004,Marist,fcs,Metro Atlantic Athletic,,229,-47.2
+2004,Norfolk State,fcs,MEAC,,230,-47.7
+2004,UT Martin,fcs,OVC,,231,-48.9
+2004,Southern,fcs,SWAC,West,232,-50.1
+2004,Valparaiso,fcs,Pioneer,,233,-50.4
+2004,La Salle,fcs,Metro Atlantic Athletic,,234,-51.8
+2004,St. Peter's,fcs,Metro Atlantic Athletic,,235,-52.0
+2004,Savannah State,fcs,FCS Independents,,236,-52.3
+2004,Iona,fcs,Metro Atlantic Athletic,,237,-58.0
+2004,Jacksonville,fcs,Pioneer,,238,-58.1
+2004,Austin Peay,fcs,Pioneer,,239,-68.4

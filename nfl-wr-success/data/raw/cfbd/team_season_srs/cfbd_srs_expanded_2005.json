@@ -1,0 +1,2117 @@
+[
+  {
+    "year": 2005,
+    "team": "USC",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 1,
+    "rating": 27.9
+  },
+  {
+    "year": 2005,
+    "team": "Texas",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "South",
+    "ranking": 2,
+    "rating": 27
+  },
+  {
+    "year": 2005,
+    "team": "Ohio State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 3,
+    "rating": 23.9
+  },
+  {
+    "year": 2005,
+    "team": "Penn State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 4,
+    "rating": 20.6
+  },
+  {
+    "year": 2005,
+    "team": "Virginia Tech",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 5,
+    "rating": 19.7
+  },
+  {
+    "year": 2005,
+    "team": "Notre Dame",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 6,
+    "rating": 18.9
+  },
+  {
+    "year": 2005,
+    "team": "Oregon",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 7,
+    "rating": 15.2
+  },
+  {
+    "year": 2005,
+    "team": "Michigan",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 7,
+    "rating": 15.2
+  },
+  {
+    "year": 2005,
+    "team": "Texas Tech",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "South",
+    "ranking": 9,
+    "rating": 14.7
+  },
+  {
+    "year": 2005,
+    "team": "Miami",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 9,
+    "rating": 14.7
+  },
+  {
+    "year": 2005,
+    "team": "Georgia",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 11,
+    "rating": 14.6
+  },
+  {
+    "year": 2005,
+    "team": "LSU",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 12,
+    "rating": 13.9
+  },
+  {
+    "year": 2005,
+    "team": "Auburn",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 13,
+    "rating": 13.1
+  },
+  {
+    "year": 2005,
+    "team": "West Virginia",
+    "classification": "fbs",
+    "conference": "Big East",
+    "division": null,
+    "ranking": 14,
+    "rating": 13
+  },
+  {
+    "year": 2005,
+    "team": "Iowa",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 15,
+    "rating": 12.8
+  },
+  {
+    "year": 2005,
+    "team": "Louisville",
+    "classification": "fbs",
+    "conference": "Big East",
+    "division": null,
+    "ranking": 16,
+    "rating": 12.7
+  },
+  {
+    "year": 2005,
+    "team": "Boston College",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 17,
+    "rating": 12.4
+  },
+  {
+    "year": 2005,
+    "team": "Minnesota",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 18,
+    "rating": 12
+  },
+  {
+    "year": 2005,
+    "team": "Alabama",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 19,
+    "rating": 11.9
+  },
+  {
+    "year": 2005,
+    "team": "Florida",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 20,
+    "rating": 11.7
+  },
+  {
+    "year": 2005,
+    "team": "Wisconsin",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 21,
+    "rating": 11.4
+  },
+  {
+    "year": 2005,
+    "team": "Oklahoma",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "South",
+    "ranking": 22,
+    "rating": 11.2
+  },
+  {
+    "year": 2005,
+    "team": "Clemson",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 23,
+    "rating": 10.9
+  },
+  {
+    "year": 2005,
+    "team": "TCU",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 24,
+    "rating": 10.8
+  },
+  {
+    "year": 2005,
+    "team": "Iowa State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "North",
+    "ranking": 25,
+    "rating": 10.6
+  },
+  {
+    "year": 2005,
+    "team": "UCLA",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 26,
+    "rating": 9.9
+  },
+  {
+    "year": 2005,
+    "team": "Florida State",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 27,
+    "rating": 9.8
+  },
+  {
+    "year": 2005,
+    "team": "Arizona State",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 28,
+    "rating": 9.6
+  },
+  {
+    "year": 2005,
+    "team": "California",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 28,
+    "rating": 9.6
+  },
+  {
+    "year": 2005,
+    "team": "Fresno State",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 30,
+    "rating": 9.3
+  },
+  {
+    "year": 2005,
+    "team": "Michigan State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 31,
+    "rating": 9.2
+  },
+  {
+    "year": 2005,
+    "team": "Purdue",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 32,
+    "rating": 7.7
+  },
+  {
+    "year": 2005,
+    "team": "Northwestern",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 33,
+    "rating": 6.7
+  },
+  {
+    "year": 2005,
+    "team": "Nebraska",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "North",
+    "ranking": 34,
+    "rating": 6.3
+  },
+  {
+    "year": 2005,
+    "team": "South Florida",
+    "classification": "fbs",
+    "conference": "Big East",
+    "division": null,
+    "ranking": 35,
+    "rating": 5.8
+  },
+  {
+    "year": 2005,
+    "team": "NC State",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 36,
+    "rating": 5.4
+  },
+  {
+    "year": 2005,
+    "team": "Georgia Tech",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 37,
+    "rating": 5.2
+  },
+  {
+    "year": 2005,
+    "team": "Toledo",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 37,
+    "rating": 5.2
+  },
+  {
+    "year": 2005,
+    "team": "Virginia",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 39,
+    "rating": 5.1
+  },
+  {
+    "year": 2005,
+    "team": "Colorado",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "North",
+    "ranking": 40,
+    "rating": 5
+  },
+  {
+    "year": 2005,
+    "team": "Kansas",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "North",
+    "ranking": 41,
+    "rating": 4.8
+  },
+  {
+    "year": 2005,
+    "team": "Maryland",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 42,
+    "rating": 4.5
+  },
+  {
+    "year": 2005,
+    "team": "Tulsa",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 43,
+    "rating": 4.4
+  },
+  {
+    "year": 2005,
+    "team": "Arkansas",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 44,
+    "rating": 4.3
+  },
+  {
+    "year": 2005,
+    "team": "Boise State",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 45,
+    "rating": 4.1
+  },
+  {
+    "year": 2005,
+    "team": "Tennessee",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 46,
+    "rating": 3.9
+  },
+  {
+    "year": 2005,
+    "team": "South Carolina",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 47,
+    "rating": 3.8
+  },
+  {
+    "year": 2005,
+    "team": "Northern Illinois",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 48,
+    "rating": 3.7
+  },
+  {
+    "year": 2005,
+    "team": "Texas A&M",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "South",
+    "ranking": 49,
+    "rating": 3.6
+  },
+  {
+    "year": 2005,
+    "team": "Utah",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 50,
+    "rating": 3.1
+  },
+  {
+    "year": 2005,
+    "team": "Washington State",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 51,
+    "rating": 2.9
+  },
+  {
+    "year": 2005,
+    "team": "Missouri",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "North",
+    "ranking": 52,
+    "rating": 2.8
+  },
+  {
+    "year": 2005,
+    "team": "Pittsburgh",
+    "classification": "fbs",
+    "conference": "Big East",
+    "division": null,
+    "ranking": 53,
+    "rating": 2.7
+  },
+  {
+    "year": 2005,
+    "team": "BYU",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 54,
+    "rating": 2.3
+  },
+  {
+    "year": 2005,
+    "team": "Miami (OH)",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 55,
+    "rating": 2
+  },
+  {
+    "year": 2005,
+    "team": "Southern Miss",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 56,
+    "rating": 1.2
+  },
+  {
+    "year": 2005,
+    "team": "Rutgers",
+    "classification": "fbs",
+    "conference": "Big East",
+    "division": null,
+    "ranking": 57,
+    "rating": 1.1
+  },
+  {
+    "year": 2005,
+    "team": "North Carolina",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 57,
+    "rating": 1.1
+  },
+  {
+    "year": 2005,
+    "team": "Navy",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 59,
+    "rating": 1
+  },
+  {
+    "year": 2005,
+    "team": "Stanford",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 60,
+    "rating": 0.8
+  },
+  {
+    "year": 2005,
+    "team": "Arizona",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 61,
+    "rating": 0.5
+  },
+  {
+    "year": 2005,
+    "team": "Baylor",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "South",
+    "ranking": 61,
+    "rating": 0.5
+  },
+  {
+    "year": 2005,
+    "team": "San Diego State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 63,
+    "rating": -0.5
+  },
+  {
+    "year": 2005,
+    "team": "Oregon State",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 64,
+    "rating": -0.6
+  },
+  {
+    "year": 2005,
+    "team": "UConn",
+    "classification": "fbs",
+    "conference": "Big East",
+    "division": null,
+    "ranking": 65,
+    "rating": -1.1
+  },
+  {
+    "year": 2005,
+    "team": "Wake Forest",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 65,
+    "rating": -1.1
+  },
+  {
+    "year": 2005,
+    "team": "Central Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 67,
+    "rating": -1.2
+  },
+  {
+    "year": 2005,
+    "team": "Vanderbilt",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 67,
+    "rating": -1.2
+  },
+  {
+    "year": 2005,
+    "team": "Washington",
+    "classification": "fbs",
+    "conference": "Pac-10",
+    "division": null,
+    "ranking": 69,
+    "rating": -1.5
+  },
+  {
+    "year": 2005,
+    "team": "Kansas State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "North",
+    "ranking": 70,
+    "rating": -1.6
+  },
+  {
+    "year": 2005,
+    "team": "Memphis",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 71,
+    "rating": -2.5
+  },
+  {
+    "year": 2005,
+    "team": "Air Force",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 72,
+    "rating": -3
+  },
+  {
+    "year": 2005,
+    "team": "Bowling Green",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 73,
+    "rating": -3.2
+  },
+  {
+    "year": 2005,
+    "team": "New Mexico",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 74,
+    "rating": -3.3
+  },
+  {
+    "year": 2005,
+    "team": "Louisiana Tech",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 75,
+    "rating": -3.4
+  },
+  {
+    "year": 2005,
+    "team": "Colorado State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 76,
+    "rating": -3.7
+  },
+  {
+    "year": 2005,
+    "team": "Houston",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 77,
+    "rating": -4
+  },
+  {
+    "year": 2005,
+    "team": "UAB",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 78,
+    "rating": -4.2
+  },
+  {
+    "year": 2005,
+    "team": "UTEP",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 79,
+    "rating": -4.3
+  },
+  {
+    "year": 2005,
+    "team": "UCF",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 80,
+    "rating": -4.8
+  },
+  {
+    "year": 2005,
+    "team": "Indiana",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 80,
+    "rating": -4.8
+  },
+  {
+    "year": 2005,
+    "team": "Wyoming",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 82,
+    "rating": -5.2
+  },
+  {
+    "year": 2005,
+    "team": "Hawai'i",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 83,
+    "rating": -5.9
+  },
+  {
+    "year": 2005,
+    "team": "Army",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 84,
+    "rating": -6
+  },
+  {
+    "year": 2005,
+    "team": "Texas State",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 84,
+    "rating": -6
+  },
+  {
+    "year": 2005,
+    "team": "Western Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 86,
+    "rating": -6.1
+  },
+  {
+    "year": 2005,
+    "team": "Akron",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 87,
+    "rating": -6.3
+  },
+  {
+    "year": 2005,
+    "team": "Nevada",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 88,
+    "rating": -6.4
+  },
+  {
+    "year": 2005,
+    "team": "SMU",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 89,
+    "rating": -6.7
+  },
+  {
+    "year": 2005,
+    "team": "Eastern Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 90,
+    "rating": -7.6
+  },
+  {
+    "year": 2005,
+    "team": "Oklahoma State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": "South",
+    "ranking": 90,
+    "rating": -7.6
+  },
+  {
+    "year": 2005,
+    "team": "East Carolina",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 92,
+    "rating": -8.1
+  },
+  {
+    "year": 2005,
+    "team": "Cal Poly",
+    "classification": "fcs",
+    "conference": "Great West",
+    "division": null,
+    "ranking": 92,
+    "rating": -8.1
+  },
+  {
+    "year": 2005,
+    "team": "Illinois State",
+    "classification": "fcs",
+    "conference": "Gateway Football",
+    "division": null,
+    "ranking": 94,
+    "rating": -8.2
+  },
+  {
+    "year": 2005,
+    "team": "Eastern Washington",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 95,
+    "rating": -8.8
+  },
+  {
+    "year": 2005,
+    "team": "App State",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 96,
+    "rating": -9.1
+  },
+  {
+    "year": 2005,
+    "team": "Massachusetts",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "North",
+    "ranking": 97,
+    "rating": -9.2
+  },
+  {
+    "year": 2005,
+    "team": "Ball State",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 98,
+    "rating": -9.4
+  },
+  {
+    "year": 2005,
+    "team": "Ole Miss",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 99,
+    "rating": -9.8
+  },
+  {
+    "year": 2005,
+    "team": "Illinois",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": null,
+    "ranking": 100,
+    "rating": -9.9
+  },
+  {
+    "year": 2005,
+    "team": "Middle Tennessee",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 101,
+    "rating": -10
+  },
+  {
+    "year": 2005,
+    "team": "Syracuse",
+    "classification": "fbs",
+    "conference": "Big East",
+    "division": null,
+    "ranking": 102,
+    "rating": -10.1
+  },
+  {
+    "year": 2005,
+    "team": "North Dakota State",
+    "classification": "fcs",
+    "conference": "Great West",
+    "division": null,
+    "ranking": 103,
+    "rating": -10.7
+  },
+  {
+    "year": 2005,
+    "team": "Cincinnati",
+    "classification": "fbs",
+    "conference": "Big East",
+    "division": null,
+    "ranking": 103,
+    "rating": -10.7
+  },
+  {
+    "year": 2005,
+    "team": "Mississippi State",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 105,
+    "rating": -10.8
+  },
+  {
+    "year": 2005,
+    "team": "James Madison",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "South",
+    "ranking": 105,
+    "rating": -10.8
+  },
+  {
+    "year": 2005,
+    "team": "Louisiana",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 107,
+    "rating": -11
+  },
+  {
+    "year": 2005,
+    "team": "Richmond",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "South",
+    "ranking": 108,
+    "rating": -11.3
+  },
+  {
+    "year": 2005,
+    "team": "Kentucky",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 109,
+    "rating": -11.5
+  },
+  {
+    "year": 2005,
+    "team": "Montana",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 109,
+    "rating": -11.5
+  },
+  {
+    "year": 2005,
+    "team": "New Hampshire",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "North",
+    "ranking": 111,
+    "rating": -11.7
+  },
+  {
+    "year": 2005,
+    "team": "Marshall",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 112,
+    "rating": -12.1
+  },
+  {
+    "year": 2005,
+    "team": "Southern Illinois",
+    "classification": "fcs",
+    "conference": "Gateway Football",
+    "division": null,
+    "ranking": 113,
+    "rating": -12.5
+  },
+  {
+    "year": 2005,
+    "team": "Portland State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 114,
+    "rating": -12.8
+  },
+  {
+    "year": 2005,
+    "team": "Ohio",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 115,
+    "rating": -13.5
+  },
+  {
+    "year": 2005,
+    "team": "Northern Iowa",
+    "classification": "fcs",
+    "conference": "Gateway Football",
+    "division": null,
+    "ranking": 115,
+    "rating": -13.5
+  },
+  {
+    "year": 2005,
+    "team": "Nicholls",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 117,
+    "rating": -14.2
+  },
+  {
+    "year": 2005,
+    "team": "Arkansas State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 118,
+    "rating": -14.4
+  },
+  {
+    "year": 2005,
+    "team": "Duke",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 119,
+    "rating": -14.6
+  },
+  {
+    "year": 2005,
+    "team": "Hofstra",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "North",
+    "ranking": 120,
+    "rating": -14.8
+  },
+  {
+    "year": 2005,
+    "team": "UC Davis",
+    "classification": "fcs",
+    "conference": "Great West",
+    "division": null,
+    "ranking": 121,
+    "rating": -15.2
+  },
+  {
+    "year": 2005,
+    "team": "Georgia Southern",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 122,
+    "rating": -15.3
+  },
+  {
+    "year": 2005,
+    "team": "Montana State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 123,
+    "rating": -16
+  },
+  {
+    "year": 2005,
+    "team": "Youngstown State",
+    "classification": "fcs",
+    "conference": "Gateway Football",
+    "division": null,
+    "ranking": 123,
+    "rating": -16
+  },
+  {
+    "year": 2005,
+    "team": "UNLV",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": null,
+    "ranking": 125,
+    "rating": -16.3
+  },
+  {
+    "year": 2005,
+    "team": "San José State",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 126,
+    "rating": -16.6
+  },
+  {
+    "year": 2005,
+    "team": "Rice",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 126,
+    "rating": -16.6
+  },
+  {
+    "year": 2005,
+    "team": "Tulane",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 128,
+    "rating": -17.4
+  },
+  {
+    "year": 2005,
+    "team": "Troy",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 129,
+    "rating": -17.6
+  },
+  {
+    "year": 2005,
+    "team": "UL Monroe",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 130,
+    "rating": -17.7
+  },
+  {
+    "year": 2005,
+    "team": "Furman",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 130,
+    "rating": -17.7
+  },
+  {
+    "year": 2005,
+    "team": "Florida International",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 132,
+    "rating": -17.8
+  },
+  {
+    "year": 2005,
+    "team": "Western Kentucky",
+    "classification": "fcs",
+    "conference": "Gateway Football",
+    "division": null,
+    "ranking": 133,
+    "rating": -18.7
+  },
+  {
+    "year": 2005,
+    "team": "Brown",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 134,
+    "rating": -18.8
+  },
+  {
+    "year": 2005,
+    "team": "Utah State",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 135,
+    "rating": -19.1
+  },
+  {
+    "year": 2005,
+    "team": "Lehigh",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 136,
+    "rating": -19.5
+  },
+  {
+    "year": 2005,
+    "team": "North Texas",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 137,
+    "rating": -19.7
+  },
+  {
+    "year": 2005,
+    "team": "Idaho",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 138,
+    "rating": -19.9
+  },
+  {
+    "year": 2005,
+    "team": "Temple",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 139,
+    "rating": -20
+  },
+  {
+    "year": 2005,
+    "team": "Kent State",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 139,
+    "rating": -20
+  },
+  {
+    "year": 2005,
+    "team": "Delaware",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "South",
+    "ranking": 141,
+    "rating": -20.2
+  },
+  {
+    "year": 2005,
+    "team": "William & Mary",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "South",
+    "ranking": 142,
+    "rating": -20.3
+  },
+  {
+    "year": 2005,
+    "team": "Florida Atlantic",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 143,
+    "rating": -20.5
+  },
+  {
+    "year": 2005,
+    "team": "Hampton",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 144,
+    "rating": -20.7
+  },
+  {
+    "year": 2005,
+    "team": "Northwestern State",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 145,
+    "rating": -21.5
+  },
+  {
+    "year": 2005,
+    "team": "South Carolina State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 145,
+    "rating": -21.5
+  },
+  {
+    "year": 2005,
+    "team": "Weber State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 147,
+    "rating": -21.7
+  },
+  {
+    "year": 2005,
+    "team": "Harvard",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 147,
+    "rating": -21.7
+  },
+  {
+    "year": 2005,
+    "team": "South Dakota State",
+    "classification": "fcs",
+    "conference": "Great West",
+    "division": null,
+    "ranking": 149,
+    "rating": -21.8
+  },
+  {
+    "year": 2005,
+    "team": "Princeton",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 150,
+    "rating": -22
+  },
+  {
+    "year": 2005,
+    "team": "Idaho State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 151,
+    "rating": -22.7
+  },
+  {
+    "year": 2005,
+    "team": "Eastern Illinois",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 152,
+    "rating": -22.8
+  },
+  {
+    "year": 2005,
+    "team": "Buffalo",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 153,
+    "rating": -23.2
+  },
+  {
+    "year": 2005,
+    "team": "Western Carolina",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 154,
+    "rating": -23.5
+  },
+  {
+    "year": 2005,
+    "team": "New Mexico State",
+    "classification": "fbs",
+    "conference": "Western Athletic",
+    "division": null,
+    "ranking": 155,
+    "rating": -23.6
+  },
+  {
+    "year": 2005,
+    "team": "Eastern Kentucky",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 156,
+    "rating": -23.7
+  },
+  {
+    "year": 2005,
+    "team": "Maine",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "North",
+    "ranking": 157,
+    "rating": -24.1
+  },
+  {
+    "year": 2005,
+    "team": "Sam Houston",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 158,
+    "rating": -24.6
+  },
+  {
+    "year": 2005,
+    "team": "McNeese",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 159,
+    "rating": -25.1
+  },
+  {
+    "year": 2005,
+    "team": "SE Louisiana",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 160,
+    "rating": -25.2
+  },
+  {
+    "year": 2005,
+    "team": "Lafayette",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 161,
+    "rating": -25.5
+  },
+  {
+    "year": 2005,
+    "team": "Cornell",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 162,
+    "rating": -25.9
+  },
+  {
+    "year": 2005,
+    "team": "Western Illinois",
+    "classification": "fcs",
+    "conference": "Gateway Football",
+    "division": null,
+    "ranking": 163,
+    "rating": -26
+  },
+  {
+    "year": 2005,
+    "team": "Rhode Island",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "North",
+    "ranking": 163,
+    "rating": -26
+  },
+  {
+    "year": 2005,
+    "team": "Yale",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 165,
+    "rating": -26.8
+  },
+  {
+    "year": 2005,
+    "team": "Pennsylvania",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 165,
+    "rating": -26.8
+  },
+  {
+    "year": 2005,
+    "team": "Jacksonville State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 167,
+    "rating": -26.9
+  },
+  {
+    "year": 2005,
+    "team": "Colgate",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 168,
+    "rating": -27
+  },
+  {
+    "year": 2005,
+    "team": "Missouri State",
+    "classification": "fcs",
+    "conference": "Gateway Football",
+    "division": null,
+    "ranking": 169,
+    "rating": -27.2
+  },
+  {
+    "year": 2005,
+    "team": "Northern Colorado",
+    "classification": "fcs",
+    "conference": "Great West",
+    "division": null,
+    "ranking": 170,
+    "rating": -27.5
+  },
+  {
+    "year": 2005,
+    "team": "Stephen F. Austin",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 170,
+    "rating": -27.5
+  },
+  {
+    "year": 2005,
+    "team": "Wofford",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 172,
+    "rating": -27.8
+  },
+  {
+    "year": 2005,
+    "team": "Northern Arizona",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 173,
+    "rating": -27.9
+  },
+  {
+    "year": 2005,
+    "team": "Northeastern",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "North",
+    "ranking": 174,
+    "rating": -28.3
+  },
+  {
+    "year": 2005,
+    "team": "Coastal Carolina",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 175,
+    "rating": -28.4
+  },
+  {
+    "year": 2005,
+    "team": "Villanova",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "South",
+    "ranking": 176,
+    "rating": -29.9
+  },
+  {
+    "year": 2005,
+    "team": "Bethune-Cookman",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 177,
+    "rating": -30.4
+  },
+  {
+    "year": 2005,
+    "team": "Holy Cross",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 178,
+    "rating": -30.6
+  },
+  {
+    "year": 2005,
+    "team": "Delaware State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 179,
+    "rating": -30.9
+  },
+  {
+    "year": 2005,
+    "team": "Towson",
+    "classification": "fcs",
+    "conference": "Atlantic 10",
+    "division": "South",
+    "ranking": 179,
+    "rating": -30.9
+  },
+  {
+    "year": 2005,
+    "team": "San Diego",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 181,
+    "rating": -31
+  },
+  {
+    "year": 2005,
+    "team": "Sacramento State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 182,
+    "rating": -31.3
+  },
+  {
+    "year": 2005,
+    "team": "Presbyterian",
+    "classification": "ii",
+    "conference": "South Atlantic",
+    "division": null,
+    "ranking": 183,
+    "rating": -31.7
+  },
+  {
+    "year": 2005,
+    "team": "The Citadel",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 184,
+    "rating": -32
+  },
+  {
+    "year": 2005,
+    "team": "Chattanooga",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 185,
+    "rating": -33
+  },
+  {
+    "year": 2005,
+    "team": "Dayton",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 186,
+    "rating": -33.4
+  },
+  {
+    "year": 2005,
+    "team": "Florida A&M",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 187,
+    "rating": -34.1
+  },
+  {
+    "year": 2005,
+    "team": "Grambling",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 188,
+    "rating": -35.6
+  },
+  {
+    "year": 2005,
+    "team": "Elon",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 189,
+    "rating": -36.7
+  },
+  {
+    "year": 2005,
+    "team": "Southern Utah",
+    "classification": "fcs",
+    "conference": "Great West",
+    "division": null,
+    "ranking": 190,
+    "rating": -36.8
+  },
+  {
+    "year": 2005,
+    "team": "UT Martin",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 191,
+    "rating": -37.1
+  },
+  {
+    "year": 2005,
+    "team": "Drake",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 192,
+    "rating": -37.4
+  },
+  {
+    "year": 2005,
+    "team": "Monmouth",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 193,
+    "rating": -37.9
+  },
+  {
+    "year": 2005,
+    "team": "VMI",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 194,
+    "rating": -38.2
+  },
+  {
+    "year": 2005,
+    "team": "UAlbany",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 195,
+    "rating": -38.6
+  },
+  {
+    "year": 2005,
+    "team": "Dartmouth",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 196,
+    "rating": -38.7
+  },
+  {
+    "year": 2005,
+    "team": "Norfolk State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 196,
+    "rating": -38.7
+  },
+  {
+    "year": 2005,
+    "team": "Indiana State",
+    "classification": "fcs",
+    "conference": "Gateway Football",
+    "division": null,
+    "ranking": 198,
+    "rating": -39.3
+  },
+  {
+    "year": 2005,
+    "team": "Southeast Missouri State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 198,
+    "rating": -39.3
+  },
+  {
+    "year": 2005,
+    "team": "Samford",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 200,
+    "rating": -39.4
+  },
+  {
+    "year": 2005,
+    "team": "Duquesne",
+    "classification": "fcs",
+    "conference": "Metro Atlantic Athletic",
+    "division": null,
+    "ranking": 201,
+    "rating": -40.3
+  },
+  {
+    "year": 2005,
+    "team": "Tennessee Tech",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 202,
+    "rating": -41.3
+  },
+  {
+    "year": 2005,
+    "team": "Mississippi Valley State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 203,
+    "rating": -42.2
+  },
+  {
+    "year": 2005,
+    "team": "Morehead State",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 204,
+    "rating": -42.3
+  },
+  {
+    "year": 2005,
+    "team": "Charleston Southern",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 204,
+    "rating": -42.3
+  },
+  {
+    "year": 2005,
+    "team": "North Carolina A&T",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 206,
+    "rating": -42.7
+  },
+  {
+    "year": 2005,
+    "team": "Central Connecticut",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 207,
+    "rating": -43
+  },
+  {
+    "year": 2005,
+    "team": "Gardner-Webb",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 208,
+    "rating": -43.6
+  },
+  {
+    "year": 2005,
+    "team": "Texas Southern",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 209,
+    "rating": -43.7
+  },
+  {
+    "year": 2005,
+    "team": "Howard",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 210,
+    "rating": -44.1
+  },
+  {
+    "year": 2005,
+    "team": "Morgan State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 211,
+    "rating": -44.5
+  },
+  {
+    "year": 2005,
+    "team": "Marist",
+    "classification": "fcs",
+    "conference": "Metro Atlantic Athletic",
+    "division": null,
+    "ranking": 212,
+    "rating": -44.9
+  },
+  {
+    "year": 2005,
+    "team": "Murray State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 213,
+    "rating": -45
+  },
+  {
+    "year": 2005,
+    "team": "Fordham",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 214,
+    "rating": -45.2
+  },
+  {
+    "year": 2005,
+    "team": "Bucknell",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 214,
+    "rating": -45.2
+  },
+  {
+    "year": 2005,
+    "team": "Stony Brook",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 216,
+    "rating": -45.5
+  },
+  {
+    "year": 2005,
+    "team": "Columbia",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 217,
+    "rating": -45.9
+  },
+  {
+    "year": 2005,
+    "team": "Liberty",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 218,
+    "rating": -46.6
+  },
+  {
+    "year": 2005,
+    "team": "Georgetown",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 219,
+    "rating": -47.4
+  },
+  {
+    "year": 2005,
+    "team": "Tennessee State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 220,
+    "rating": -48.8
+  },
+  {
+    "year": 2005,
+    "team": "Sacred Heart",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 221,
+    "rating": -49.4
+  },
+  {
+    "year": 2005,
+    "team": "Robert Morris",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 222,
+    "rating": -49.6
+  },
+  {
+    "year": 2005,
+    "team": "Alcorn State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 223,
+    "rating": -49.7
+  },
+  {
+    "year": 2005,
+    "team": "Wagner",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 224,
+    "rating": -50.7
+  },
+  {
+    "year": 2005,
+    "team": "Saint Francis",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 225,
+    "rating": -51.6
+  },
+  {
+    "year": 2005,
+    "team": "Jacksonville",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 226,
+    "rating": -52.7
+  },
+  {
+    "year": 2005,
+    "team": "Davidson",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 227,
+    "rating": -53.1
+  },
+  {
+    "year": 2005,
+    "team": "Jackson State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 228,
+    "rating": -54.8
+  },
+  {
+    "year": 2005,
+    "team": "Iona",
+    "classification": "fcs",
+    "conference": "Metro Atlantic Athletic",
+    "division": null,
+    "ranking": 229,
+    "rating": -58.4
+  },
+  {
+    "year": 2005,
+    "team": "La Salle",
+    "classification": "fcs",
+    "conference": "Metro Atlantic Athletic",
+    "division": null,
+    "ranking": 230,
+    "rating": -59.5
+  },
+  {
+    "year": 2005,
+    "team": "Savannah State",
+    "classification": "fcs",
+    "conference": "FCS Independents",
+    "division": null,
+    "ranking": 231,
+    "rating": -61.2
+  },
+  {
+    "year": 2005,
+    "team": "Valparaiso",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 232,
+    "rating": -64.5
+  },
+  {
+    "year": 2005,
+    "team": "St. Peter's",
+    "classification": "fcs",
+    "conference": "Metro Atlantic Athletic",
+    "division": null,
+    "ranking": 233,
+    "rating": -65.3
+  },
+  {
+    "year": 2005,
+    "team": "Austin Peay",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 234,
+    "rating": -67.2
+  },
+  {
+    "year": 2005,
+    "team": "Butler",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 235,
+    "rating": -70.6
+  }
+]

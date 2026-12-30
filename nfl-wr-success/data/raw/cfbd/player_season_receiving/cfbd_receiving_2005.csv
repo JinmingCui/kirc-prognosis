@@ -1,0 +1,181 @@
+season,playerId,player,position,team,conference,category,statType,stat
+2005,173162,Jessie Hester,WR,South Florida,Big East,receiving,YPR,12.3
+2005,173649,Richard Goodman,WR,Florida State,ACC,receiving,TD,0
+2005,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,REC,1
+2005,170895,Alex Suber,CB,Middle Tennessee,Sun Belt,receiving,YPR,7.0
+2005,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,YDS,17
+2005,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,LONG,10
+2005,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,YPR,9.0
+2005,173649,Richard Goodman,WR,Florida State,ACC,receiving,YDS,30
+2005,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,TD,0
+2005,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,REC,10
+2005,172908,Re'quan Boyette,RB,Duke,ACC,receiving,REC,7
+2005,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,TD,0
+2005,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,LONG,19
+2005,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,YPR,9.8
+2005,173658,Rod Owens,WR,Florida State,ACC,receiving,LONG,26
+2005,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,REC,3
+2005,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,TD,0
+2005,175240,Toney Baker,?,NC State,ACC,receiving,YPR,8.2
+2005,173658,Rod Owens,WR,Florida State,ACC,receiving,REC,5
+2005,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,REC,2
+2005,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,YPR,8.1
+2005,169755,Ryan Williams,?,Air Force,Mountain West,receiving,TD,1
+2005,173162,Jessie Hester,WR,South Florida,Big East,receiving,YDS,37
+2005,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,REC,3
+2005,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,REC,2
+2005,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,TD,0
+2005,173162,Jessie Hester,WR,South Florida,Big East,receiving,REC,3
+2005,170643,Greg Keys,DB,Kent State,Mid-American,receiving,LONG,16
+2005,170895,Alex Suber,CB,Middle Tennessee,Sun Belt,receiving,TD,0
+2005,173162,Jessie Hester,WR,South Florida,Big East,receiving,TD,0
+2005,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,REC,6
+2005,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,YDS,309
+2005,172908,Re'quan Boyette,RB,Duke,ACC,receiving,YPR,2.0
+2005,173479,Rocky Ross,WR,UCF,Conference USA,receiving,TD,0
+2005,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,LONG,60
+2005,175240,Toney Baker,?,NC State,ACC,receiving,LONG,36
+2005,177201,Luke Ashworth,WR,BYU,Mountain West,receiving,YDS,90
+2005,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,YDS,18
+2005,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,REC,1
+2005,175671,Austin Rogers,WR,Tennessee,SEC,receiving,LONG,18
+2005,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,TD,2
+2005,173479,Rocky Ross,WR,UCF,Conference USA,receiving,YDS,154
+2005,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,TD,0
+2005,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,YPR,-6.0
+2005,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,YDS,26
+2005,175671,Austin Rogers,WR,Tennessee,SEC,receiving,REC,1
+2005,172908,Re'quan Boyette,RB,Duke,ACC,receiving,YDS,14
+2005,172908,Re'quan Boyette,RB,Duke,ACC,receiving,LONG,13
+2005,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,TD,0
+2005,170909,Reggie Fish,WR,Arkansas,SEC,receiving,REC,1
+2005,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,REC,18
+2005,169660,Richard Raglin,S,Louisville,Big East,receiving,TD,0
+2005,173649,Richard Goodman,WR,Florida State,ACC,receiving,LONG,12
+2005,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,YPR,10.0
+2005,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,LONG,21
+2005,170643,Greg Keys,DB,Kent State,Mid-American,receiving,TD,0
+2005,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,YDS,112
+2005,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,LONG,17
+2005,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,YDS,139
+2005,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,YPR,12.7
+2005,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,YDS,77
+2005,173601,Mikail Baker,DB,Baylor,Big 12,receiving,REC,8
+2005,175240,Toney Baker,?,NC State,ACC,receiving,TD,1
+2005,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,REC,3
+2005,170909,Reggie Fish,WR,Arkansas,SEC,receiving,LONG,5
+2005,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,YPR,7.7
+2005,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,YDS,94
+2005,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,LONG,22
+2005,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,YDS,86
+2005,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,REC,2
+2005,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,YDS,25
+2005,169755,Ryan Williams,?,Air Force,Mountain West,receiving,YPR,10.7
+2005,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,LONG,3
+2005,173649,Richard Goodman,WR,Florida State,ACC,receiving,YPR,7.5
+2005,170895,Alex Suber,CB,Middle Tennessee,Sun Belt,receiving,YDS,28
+2005,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,YPR,14.0
+2005,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,LONG,10
+2005,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,YPR,16.5
+2005,169855,DeMarco Sampson,WR,San Diego State,Mountain West,receiving,TD,1
+2005,172908,Re'quan Boyette,RB,Duke,ACC,receiving,TD,0
+2005,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,REC,9
+2005,169855,DeMarco Sampson,WR,San Diego State,Mountain West,receiving,LONG,23
+2005,173441,Nyan Boateng,WR,Florida,SEC,receiving,TD,0
+2005,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,TD,1
+2005,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,REC,28
+2005,169755,Ryan Williams,?,Air Force,Mountain West,receiving,REC,3
+2005,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,LONG,29
+2005,169855,DeMarco Sampson,WR,San Diego State,Mountain West,receiving,YPR,10.0
+2005,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,TD,0
+2005,177201,Luke Ashworth,WR,BYU,Mountain West,receiving,YPR,15.0
+2005,173479,Rocky Ross,WR,UCF,Conference USA,receiving,LONG,18
+2005,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,LONG,14
+2005,173658,Rod Owens,WR,Florida State,ACC,receiving,YPR,12.8
+2005,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,YPR,15.3
+2005,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,LONG,36
+2005,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,TD,0
+2005,169855,DeMarco Sampson,WR,San Diego State,Mountain West,receiving,YDS,60
+2005,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,REC,1
+2005,173441,Nyan Boateng,WR,Florida,SEC,receiving,REC,4
+2005,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,REC,13
+2005,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,LONG,46
+2005,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,TD,0
+2005,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,TD,1
+2005,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,REC,14
+2005,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,TD,0
+2005,177201,Luke Ashworth,WR,BYU,Mountain West,receiving,REC,6
+2005,173658,Rod Owens,WR,Florida State,ACC,receiving,TD,1
+2005,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,LONG,77
+2005,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,YDS,33
+2005,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,TD,0
+2005,173479,Rocky Ross,WR,UCF,Conference USA,receiving,REC,17
+2005,170895,Alex Suber,CB,Middle Tennessee,Sun Belt,receiving,LONG,13
+2005,173601,Mikail Baker,DB,Baylor,Big 12,receiving,LONG,49
+2005,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,REC,11
+2005,169755,Ryan Williams,?,Air Force,Mountain West,receiving,LONG,16
+2005,170643,Greg Keys,DB,Kent State,Mid-American,receiving,REC,11
+2005,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,YDS,69
+2005,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,LONG,22
+2005,170643,Greg Keys,DB,Kent State,Mid-American,receiving,YPR,4.4
+2005,170909,Reggie Fish,WR,Arkansas,SEC,receiving,TD,0
+2005,175240,Toney Baker,?,NC State,ACC,receiving,YDS,106
+2005,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,YPR,13.9
+2005,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,REC,38
+2005,169755,Ryan Williams,?,Air Force,Mountain West,receiving,YDS,32
+2005,170643,Greg Keys,DB,Kent State,Mid-American,receiving,YDS,48
+2005,173601,Mikail Baker,DB,Baylor,Big 12,receiving,YDS,158
+2005,170909,Reggie Fish,WR,Arkansas,SEC,receiving,YPR,5.0
+2005,175671,Austin Rogers,WR,Tennessee,SEC,receiving,YPR,18.0
+2005,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,LONG,29
+2005,173441,Nyan Boateng,WR,Florida,SEC,receiving,YPR,19.3
+2005,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,TD,0
+2005,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,LONG,41
+2005,169660,Richard Raglin,S,Louisville,Big East,receiving,REC,1
+2005,169660,Richard Raglin,S,Louisville,Big East,receiving,LONG,10
+2005,173441,Nyan Boateng,WR,Florida,SEC,receiving,YDS,77
+2005,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,LONG,10
+2005,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,TD,0
+2005,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,REC,8
+2005,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,YPR,12.5
+2005,170909,Reggie Fish,WR,Arkansas,SEC,receiving,YDS,5
+2005,175240,Toney Baker,?,NC State,ACC,receiving,REC,13
+2005,169660,Richard Raglin,S,Louisville,Big East,receiving,YPR,10.0
+2005,173649,Richard Goodman,WR,Florida State,ACC,receiving,REC,4
+2005,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,TD,0
+2005,173601,Mikail Baker,DB,Baylor,Big 12,receiving,TD,1
+2005,173601,Mikail Baker,DB,Baylor,Big 12,receiving,YPR,19.8
+2005,173162,Jessie Hester,WR,South Florida,Big East,receiving,LONG,18
+2005,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,LONG,15
+2005,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,YDS,371
+2005,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,YDS,153
+2005,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,YPR,17.0
+2005,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,YPR,3.0
+2005,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,YPR,15.7
+2005,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,TD,0
+2005,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,YPR,25.7
+2005,177201,Luke Ashworth,WR,BYU,Mountain West,receiving,LONG,34
+2005,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,LONG,0
+2005,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,YDS,38
+2005,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,YDS,3
+2005,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,TD,0
+2005,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,YDS,10
+2005,175671,Austin Rogers,WR,Tennessee,SEC,receiving,TD,0
+2005,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,YPR,11.0
+2005,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,YDS,-6
+2005,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,TD,0
+2005,169855,DeMarco Sampson,WR,San Diego State,Mountain West,receiving,REC,6
+2005,175671,Austin Rogers,WR,Tennessee,SEC,receiving,YDS,18
+2005,177201,Luke Ashworth,WR,BYU,Mountain West,receiving,TD,0
+2005,169660,Richard Raglin,S,Louisville,Big East,receiving,YDS,10
+2005,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,LONG,58
+2005,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,YPR,6.6
+2005,170895,Alex Suber,CB,Middle Tennessee,Sun Belt,receiving,REC,4
+2005,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,YDS,153
+2005,173479,Rocky Ross,WR,UCF,Conference USA,receiving,YPR,9.1
+2005,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,YPR,7.7
+2005,173658,Rod Owens,WR,Florida State,ACC,receiving,YDS,64
+2005,173441,Nyan Boateng,WR,Florida,SEC,receiving,LONG,28
+2005,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,YPR,8.7
+2005,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,YDS,113
+2005,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,REC,1

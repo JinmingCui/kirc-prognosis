@@ -1,0 +1,17 @@
+rule,value
+label,success_500_snap_adjusted
+merged_players,287
+primary_players,248
+primary_successes,90
+primary_failures,158
+primary_seasons,2013-2021
+excluded_seasons,2022-2023 partial follow-up selection; retained but not trained or tested
+evaluation,rolling origin test seasons 2016-2021; development backtest only
+unseen_test,not available; 2019-2023 were already used in 1.0 analysis
+estimator,L2 logistic regression C=1.0; fixed threshold 0.5; majority reference
+preprocessing,train-fold median imputation with indicators then standardization
+leakage_control,each rolling train season strictly earlier than test season
+final_fit,all eligible 2013-2021 primary rows; candidates saved for development use
+college_totals,raw career yards receptions TDs excluded
+manual_feature_values,Sampson 2005 adjusted_tds=1; Hazel 2011 adjusted_tds=0; user approved
+model_selection_warning,no college increment claim without rolling metrics and future unseen validation

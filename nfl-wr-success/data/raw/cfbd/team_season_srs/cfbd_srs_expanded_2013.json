@@ -1,0 +1,2270 @@
+[
+  {
+    "year": 2013,
+    "team": "Florida State",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 1,
+    "rating": 26.7
+  },
+  {
+    "year": 2013,
+    "team": "Alabama",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 2,
+    "rating": 23.2
+  },
+  {
+    "year": 2013,
+    "team": "Oregon",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 3,
+    "rating": 23
+  },
+  {
+    "year": 2013,
+    "team": "Missouri",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 4,
+    "rating": 21.3
+  },
+  {
+    "year": 2013,
+    "team": "Baylor",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 5,
+    "rating": 20.7
+  },
+  {
+    "year": 2013,
+    "team": "Oklahoma State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 6,
+    "rating": 20.3
+  },
+  {
+    "year": 2013,
+    "team": "Auburn",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 7,
+    "rating": 20.2
+  },
+  {
+    "year": 2013,
+    "team": "South Carolina",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 8,
+    "rating": 18.4
+  },
+  {
+    "year": 2013,
+    "team": "Stanford",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 9,
+    "rating": 18.1
+  },
+  {
+    "year": 2013,
+    "team": "UCLA",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 10,
+    "rating": 17.9
+  },
+  {
+    "year": 2013,
+    "team": "Arizona State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 11,
+    "rating": 17.7
+  },
+  {
+    "year": 2013,
+    "team": "Ohio State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Leaders",
+    "ranking": 12,
+    "rating": 17.3
+  },
+  {
+    "year": 2013,
+    "team": "Washington",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 13,
+    "rating": 16.9
+  },
+  {
+    "year": 2013,
+    "team": "Wisconsin",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Leaders",
+    "ranking": 14,
+    "rating": 16.6
+  },
+  {
+    "year": 2013,
+    "team": "Clemson",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 15,
+    "rating": 16.5
+  },
+  {
+    "year": 2013,
+    "team": "LSU",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 16,
+    "rating": 16.2
+  },
+  {
+    "year": 2013,
+    "team": "Michigan State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Legends",
+    "ranking": 17,
+    "rating": 14.9
+  },
+  {
+    "year": 2013,
+    "team": "Oklahoma",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 18,
+    "rating": 14.7
+  },
+  {
+    "year": 2013,
+    "team": "Texas A&M",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 19,
+    "rating": 14.6
+  },
+  {
+    "year": 2013,
+    "team": "USC",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 20,
+    "rating": 13.8
+  },
+  {
+    "year": 2013,
+    "team": "Georgia",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 21,
+    "rating": 13.7
+  },
+  {
+    "year": 2013,
+    "team": "Kansas State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 22,
+    "rating": 13
+  },
+  {
+    "year": 2013,
+    "team": "Arizona",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 23,
+    "rating": 12.9
+  },
+  {
+    "year": 2013,
+    "team": "Louisville",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 24,
+    "rating": 10.5
+  },
+  {
+    "year": 2013,
+    "team": "BYU",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 24,
+    "rating": 10.5
+  },
+  {
+    "year": 2013,
+    "team": "Ole Miss",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 26,
+    "rating": 10.4
+  },
+  {
+    "year": 2013,
+    "team": "Oregon State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 27,
+    "rating": 9.4
+  },
+  {
+    "year": 2013,
+    "team": "Georgia Tech",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 28,
+    "rating": 8.5
+  },
+  {
+    "year": 2013,
+    "team": "Texas",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 28,
+    "rating": 8.5
+  },
+  {
+    "year": 2013,
+    "team": "Utah",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 30,
+    "rating": 8.4
+  },
+  {
+    "year": 2013,
+    "team": "Utah State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 30,
+    "rating": 8.4
+  },
+  {
+    "year": 2013,
+    "team": "Mississippi State",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 32,
+    "rating": 8.1
+  },
+  {
+    "year": 2013,
+    "team": "Notre Dame",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 33,
+    "rating": 8
+  },
+  {
+    "year": 2013,
+    "team": "Eastern Illinois",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 34,
+    "rating": 7.9
+  },
+  {
+    "year": 2013,
+    "team": "Iowa",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Legends",
+    "ranking": 35,
+    "rating": 7.8
+  },
+  {
+    "year": 2013,
+    "team": "UCF",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 36,
+    "rating": 7.7
+  },
+  {
+    "year": 2013,
+    "team": "North Dakota State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 37,
+    "rating": 7
+  },
+  {
+    "year": 2013,
+    "team": "Duke",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 38,
+    "rating": 6.9
+  },
+  {
+    "year": 2013,
+    "team": "Michigan",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Legends",
+    "ranking": 39,
+    "rating": 6.5
+  },
+  {
+    "year": 2013,
+    "team": "North Carolina",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 39,
+    "rating": 6.5
+  },
+  {
+    "year": 2013,
+    "team": "Texas Tech",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 41,
+    "rating": 6.3
+  },
+  {
+    "year": 2013,
+    "team": "Virginia Tech",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 42,
+    "rating": 6.2
+  },
+  {
+    "year": 2013,
+    "team": "Boise State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 42,
+    "rating": 6.2
+  },
+  {
+    "year": 2013,
+    "team": "Bowling Green",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 44,
+    "rating": 5.8
+  },
+  {
+    "year": 2013,
+    "team": "Washington State",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 45,
+    "rating": 5.7
+  },
+  {
+    "year": 2013,
+    "team": "TCU",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 46,
+    "rating": 5.6
+  },
+  {
+    "year": 2013,
+    "team": "Vanderbilt",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 47,
+    "rating": 5.5
+  },
+  {
+    "year": 2013,
+    "team": "Miami",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 48,
+    "rating": 5.3
+  },
+  {
+    "year": 2013,
+    "team": "Houston",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 49,
+    "rating": 5.1
+  },
+  {
+    "year": 2013,
+    "team": "Florida",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 50,
+    "rating": 5
+  },
+  {
+    "year": 2013,
+    "team": "Nebraska",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Legends",
+    "ranking": 51,
+    "rating": 4.9
+  },
+  {
+    "year": 2013,
+    "team": "East Carolina",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 52,
+    "rating": 4.8
+  },
+  {
+    "year": 2013,
+    "team": "Marshall",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 53,
+    "rating": 4.7
+  },
+  {
+    "year": 2013,
+    "team": "Northern Illinois",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 54,
+    "rating": 4.5
+  },
+  {
+    "year": 2013,
+    "team": "Navy",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 55,
+    "rating": 4.3
+  },
+  {
+    "year": 2013,
+    "team": "Indiana",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Leaders",
+    "ranking": 56,
+    "rating": 3.8
+  },
+  {
+    "year": 2013,
+    "team": "Minnesota",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Legends",
+    "ranking": 57,
+    "rating": 3.5
+  },
+  {
+    "year": 2013,
+    "team": "Fresno State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 58,
+    "rating": 3.3
+  },
+  {
+    "year": 2013,
+    "team": "Tennessee",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 59,
+    "rating": 3
+  },
+  {
+    "year": 2013,
+    "team": "Pittsburgh",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 59,
+    "rating": 3
+  },
+  {
+    "year": 2013,
+    "team": "Penn State",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Leaders",
+    "ranking": 61,
+    "rating": 2.9
+  },
+  {
+    "year": 2013,
+    "team": "North Texas",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 62,
+    "rating": 2.8
+  },
+  {
+    "year": 2013,
+    "team": "Syracuse",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 63,
+    "rating": 1.4
+  },
+  {
+    "year": 2013,
+    "team": "Cincinnati",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 64,
+    "rating": 1.3
+  },
+  {
+    "year": 2013,
+    "team": "Ball State",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 64,
+    "rating": 1.3
+  },
+  {
+    "year": 2013,
+    "team": "Northwestern",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Legends",
+    "ranking": 66,
+    "rating": 0.8
+  },
+  {
+    "year": 2013,
+    "team": "Boston College",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 67,
+    "rating": 0.7
+  },
+  {
+    "year": 2013,
+    "team": "Toledo",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 68,
+    "rating": 0
+  },
+  {
+    "year": 2013,
+    "team": "Colorado State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 69,
+    "rating": -0.4
+  },
+  {
+    "year": 2013,
+    "team": "Maryland",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 70,
+    "rating": -0.6
+  },
+  {
+    "year": 2013,
+    "team": "Rice",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 71,
+    "rating": -1.4
+  },
+  {
+    "year": 2013,
+    "team": "Arkansas",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "West",
+    "ranking": 72,
+    "rating": -1.6
+  },
+  {
+    "year": 2013,
+    "team": "Buffalo",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 73,
+    "rating": -1.9
+  },
+  {
+    "year": 2013,
+    "team": "Iowa State",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 74,
+    "rating": -2.1
+  },
+  {
+    "year": 2013,
+    "team": "Wake Forest",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 75,
+    "rating": -2.5
+  },
+  {
+    "year": 2013,
+    "team": "Louisiana",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 76,
+    "rating": -3.1
+  },
+  {
+    "year": 2013,
+    "team": "West Virginia",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 77,
+    "rating": -3.2
+  },
+  {
+    "year": 2013,
+    "team": "Illinois",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Leaders",
+    "ranking": 78,
+    "rating": -3.5
+  },
+  {
+    "year": 2013,
+    "team": "Colorado",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "South",
+    "ranking": 79,
+    "rating": -3.7
+  },
+  {
+    "year": 2013,
+    "team": "SE Louisiana",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 79,
+    "rating": -3.7
+  },
+  {
+    "year": 2013,
+    "team": "Western Kentucky",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 81,
+    "rating": -3.9
+  },
+  {
+    "year": 2013,
+    "team": "Florida Atlantic",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 82,
+    "rating": -4.2
+  },
+  {
+    "year": 2013,
+    "team": "South Alabama",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 83,
+    "rating": -4.3
+  },
+  {
+    "year": 2013,
+    "team": "UTSA",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 84,
+    "rating": -4.5
+  },
+  {
+    "year": 2013,
+    "team": "San Diego State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 85,
+    "rating": -4.9
+  },
+  {
+    "year": 2013,
+    "team": "San José State",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 85,
+    "rating": -4.9
+  },
+  {
+    "year": 2013,
+    "team": "Kentucky",
+    "classification": "fbs",
+    "conference": "SEC",
+    "division": "East",
+    "ranking": 85,
+    "rating": -4.9
+  },
+  {
+    "year": 2013,
+    "team": "Arkansas State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 88,
+    "rating": -5.2
+  },
+  {
+    "year": 2013,
+    "team": "Nevada",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 89,
+    "rating": -5.4
+  },
+  {
+    "year": 2013,
+    "team": "Jacksonville State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 89,
+    "rating": -5.4
+  },
+  {
+    "year": 2013,
+    "team": "Tulane",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 89,
+    "rating": -5.4
+  },
+  {
+    "year": 2013,
+    "team": "UNLV",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 92,
+    "rating": -5.5
+  },
+  {
+    "year": 2013,
+    "team": "Virginia",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Coastal",
+    "ranking": 93,
+    "rating": -6.4
+  },
+  {
+    "year": 2013,
+    "team": "Middle Tennessee",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 94,
+    "rating": -6.8
+  },
+  {
+    "year": 2013,
+    "team": "Towson",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 95,
+    "rating": -7.1
+  },
+  {
+    "year": 2013,
+    "team": "South Dakota State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 96,
+    "rating": -7.2
+  },
+  {
+    "year": 2013,
+    "team": "NC State",
+    "classification": "fbs",
+    "conference": "ACC",
+    "division": "Atlantic",
+    "ranking": 97,
+    "rating": -7.4
+  },
+  {
+    "year": 2013,
+    "team": "Northern Iowa",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 98,
+    "rating": -7.8
+  },
+  {
+    "year": 2013,
+    "team": "Rutgers",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 99,
+    "rating": -7.9
+  },
+  {
+    "year": 2013,
+    "team": "Eastern Washington",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 100,
+    "rating": -8.6
+  },
+  {
+    "year": 2013,
+    "team": "Ohio",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 101,
+    "rating": -8.7
+  },
+  {
+    "year": 2013,
+    "team": "Villanova",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 101,
+    "rating": -8.7
+  },
+  {
+    "year": 2013,
+    "team": "Troy",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 103,
+    "rating": -8.8
+  },
+  {
+    "year": 2013,
+    "team": "Southern Illinois",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 103,
+    "rating": -8.8
+  },
+  {
+    "year": 2013,
+    "team": "SMU",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 105,
+    "rating": -9
+  },
+  {
+    "year": 2013,
+    "team": "Memphis",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 106,
+    "rating": -9.1
+  },
+  {
+    "year": 2013,
+    "team": "Temple",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 107,
+    "rating": -9.7
+  },
+  {
+    "year": 2013,
+    "team": "McNeese",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 108,
+    "rating": -9.9
+  },
+  {
+    "year": 2013,
+    "team": "Missouri State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 109,
+    "rating": -10
+  },
+  {
+    "year": 2013,
+    "team": "Kansas",
+    "classification": "fbs",
+    "conference": "Big 12",
+    "division": null,
+    "ranking": 109,
+    "rating": -10
+  },
+  {
+    "year": 2013,
+    "team": "Montana",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 111,
+    "rating": -10.4
+  },
+  {
+    "year": 2013,
+    "team": "California",
+    "classification": "fbs",
+    "conference": "Pac-12",
+    "division": "North",
+    "ranking": 112,
+    "rating": -10.5
+  },
+  {
+    "year": 2013,
+    "team": "Kent State",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 113,
+    "rating": -10.6
+  },
+  {
+    "year": 2013,
+    "team": "New Hampshire",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 114,
+    "rating": -10.9
+  },
+  {
+    "year": 2013,
+    "team": "William & Mary",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 115,
+    "rating": -11
+  },
+  {
+    "year": 2013,
+    "team": "Coastal Carolina",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 116,
+    "rating": -11.4
+  },
+  {
+    "year": 2013,
+    "team": "UL Monroe",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 117,
+    "rating": -11.7
+  },
+  {
+    "year": 2013,
+    "team": "Hawai'i",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "West",
+    "ranking": 117,
+    "rating": -11.7
+  },
+  {
+    "year": 2013,
+    "team": "Princeton",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 119,
+    "rating": -11.8
+  },
+  {
+    "year": 2013,
+    "team": "Maine",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 120,
+    "rating": -12
+  },
+  {
+    "year": 2013,
+    "team": "UConn",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 121,
+    "rating": -12.1
+  },
+  {
+    "year": 2013,
+    "team": "Akron",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 122,
+    "rating": -12.3
+  },
+  {
+    "year": 2013,
+    "team": "Wyoming",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 123,
+    "rating": -12.4
+  },
+  {
+    "year": 2013,
+    "team": "Sam Houston",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 124,
+    "rating": -13.3
+  },
+  {
+    "year": 2013,
+    "team": "Harvard",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 125,
+    "rating": -13.4
+  },
+  {
+    "year": 2013,
+    "team": "Youngstown State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 126,
+    "rating": -13.5
+  },
+  {
+    "year": 2013,
+    "team": "Liberty",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 126,
+    "rating": -13.5
+  },
+  {
+    "year": 2013,
+    "team": "Central Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 128,
+    "rating": -13.6
+  },
+  {
+    "year": 2013,
+    "team": "Tulsa",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 129,
+    "rating": -13.8
+  },
+  {
+    "year": 2013,
+    "team": "Fordham",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 130,
+    "rating": -14.3
+  },
+  {
+    "year": 2013,
+    "team": "Illinois State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 131,
+    "rating": -14.7
+  },
+  {
+    "year": 2013,
+    "team": "Purdue",
+    "classification": "fbs",
+    "conference": "Big Ten",
+    "division": "Leaders",
+    "ranking": 132,
+    "rating": -15.1
+  },
+  {
+    "year": 2013,
+    "team": "Texas State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 132,
+    "rating": -15.1
+  },
+  {
+    "year": 2013,
+    "team": "South Florida",
+    "classification": "fbs",
+    "conference": "American Athletic",
+    "division": null,
+    "ranking": 134,
+    "rating": -15.2
+  },
+  {
+    "year": 2013,
+    "team": "Cal Poly",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 135,
+    "rating": -15.3
+  },
+  {
+    "year": 2013,
+    "team": "Abilene Christian",
+    "classification": "fcs",
+    "conference": "FCS Independents",
+    "division": null,
+    "ranking": 136,
+    "rating": -15.4
+  },
+  {
+    "year": 2013,
+    "team": "New Mexico",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 137,
+    "rating": -15.8
+  },
+  {
+    "year": 2013,
+    "team": "Army",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 138,
+    "rating": -15.9
+  },
+  {
+    "year": 2013,
+    "team": "Tennessee State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 139,
+    "rating": -16.1
+  },
+  {
+    "year": 2013,
+    "team": "Chattanooga",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 140,
+    "rating": -16.2
+  },
+  {
+    "year": 2013,
+    "team": "James Madison",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 141,
+    "rating": -16.4
+  },
+  {
+    "year": 2013,
+    "team": "Richmond",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 142,
+    "rating": -16.8
+  },
+  {
+    "year": 2013,
+    "team": "Bethune-Cookman",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 143,
+    "rating": -16.9
+  },
+  {
+    "year": 2013,
+    "team": "Central Arkansas",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 144,
+    "rating": -17.2
+  },
+  {
+    "year": 2013,
+    "team": "Air Force",
+    "classification": "fbs",
+    "conference": "Mountain West",
+    "division": "Mountain",
+    "ranking": 145,
+    "rating": -18.3
+  },
+  {
+    "year": 2013,
+    "team": "Stony Brook",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 145,
+    "rating": -18.3
+  },
+  {
+    "year": 2013,
+    "team": "Samford",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 145,
+    "rating": -18.3
+  },
+  {
+    "year": 2013,
+    "team": "UAB",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 148,
+    "rating": -19
+  },
+  {
+    "year": 2013,
+    "team": "Georgia Southern",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 149,
+    "rating": -19.2
+  },
+  {
+    "year": 2013,
+    "team": "Louisiana Tech",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 149,
+    "rating": -19.2
+  },
+  {
+    "year": 2013,
+    "team": "Northern Arizona",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 151,
+    "rating": -19.5
+  },
+  {
+    "year": 2013,
+    "team": "Montana State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 152,
+    "rating": -19.6
+  },
+  {
+    "year": 2013,
+    "team": "South Carolina State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 153,
+    "rating": -20.2
+  },
+  {
+    "year": 2013,
+    "team": "Furman",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 154,
+    "rating": -20.5
+  },
+  {
+    "year": 2013,
+    "team": "Western Illinois",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 154,
+    "rating": -20.5
+  },
+  {
+    "year": 2013,
+    "team": "Brown",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 156,
+    "rating": -20.7
+  },
+  {
+    "year": 2013,
+    "team": "Murray State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 157,
+    "rating": -20.8
+  },
+  {
+    "year": 2013,
+    "team": "South Dakota",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 158,
+    "rating": -20.9
+  },
+  {
+    "year": 2013,
+    "team": "Southeast Missouri State",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 158,
+    "rating": -20.9
+  },
+  {
+    "year": 2013,
+    "team": "Portland State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 160,
+    "rating": -21.1
+  },
+  {
+    "year": 2013,
+    "team": "UT Martin",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 160,
+    "rating": -21.1
+  },
+  {
+    "year": 2013,
+    "team": "Delaware",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 162,
+    "rating": -21.2
+  },
+  {
+    "year": 2013,
+    "team": "Dartmouth",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 163,
+    "rating": -21.3
+  },
+  {
+    "year": 2013,
+    "team": "Idaho",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 164,
+    "rating": -21.7
+  },
+  {
+    "year": 2013,
+    "team": "Western Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 165,
+    "rating": -21.9
+  },
+  {
+    "year": 2013,
+    "team": "UTEP",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "West",
+    "ranking": 166,
+    "rating": -22
+  },
+  {
+    "year": 2013,
+    "team": "Massachusetts",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 167,
+    "rating": -22.1
+  },
+  {
+    "year": 2013,
+    "team": "Georgia State",
+    "classification": "fbs",
+    "conference": "Sun Belt",
+    "division": null,
+    "ranking": 168,
+    "rating": -22.7
+  },
+  {
+    "year": 2013,
+    "team": "Eastern Kentucky",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 169,
+    "rating": -23.2
+  },
+  {
+    "year": 2013,
+    "team": "New Mexico State",
+    "classification": "fbs",
+    "conference": "FBS Independents",
+    "division": null,
+    "ranking": 170,
+    "rating": -23.3
+  },
+  {
+    "year": 2013,
+    "team": "Sacred Heart",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 170,
+    "rating": -23.3
+  },
+  {
+    "year": 2013,
+    "team": "Lafayette",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 170,
+    "rating": -23.3
+  },
+  {
+    "year": 2013,
+    "team": "Southern Miss",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 173,
+    "rating": -23.8
+  },
+  {
+    "year": 2013,
+    "team": "The Citadel",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 174,
+    "rating": -24.3
+  },
+  {
+    "year": 2013,
+    "team": "App State",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 175,
+    "rating": -24.8
+  },
+  {
+    "year": 2013,
+    "team": "Yale",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 176,
+    "rating": -25.2
+  },
+  {
+    "year": 2013,
+    "team": "UC Davis",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 177,
+    "rating": -25.8
+  },
+  {
+    "year": 2013,
+    "team": "Southern Utah",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 178,
+    "rating": -26.1
+  },
+  {
+    "year": 2013,
+    "team": "Wofford",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 178,
+    "rating": -26.1
+  },
+  {
+    "year": 2013,
+    "team": "Miami (OH)",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "East",
+    "ranking": 180,
+    "rating": -26.3
+  },
+  {
+    "year": 2013,
+    "team": "Sacramento State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 181,
+    "rating": -26.5
+  },
+  {
+    "year": 2013,
+    "team": "North Carolina A&T",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 182,
+    "rating": -26.7
+  },
+  {
+    "year": 2013,
+    "team": "Lamar",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 183,
+    "rating": -26.9
+  },
+  {
+    "year": 2013,
+    "team": "Charleston Southern",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 184,
+    "rating": -27
+  },
+  {
+    "year": 2013,
+    "team": "Pennsylvania",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 184,
+    "rating": -27
+  },
+  {
+    "year": 2013,
+    "team": "Florida International",
+    "classification": "fbs",
+    "conference": "Conference USA",
+    "division": "East",
+    "ranking": 186,
+    "rating": -27.1
+  },
+  {
+    "year": 2013,
+    "team": "Lehigh",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 187,
+    "rating": -27.3
+  },
+  {
+    "year": 2013,
+    "team": "Monmouth",
+    "classification": "fcs",
+    "conference": "FCS Independents",
+    "division": null,
+    "ranking": 188,
+    "rating": -27.7
+  },
+  {
+    "year": 2013,
+    "team": "Northwestern State",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 189,
+    "rating": -28
+  },
+  {
+    "year": 2013,
+    "team": "Eastern Michigan",
+    "classification": "fbs",
+    "conference": "Mid-American",
+    "division": "West",
+    "ranking": 190,
+    "rating": -28.1
+  },
+  {
+    "year": 2013,
+    "team": "San Diego",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 191,
+    "rating": -28.6
+  },
+  {
+    "year": 2013,
+    "team": "Saint Francis",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 192,
+    "rating": -28.7
+  },
+  {
+    "year": 2013,
+    "team": "Holy Cross",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 193,
+    "rating": -29
+  },
+  {
+    "year": 2013,
+    "team": "Tennessee Tech",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 194,
+    "rating": -29.5
+  },
+  {
+    "year": 2013,
+    "team": "Indiana State",
+    "classification": "fcs",
+    "conference": "MVFC",
+    "division": null,
+    "ranking": 195,
+    "rating": -29.7
+  },
+  {
+    "year": 2013,
+    "team": "Bucknell",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 196,
+    "rating": -30
+  },
+  {
+    "year": 2013,
+    "team": "Alabama State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 197,
+    "rating": -30.3
+  },
+  {
+    "year": 2013,
+    "team": "Howard",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 198,
+    "rating": -30.7
+  },
+  {
+    "year": 2013,
+    "team": "Incarnate Word",
+    "classification": "fcs",
+    "conference": "FCS Independents",
+    "division": null,
+    "ranking": 199,
+    "rating": -31
+  },
+  {
+    "year": 2013,
+    "team": "Marist",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 200,
+    "rating": -31.1
+  },
+  {
+    "year": 2013,
+    "team": "Gardner-Webb",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 201,
+    "rating": -31.3
+  },
+  {
+    "year": 2013,
+    "team": "Duquesne",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 202,
+    "rating": -31.7
+  },
+  {
+    "year": 2013,
+    "team": "Bryant",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 203,
+    "rating": -32.2
+  },
+  {
+    "year": 2013,
+    "team": "Jackson State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 204,
+    "rating": -32.4
+  },
+  {
+    "year": 2013,
+    "team": "Stephen F. Austin",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 205,
+    "rating": -32.7
+  },
+  {
+    "year": 2013,
+    "team": "UAlbany",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 206,
+    "rating": -32.9
+  },
+  {
+    "year": 2013,
+    "team": "Rhode Island",
+    "classification": "fcs",
+    "conference": "CAA",
+    "division": null,
+    "ranking": 207,
+    "rating": -33.1
+  },
+  {
+    "year": 2013,
+    "team": "Hampton",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 208,
+    "rating": -34
+  },
+  {
+    "year": 2013,
+    "team": "Nicholls",
+    "classification": "fcs",
+    "conference": "Southland",
+    "division": null,
+    "ranking": 209,
+    "rating": -34.3
+  },
+  {
+    "year": 2013,
+    "team": "Elon",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 209,
+    "rating": -34.3
+  },
+  {
+    "year": 2013,
+    "team": "Prairie View A&M",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 211,
+    "rating": -34.6
+  },
+  {
+    "year": 2013,
+    "team": "Delaware State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 211,
+    "rating": -34.6
+  },
+  {
+    "year": 2013,
+    "team": "Charlotte",
+    "classification": null,
+    "conference": null,
+    "division": null,
+    "ranking": 213,
+    "rating": -34.7
+  },
+  {
+    "year": 2013,
+    "team": "Charlotte",
+    "classification": "fcs",
+    "conference": "FCS Independents",
+    "division": null,
+    "ranking": 213,
+    "rating": -34.7
+  },
+  {
+    "year": 2013,
+    "team": "Butler",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 213,
+    "rating": -34.7
+  },
+  {
+    "year": 2013,
+    "team": "Alcorn State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 216,
+    "rating": -34.8
+  },
+  {
+    "year": 2013,
+    "team": "Colgate",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 217,
+    "rating": -35.1
+  },
+  {
+    "year": 2013,
+    "team": "Western Carolina",
+    "classification": "fcs",
+    "conference": "Southern",
+    "division": null,
+    "ranking": 217,
+    "rating": -35.1
+  },
+  {
+    "year": 2013,
+    "team": "North Carolina Central",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 217,
+    "rating": -35.1
+  },
+  {
+    "year": 2013,
+    "team": "Cornell",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 217,
+    "rating": -35.1
+  },
+  {
+    "year": 2013,
+    "team": "Dayton",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 221,
+    "rating": -35.3
+  },
+  {
+    "year": 2013,
+    "team": "North Dakota",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 221,
+    "rating": -35.3
+  },
+  {
+    "year": 2013,
+    "team": "Florida A&M",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 223,
+    "rating": -35.5
+  },
+  {
+    "year": 2013,
+    "team": "Idaho State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 224,
+    "rating": -35.9
+  },
+  {
+    "year": 2013,
+    "team": "Morgan State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 225,
+    "rating": -36.2
+  },
+  {
+    "year": 2013,
+    "team": "Drake",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 226,
+    "rating": -37.3
+  },
+  {
+    "year": 2013,
+    "team": "Northern Colorado",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 227,
+    "rating": -37.6
+  },
+  {
+    "year": 2013,
+    "team": "Robert Morris",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 227,
+    "rating": -37.6
+  },
+  {
+    "year": 2013,
+    "team": "Presbyterian",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 229,
+    "rating": -37.7
+  },
+  {
+    "year": 2013,
+    "team": "Weber State",
+    "classification": "fcs",
+    "conference": "Big Sky",
+    "division": null,
+    "ranking": 229,
+    "rating": -37.7
+  },
+  {
+    "year": 2013,
+    "team": "Norfolk State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 231,
+    "rating": -37.9
+  },
+  {
+    "year": 2013,
+    "team": "Austin Peay",
+    "classification": "fcs",
+    "conference": "OVC",
+    "division": null,
+    "ranking": 232,
+    "rating": -38.7
+  },
+  {
+    "year": 2013,
+    "team": "Central Connecticut",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 233,
+    "rating": -38.9
+  },
+  {
+    "year": 2013,
+    "team": "Southern",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 234,
+    "rating": -39.1
+  },
+  {
+    "year": 2013,
+    "team": "VMI",
+    "classification": "fcs",
+    "conference": "Big South",
+    "division": null,
+    "ranking": 235,
+    "rating": -39.4
+  },
+  {
+    "year": 2013,
+    "team": "Jacksonville",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 236,
+    "rating": -39.9
+  },
+  {
+    "year": 2013,
+    "team": "Mercer",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 237,
+    "rating": -42.1
+  },
+  {
+    "year": 2013,
+    "team": "Georgetown",
+    "classification": "fcs",
+    "conference": "Patriot",
+    "division": null,
+    "ranking": 238,
+    "rating": -43.5
+  },
+  {
+    "year": 2013,
+    "team": "Houston Christian",
+    "classification": "fcs",
+    "conference": "FCS Independents",
+    "division": null,
+    "ranking": 239,
+    "rating": -45.6
+  },
+  {
+    "year": 2013,
+    "team": "Alabama A&M",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 240,
+    "rating": -45.7
+  },
+  {
+    "year": 2013,
+    "team": "Arkansas-Pine Bluff",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 241,
+    "rating": -45.9
+  },
+  {
+    "year": 2013,
+    "team": "Columbia",
+    "classification": "fcs",
+    "conference": "Ivy",
+    "division": null,
+    "ranking": 242,
+    "rating": -46.3
+  },
+  {
+    "year": 2013,
+    "team": "Wagner",
+    "classification": "fcs",
+    "conference": "NEC",
+    "division": null,
+    "ranking": 243,
+    "rating": -47.1
+  },
+  {
+    "year": 2013,
+    "team": "Texas Southern",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 244,
+    "rating": -47.4
+  },
+  {
+    "year": 2013,
+    "team": "Savannah State",
+    "classification": "fcs",
+    "conference": "MEAC",
+    "division": null,
+    "ranking": 245,
+    "rating": -49
+  },
+  {
+    "year": 2013,
+    "team": "Mississippi Valley State",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "East",
+    "ranking": 246,
+    "rating": -49.2
+  },
+  {
+    "year": 2013,
+    "team": "Grambling",
+    "classification": "fcs",
+    "conference": "SWAC",
+    "division": "West",
+    "ranking": 247,
+    "rating": -53.4
+  },
+  {
+    "year": 2013,
+    "team": "Morehead State",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 248,
+    "rating": -54.5
+  },
+  {
+    "year": 2013,
+    "team": "Campbell",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 249,
+    "rating": -55.5
+  },
+  {
+    "year": 2013,
+    "team": "Valparaiso",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 250,
+    "rating": -58.9
+  },
+  {
+    "year": 2013,
+    "team": "Stetson",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 250,
+    "rating": -58.9
+  },
+  {
+    "year": 2013,
+    "team": "Davidson",
+    "classification": "fcs",
+    "conference": "Pioneer",
+    "division": null,
+    "ranking": 252,
+    "rating": -70
+  }
+]

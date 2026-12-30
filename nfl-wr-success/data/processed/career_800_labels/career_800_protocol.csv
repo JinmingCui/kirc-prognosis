@@ -1,0 +1,13 @@
+rule,value
+rule,any NFL season receiving yards strictly greater than 800
+threshold,>800; exactly 800 is not success
+observation_window,"all available NFL seasons through 2025, not limited to first three"
+zero_meaning,no >800 season observed through 2025; active careers are not final failures
+snap_deferral,not applied; new rule is career-ever single-season yardage
+college_features_used_for_label,no
+old_labels_overwritten,no
+all_label_players,609
+all_label_successes_observed,86
+controlled_model_sample_players,296
+controlled_model_sample_successes_observed,83
+controlled_sample_label_changes_vs_snap_500,44

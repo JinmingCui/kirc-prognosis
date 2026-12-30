@@ -1,0 +1,7 @@
+draft_season,pfr_player_id,draft_player_name,combine_player_name,combine_school,source_url,note
+2015,LewiDe02,Dezmin Lewis,Dez Lewis,Central Arkansas,https://www.nfl.com/prospects/dezmin-lewis/32004c45-5721-8253-3d21-437264ae2154,"nflverse Combine uses the short name Dez Lewis and leaves both player IDs blank; the NFL prospect page verifies the player and Combine measurements."
+2005,RidgDa00,Dante Ridgeway,Dante' Ridgeway,Ball State,https://nflreadr.nflverse.com/reference/load_combine.html,用户于 2026-12-30 核对姓名撇号与学校后确认为同一人
+2005,,J.R. Russell,J.R. Russell,Louisville,https://nflreadr.nflverse.com/reference/load_combine.html,用户于 2026-12-30 核对同名同校及 Combine 总顺位 253 后确认为同一人
+2018,SmitTr03,Tre'Quan Smith,Trequan Smith,Central Florida,https://nflreadr.nflverse.com/reference/load_combine.html,用户于 2026-12-30 核对姓名撇号与学校后确认为同一人
+2018,MoorJM00,J'Mon Moore,Jmon Moore,Missouri,https://nflreadr.nflverse.com/reference/load_combine.html,用户于 2026-12-30 核对姓名撇号与学校后确认为同一人
+2023,IosiAn00,Andrei Iosivas,Andrei Iosivas,Princeton,https://nflreadr.nflverse.com/reference/load_combine.html,用户于 2026-12-30 核对同名同校后确认为同一人；Combine 行缺 ID

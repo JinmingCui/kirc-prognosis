@@ -1,0 +1,4 @@
+feature_1,feature_2,spearman,absolute_spearman
+college_last_is_fbs,college_last_is_fcs,-1.0,1.0
+college_last_conference_srs_mean,college_career_conference_srs_rec_weighted,0.9148396527270507,0.9148396527270507
+college_last_team_srs,college_career_team_srs_rec_weighted,0.8909494849352984,0.8909494849352984

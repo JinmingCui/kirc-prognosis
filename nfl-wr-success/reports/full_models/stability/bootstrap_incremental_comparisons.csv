@@ -1,0 +1,16 @@
+sample,comparison,candidate,reference,metric,observed_difference_candidate_minus_reference,ci_lower_95,ci_upper_95,ci_contains_zero,valid_resamples,requested_resamples,cluster,higher_is_better
+base,draft_vs_majority,draft_only,majority,roc_auc,0.261056,0.221837,0.308885,False,2000,2000,draft_season,True
+base,draft_vs_majority,draft_only,majority,average_precision,0.282493,0.208691,0.376320,False,2000,2000,draft_season,True
+base,draft_vs_majority,draft_only,majority,brier_score,-0.043006,-0.056542,-0.029204,False,2000,2000,draft_season,False
+college,draft_vs_majority,draft_only,majority,roc_auc,0.257927,0.216572,0.303442,False,2000,2000,draft_season,True
+college,draft_vs_majority,draft_only,majority,average_precision,0.280233,0.214660,0.372130,False,2000,2000,draft_season,True
+college,draft_vs_majority,draft_only,majority,brier_score,-0.037478,-0.046175,-0.024531,False,2000,2000,draft_season,False
+college,age_increment,draft_age,draft_only,roc_auc,0.001585,-0.011617,0.018833,True,2000,2000,draft_season,True
+college,age_increment,draft_age,draft_only,average_precision,-0.013253,-0.035959,0.032931,True,2000,2000,draft_season,True
+college,age_increment,draft_age,draft_only,brier_score,0.003346,-0.000205,0.006997,True,2000,2000,draft_season,False
+college,college_increment_primary,draft_college,draft_age,roc_auc,-0.055589,-0.110154,-0.022060,False,2000,2000,draft_season,True
+college,college_increment_primary,draft_college,draft_age,average_precision,-0.091214,-0.157824,-0.008916,False,2000,2000,draft_season,True
+college,college_increment_primary,draft_college,draft_age,brier_score,0.031713,0.010677,0.058708,False,2000,2000,draft_season,False
+college,college_vs_simplest,draft_college,draft_only,roc_auc,-0.054003,-0.121061,-0.002583,False,2000,2000,draft_season,True
+college,college_vs_simplest,draft_college,draft_only,average_precision,-0.104466,-0.174807,-0.008093,False,2000,2000,draft_season,True
+college,college_vs_simplest,draft_college,draft_only,brier_score,0.035059,0.015367,0.063832,False,2000,2000,draft_season,False

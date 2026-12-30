@@ -1,0 +1,26 @@
+season,playerId,player,position,team,conference,category,statType,stat
+2004,160248,Mike Naples,TE,Boston College,Big East,receiving,YPR,4.0
+2004,156974,Dennis Pitta,TE,BYU,Mountain West,receiving,YPR,10.4
+2004,164546,Eric Williams,WR,Western Kentucky,Gateway Football,receiving,REC,2
+2004,164546,Eric Williams,WR,Western Kentucky,Gateway Football,receiving,YPR,8.5
+2004,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,YPR,9.6
+2004,156974,Dennis Pitta,TE,BYU,Mountain West,receiving,REC,17
+2004,160248,Mike Naples,TE,Boston College,Big East,receiving,REC,1
+2004,160248,Mike Naples,TE,Boston College,Big East,receiving,TD,0
+2004,160248,Mike Naples,TE,Boston College,Big East,receiving,YDS,4
+2004,147386,Josh Smith,WR,Akron,Mid-American,receiving,LONG,6
+2004,164546,Eric Williams,WR,Western Kentucky,Gateway Football,receiving,TD,0
+2004,147386,Josh Smith,WR,Akron,Mid-American,receiving,YDS,6
+2004,147386,Josh Smith,WR,Akron,Mid-American,receiving,TD,0
+2004,147386,Josh Smith,WR,Akron,Mid-American,receiving,REC,1
+2004,156974,Dennis Pitta,TE,BYU,Mountain West,receiving,LONG,21
+2004,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,TD,5
+2004,164546,Eric Williams,WR,Western Kentucky,Gateway Football,receiving,YDS,17
+2004,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,LONG,38
+2004,160248,Mike Naples,TE,Boston College,Big East,receiving,LONG,4
+2004,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,REC,27
+2004,16705,Bristol Olomua,S,Texas Tech,Big 12,receiving,YDS,259
+2004,156974,Dennis Pitta,TE,BYU,Mountain West,receiving,YDS,176
+2004,156974,Dennis Pitta,TE,BYU,Mountain West,receiving,TD,2
+2004,164546,Eric Williams,WR,Western Kentucky,Gateway Football,receiving,LONG,15
+2004,147386,Josh Smith,WR,Akron,Mid-American,receiving,YPR,6.0

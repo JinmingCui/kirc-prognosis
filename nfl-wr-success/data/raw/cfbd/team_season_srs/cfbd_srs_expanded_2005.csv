@@ -1,0 +1,236 @@
+year,team,classification,conference,division,ranking,rating
+2005,USC,fbs,Pac-10,,1,27.9
+2005,Texas,fbs,Big 12,South,2,27.0
+2005,Ohio State,fbs,Big Ten,,3,23.9
+2005,Penn State,fbs,Big Ten,,4,20.6
+2005,Virginia Tech,fbs,ACC,Coastal,5,19.7
+2005,Notre Dame,fbs,FBS Independents,,6,18.9
+2005,Oregon,fbs,Pac-10,,7,15.2
+2005,Michigan,fbs,Big Ten,,7,15.2
+2005,Texas Tech,fbs,Big 12,South,9,14.7
+2005,Miami,fbs,ACC,Coastal,9,14.7
+2005,Georgia,fbs,SEC,East,11,14.6
+2005,LSU,fbs,SEC,West,12,13.9
+2005,Auburn,fbs,SEC,West,13,13.1
+2005,West Virginia,fbs,Big East,,14,13.0
+2005,Iowa,fbs,Big Ten,,15,12.8
+2005,Louisville,fbs,Big East,,16,12.7
+2005,Boston College,fbs,ACC,Atlantic,17,12.4
+2005,Minnesota,fbs,Big Ten,,18,12.0
+2005,Alabama,fbs,SEC,West,19,11.9
+2005,Florida,fbs,SEC,East,20,11.7
+2005,Wisconsin,fbs,Big Ten,,21,11.4
+2005,Oklahoma,fbs,Big 12,South,22,11.2
+2005,Clemson,fbs,ACC,Atlantic,23,10.9
+2005,TCU,fbs,Mountain West,,24,10.8
+2005,Iowa State,fbs,Big 12,North,25,10.6
+2005,UCLA,fbs,Pac-10,,26,9.9
+2005,Florida State,fbs,ACC,Atlantic,27,9.8
+2005,Arizona State,fbs,Pac-10,,28,9.6
+2005,California,fbs,Pac-10,,28,9.6
+2005,Fresno State,fbs,Western Athletic,,30,9.3
+2005,Michigan State,fbs,Big Ten,,31,9.2
+2005,Purdue,fbs,Big Ten,,32,7.7
+2005,Northwestern,fbs,Big Ten,,33,6.7
+2005,Nebraska,fbs,Big 12,North,34,6.3
+2005,South Florida,fbs,Big East,,35,5.8
+2005,NC State,fbs,ACC,Atlantic,36,5.4
+2005,Georgia Tech,fbs,ACC,Coastal,37,5.2
+2005,Toledo,fbs,Mid-American,West,37,5.2
+2005,Virginia,fbs,ACC,Coastal,39,5.1
+2005,Colorado,fbs,Big 12,North,40,5.0
+2005,Kansas,fbs,Big 12,North,41,4.8
+2005,Maryland,fbs,ACC,Atlantic,42,4.5
+2005,Tulsa,fbs,Conference USA,West,43,4.4
+2005,Arkansas,fbs,SEC,West,44,4.3
+2005,Boise State,fbs,Western Athletic,,45,4.1
+2005,Tennessee,fbs,SEC,East,46,3.9
+2005,South Carolina,fbs,SEC,East,47,3.8
+2005,Northern Illinois,fbs,Mid-American,West,48,3.7
+2005,Texas A&M,fbs,Big 12,South,49,3.6
+2005,Utah,fbs,Mountain West,,50,3.1
+2005,Washington State,fbs,Pac-10,,51,2.9
+2005,Missouri,fbs,Big 12,North,52,2.8
+2005,Pittsburgh,fbs,Big East,,53,2.7
+2005,BYU,fbs,Mountain West,,54,2.3
+2005,Miami (OH),fbs,Mid-American,East,55,2.0
+2005,Southern Miss,fbs,Conference USA,East,56,1.2
+2005,Rutgers,fbs,Big East,,57,1.1
+2005,North Carolina,fbs,ACC,Coastal,57,1.1
+2005,Navy,fbs,FBS Independents,,59,1.0
+2005,Stanford,fbs,Pac-10,,60,0.8
+2005,Arizona,fbs,Pac-10,,61,0.5
+2005,Baylor,fbs,Big 12,South,61,0.5
+2005,San Diego State,fbs,Mountain West,,63,-0.5
+2005,Oregon State,fbs,Pac-10,,64,-0.6
+2005,UConn,fbs,Big East,,65,-1.1
+2005,Wake Forest,fbs,ACC,Atlantic,65,-1.1
+2005,Central Michigan,fbs,Mid-American,West,67,-1.2
+2005,Vanderbilt,fbs,SEC,East,67,-1.2
+2005,Washington,fbs,Pac-10,,69,-1.5
+2005,Kansas State,fbs,Big 12,North,70,-1.6
+2005,Memphis,fbs,Conference USA,East,71,-2.5
+2005,Air Force,fbs,Mountain West,,72,-3.0
+2005,Bowling Green,fbs,Mid-American,East,73,-3.2
+2005,New Mexico,fbs,Mountain West,,74,-3.3
+2005,Louisiana Tech,fbs,Western Athletic,,75,-3.4
+2005,Colorado State,fbs,Mountain West,,76,-3.7
+2005,Houston,fbs,Conference USA,West,77,-4.0
+2005,UAB,fbs,Conference USA,East,78,-4.2
+2005,UTEP,fbs,Conference USA,West,79,-4.3
+2005,UCF,fbs,Conference USA,East,80,-4.8
+2005,Indiana,fbs,Big Ten,,80,-4.8
+2005,Wyoming,fbs,Mountain West,,82,-5.2
+2005,Hawai'i,fbs,Western Athletic,,83,-5.9
+2005,Army,fbs,FBS Independents,,84,-6.0
+2005,Texas State,fcs,Southland,,84,-6.0
+2005,Western Michigan,fbs,Mid-American,West,86,-6.1
+2005,Akron,fbs,Mid-American,East,87,-6.3
+2005,Nevada,fbs,Western Athletic,,88,-6.4
+2005,SMU,fbs,Conference USA,West,89,-6.7
+2005,Eastern Michigan,fbs,Mid-American,West,90,-7.6
+2005,Oklahoma State,fbs,Big 12,South,90,-7.6
+2005,East Carolina,fbs,Conference USA,East,92,-8.1
+2005,Cal Poly,fcs,Great West,,92,-8.1
+2005,Illinois State,fcs,Gateway Football,,94,-8.2
+2005,Eastern Washington,fcs,Big Sky,,95,-8.8
+2005,App State,fcs,Southern,,96,-9.1
+2005,Massachusetts,fcs,Atlantic 10,North,97,-9.2
+2005,Ball State,fbs,Mid-American,West,98,-9.4
+2005,Ole Miss,fbs,SEC,West,99,-9.8
+2005,Illinois,fbs,Big Ten,,100,-9.9
+2005,Middle Tennessee,fbs,Sun Belt,,101,-10.0
+2005,Syracuse,fbs,Big East,,102,-10.1
+2005,North Dakota State,fcs,Great West,,103,-10.7
+2005,Cincinnati,fbs,Big East,,103,-10.7
+2005,Mississippi State,fbs,SEC,West,105,-10.8
+2005,James Madison,fcs,Atlantic 10,South,105,-10.8
+2005,Louisiana,fbs,Sun Belt,,107,-11.0
+2005,Richmond,fcs,Atlantic 10,South,108,-11.3
+2005,Kentucky,fbs,SEC,East,109,-11.5
+2005,Montana,fcs,Big Sky,,109,-11.5
+2005,New Hampshire,fcs,Atlantic 10,North,111,-11.7
+2005,Marshall,fbs,Conference USA,East,112,-12.1
+2005,Southern Illinois,fcs,Gateway Football,,113,-12.5
+2005,Portland State,fcs,Big Sky,,114,-12.8
+2005,Ohio,fbs,Mid-American,East,115,-13.5
+2005,Northern Iowa,fcs,Gateway Football,,115,-13.5
+2005,Nicholls,fcs,Southland,,117,-14.2
+2005,Arkansas State,fbs,Sun Belt,,118,-14.4
+2005,Duke,fbs,ACC,Coastal,119,-14.6
+2005,Hofstra,fcs,Atlantic 10,North,120,-14.8
+2005,UC Davis,fcs,Great West,,121,-15.2
+2005,Georgia Southern,fcs,Southern,,122,-15.3
+2005,Montana State,fcs,Big Sky,,123,-16.0
+2005,Youngstown State,fcs,Gateway Football,,123,-16.0
+2005,UNLV,fbs,Mountain West,,125,-16.3
+2005,San José State,fbs,Western Athletic,,126,-16.6
+2005,Rice,fbs,Conference USA,West,126,-16.6
+2005,Tulane,fbs,Conference USA,West,128,-17.4
+2005,Troy,fbs,Sun Belt,,129,-17.6
+2005,UL Monroe,fbs,Sun Belt,,130,-17.7
+2005,Furman,fcs,Southern,,130,-17.7
+2005,Florida International,fbs,Sun Belt,,132,-17.8
+2005,Western Kentucky,fcs,Gateway Football,,133,-18.7
+2005,Brown,fcs,Ivy,,134,-18.8
+2005,Utah State,fbs,Western Athletic,,135,-19.1
+2005,Lehigh,fcs,Patriot,,136,-19.5
+2005,North Texas,fbs,Sun Belt,,137,-19.7
+2005,Idaho,fbs,Western Athletic,,138,-19.9
+2005,Temple,fbs,FBS Independents,,139,-20.0
+2005,Kent State,fbs,Mid-American,East,139,-20.0
+2005,Delaware,fcs,Atlantic 10,South,141,-20.2
+2005,William & Mary,fcs,Atlantic 10,South,142,-20.3
+2005,Florida Atlantic,fbs,Sun Belt,,143,-20.5
+2005,Hampton,fcs,MEAC,,144,-20.7
+2005,Northwestern State,fcs,Southland,,145,-21.5
+2005,South Carolina State,fcs,MEAC,,145,-21.5
+2005,Weber State,fcs,Big Sky,,147,-21.7
+2005,Harvard,fcs,Ivy,,147,-21.7
+2005,South Dakota State,fcs,Great West,,149,-21.8
+2005,Princeton,fcs,Ivy,,150,-22.0
+2005,Idaho State,fcs,Big Sky,,151,-22.7
+2005,Eastern Illinois,fcs,OVC,,152,-22.8
+2005,Buffalo,fbs,Mid-American,East,153,-23.2
+2005,Western Carolina,fcs,Southern,,154,-23.5
+2005,New Mexico State,fbs,Western Athletic,,155,-23.6
+2005,Eastern Kentucky,fcs,OVC,,156,-23.7
+2005,Maine,fcs,Atlantic 10,North,157,-24.1
+2005,Sam Houston,fcs,Southland,,158,-24.6
+2005,McNeese,fcs,Southland,,159,-25.1
+2005,SE Louisiana,fcs,Southland,,160,-25.2
+2005,Lafayette,fcs,Patriot,,161,-25.5
+2005,Cornell,fcs,Ivy,,162,-25.9
+2005,Western Illinois,fcs,Gateway Football,,163,-26.0
+2005,Rhode Island,fcs,Atlantic 10,North,163,-26.0
+2005,Yale,fcs,Ivy,,165,-26.8
+2005,Pennsylvania,fcs,Ivy,,165,-26.8
+2005,Jacksonville State,fcs,OVC,,167,-26.9
+2005,Colgate,fcs,Patriot,,168,-27.0
+2005,Missouri State,fcs,Gateway Football,,169,-27.2
+2005,Northern Colorado,fcs,Great West,,170,-27.5
+2005,Stephen F. Austin,fcs,Southland,,170,-27.5
+2005,Wofford,fcs,Southern,,172,-27.8
+2005,Northern Arizona,fcs,Big Sky,,173,-27.9
+2005,Northeastern,fcs,Atlantic 10,North,174,-28.3
+2005,Coastal Carolina,fcs,Big South,,175,-28.4
+2005,Villanova,fcs,Atlantic 10,South,176,-29.9
+2005,Bethune-Cookman,fcs,MEAC,,177,-30.4
+2005,Holy Cross,fcs,Patriot,,178,-30.6
+2005,Delaware State,fcs,MEAC,,179,-30.9
+2005,Towson,fcs,Atlantic 10,South,179,-30.9
+2005,San Diego,fcs,Pioneer,,181,-31.0
+2005,Sacramento State,fcs,Big Sky,,182,-31.3
+2005,Presbyterian,ii,South Atlantic,,183,-31.7
+2005,The Citadel,fcs,Southern,,184,-32.0
+2005,Chattanooga,fcs,Southern,,185,-33.0
+2005,Dayton,fcs,Pioneer,,186,-33.4
+2005,Florida A&M,fcs,MEAC,,187,-34.1
+2005,Grambling,fcs,SWAC,West,188,-35.6
+2005,Elon,fcs,Southern,,189,-36.7
+2005,Southern Utah,fcs,Great West,,190,-36.8
+2005,UT Martin,fcs,OVC,,191,-37.1
+2005,Drake,fcs,Pioneer,,192,-37.4
+2005,Monmouth,fcs,NEC,,193,-37.9
+2005,VMI,fcs,Big South,,194,-38.2
+2005,UAlbany,fcs,NEC,,195,-38.6
+2005,Dartmouth,fcs,Ivy,,196,-38.7
+2005,Norfolk State,fcs,MEAC,,196,-38.7
+2005,Indiana State,fcs,Gateway Football,,198,-39.3
+2005,Southeast Missouri State,fcs,OVC,,198,-39.3
+2005,Samford,fcs,OVC,,200,-39.4
+2005,Duquesne,fcs,Metro Atlantic Athletic,,201,-40.3
+2005,Tennessee Tech,fcs,OVC,,202,-41.3
+2005,Mississippi Valley State,fcs,SWAC,East,203,-42.2
+2005,Morehead State,fcs,Pioneer,,204,-42.3
+2005,Charleston Southern,fcs,Big South,,204,-42.3
+2005,North Carolina A&T,fcs,MEAC,,206,-42.7
+2005,Central Connecticut,fcs,NEC,,207,-43.0
+2005,Gardner-Webb,fcs,Big South,,208,-43.6
+2005,Texas Southern,fcs,SWAC,West,209,-43.7
+2005,Howard,fcs,MEAC,,210,-44.1
+2005,Morgan State,fcs,MEAC,,211,-44.5
+2005,Marist,fcs,Metro Atlantic Athletic,,212,-44.9
+2005,Murray State,fcs,OVC,,213,-45.0
+2005,Fordham,fcs,Patriot,,214,-45.2
+2005,Bucknell,fcs,Patriot,,214,-45.2
+2005,Stony Brook,fcs,NEC,,216,-45.5
+2005,Columbia,fcs,Ivy,,217,-45.9
+2005,Liberty,fcs,Big South,,218,-46.6
+2005,Georgetown,fcs,Patriot,,219,-47.4
+2005,Tennessee State,fcs,OVC,,220,-48.8
+2005,Sacred Heart,fcs,NEC,,221,-49.4
+2005,Robert Morris,fcs,NEC,,222,-49.6
+2005,Alcorn State,fcs,SWAC,East,223,-49.7
+2005,Wagner,fcs,NEC,,224,-50.7
+2005,Saint Francis,fcs,NEC,,225,-51.6
+2005,Jacksonville,fcs,Pioneer,,226,-52.7
+2005,Davidson,fcs,Pioneer,,227,-53.1
+2005,Jackson State,fcs,SWAC,East,228,-54.8
+2005,Iona,fcs,Metro Atlantic Athletic,,229,-58.4
+2005,La Salle,fcs,Metro Atlantic Athletic,,230,-59.5
+2005,Savannah State,fcs,FCS Independents,,231,-61.2
+2005,Valparaiso,fcs,Pioneer,,232,-64.5
+2005,St. Peter's,fcs,Metro Atlantic Athletic,,233,-65.3
+2005,Austin Peay,fcs,Pioneer,,234,-67.2
+2005,Butler,fcs,Pioneer,,235,-70.6

@@ -1,0 +1,11 @@
+check,passed
+artifact_reloads,True
+only_draft_pick_feature,True
+correct_label,True
+training_snapshot_248_players,True
+training_snapshot_64_successes,True
+probabilities_finite_and_in_range,True
+earlier_pick_higher_probability,True
+oof_auc_matches,True
+no_unseen_test_claim,True
+college_features_excluded,True

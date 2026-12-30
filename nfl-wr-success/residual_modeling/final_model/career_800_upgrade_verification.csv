@@ -1,0 +1,13 @@
+check,passed
+artifact_reloads,True
+exact_three_features,True
+correct_800_label,True
+training_snapshot,True
+success_snapshot,True
+probabilities_finite_in_range,True
+missing_height_uses_median_without_penalty,True
+missing_agility_uses_median_without_penalty,True
+all_eight_metrics_improved,True
+no_college_features_in_final_model,True
+no_unseen_test_claim,True
+selection_caveat_retained,True

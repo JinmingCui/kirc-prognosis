@@ -1,0 +1,39 @@
+{
+  "features": [
+    "draft_pick"
+  ],
+  "label": "success_800_ever_observed",
+  "label_rule": "any NFL season receiving yards strictly greater than 800 through 2025",
+  "model_role": "formal_draft_pick_baseline_college_models_remain_experimental",
+  "training_first_season": 2013,
+  "training_last_season": 2021,
+  "training_players": 248,
+  "training_successes": 64,
+  "training_not_yet_successes": 184,
+  "label_observed_through_season": 2025,
+  "prediction_threshold": 0.5,
+  "estimator_description": "median imputation with indicators, standardization, L2 logistic regression C=1.0",
+  "development_evaluation": "rolling origin 2016-2021; same 169 OOF players as prior comparison",
+  "unseen_test_claim": false,
+  "recent_career_caveat": "zero means not yet successful through 2025, not a completed-career failure",
+  "college_features_used": false,
+  "standardized_draft_pick_coefficient": -1.335011540966444,
+  "intercept": -1.4540396714554997,
+  "rolling_oof_metrics": {
+    "model": "draft_only",
+    "oof_players": 169,
+    "oof_successes": 39,
+    "roc_auc": 0.8094674556213018,
+    "average_precision": 0.548997922446468,
+    "accuracy": 0.7869822485207101,
+    "balanced_accuracy": 0.6461538461538462,
+    "precision": 0.5555555555555556,
+    "recall": 0.3846153846153846,
+    "f1": 0.4545454545454545,
+    "brier": 0.1370463772848589,
+    "tn": 118,
+    "fp": 12,
+    "fn": 24,
+    "tp": 15
+  }
+}

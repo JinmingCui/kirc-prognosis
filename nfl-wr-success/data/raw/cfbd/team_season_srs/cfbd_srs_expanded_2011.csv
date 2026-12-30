@@ -1,0 +1,247 @@
+year,team,classification,conference,division,ranking,rating
+2011,Alabama,fbs,SEC,West,1,26.1
+2011,LSU,fbs,SEC,West,2,25.9
+2011,Oklahoma State,fbs,Big 12,,3,24.9
+2011,Oregon,fbs,Pac-12,North,4,22.0
+2011,Wisconsin,fbs,Big Ten,Leaders,5,20.5
+2011,Oklahoma,fbs,Big 12,,6,20.2
+2011,Stanford,fbs,Pac-12,North,7,20.1
+2011,Boise State,fbs,Mountain West,,8,18.5
+2011,Michigan,fbs,Big Ten,Legends,9,15.4
+2011,Texas A&M,fbs,Big 12,,10,15.0
+2011,USC,fbs,Pac-12,South,11,14.3
+2011,Arkansas,fbs,SEC,West,12,14.1
+2011,Baylor,fbs,Big 12,,13,13.3
+2011,Houston,fbs,Conference USA,West,14,13.1
+2011,Missouri,fbs,Big 12,,15,12.6
+2011,Texas,fbs,Big 12,,16,12.0
+2011,Georgia,fbs,SEC,East,17,11.9
+2011,Notre Dame,fbs,FBS Independents,,18,11.7
+2011,South Carolina,fbs,SEC,East,19,11.6
+2011,TCU,fbs,Mountain West,,20,11.2
+2011,Florida State,fbs,ACC,Atlantic,20,11.2
+2011,Michigan State,fbs,Big Ten,Legends,22,10.4
+2011,Kansas State,fbs,Big 12,,23,9.4
+2011,Virginia Tech,fbs,ACC,Coastal,24,8.9
+2011,Southern Miss,fbs,Conference USA,East,25,8.7
+2011,Nebraska,fbs,Big Ten,Legends,26,8.6
+2011,West Virginia,fbs,Big East,,27,7.8
+2011,Cincinnati,fbs,Big East,,28,7.2
+2011,Arizona State,fbs,Pac-12,South,29,7.1
+2011,Toledo,fbs,Mid-American,West,30,6.6
+2011,California,fbs,Pac-12,North,31,6.4
+2011,Vanderbilt,fbs,SEC,East,32,6.1
+2011,Penn State,fbs,Big Ten,Leaders,32,6.1
+2011,BYU,fbs,FBS Independents,,34,5.8
+2011,Clemson,fbs,ACC,Atlantic,35,5.5
+2011,Mississippi State,fbs,SEC,West,36,5.3
+2011,Tulsa,fbs,Conference USA,West,36,5.3
+2011,Florida,fbs,SEC,East,38,5.2
+2011,Miami,fbs,ACC,Coastal,39,4.8
+2011,Ohio State,fbs,Big Ten,Leaders,40,4.6
+2011,Temple,fbs,Mid-American,East,41,4.4
+2011,Rutgers,fbs,Big East,,42,4.3
+2011,South Florida,fbs,Big East,,42,4.3
+2011,Iowa,fbs,Big Ten,Legends,44,4.1
+2011,Utah,fbs,Pac-12,South,45,4.0
+2011,Louisiana Tech,fbs,Western Athletic,,46,3.9
+2011,Tennessee,fbs,SEC,East,47,3.3
+2011,Northern Illinois,fbs,Mid-American,West,48,3.0
+2011,Illinois,fbs,Big Ten,Leaders,49,2.9
+2011,North Carolina,fbs,ACC,Coastal,50,2.6
+2011,Nevada,fbs,Western Athletic,,51,2.5
+2011,Georgia Tech,fbs,ACC,Coastal,52,2.4
+2011,Washington,fbs,Pac-12,North,53,2.0
+2011,Auburn,fbs,SEC,West,54,1.2
+2011,Pittsburgh,fbs,Big East,,55,1.1
+2011,Texas Tech,fbs,Big 12,,56,0.8
+2011,Iowa State,fbs,Big 12,,57,0.6
+2011,Northwestern,fbs,Big Ten,Legends,58,0.4
+2011,Louisville,fbs,Big East,,59,0.1
+2011,San Diego State,fbs,Mountain West,,59,0.1
+2011,Arkansas State,fbs,Sun Belt,,61,-0.2
+2011,NC State,fbs,ACC,Atlantic,62,-0.3
+2011,Air Force,fbs,Mountain West,,63,-0.5
+2011,Utah State,fbs,Western Athletic,,64,-0.7
+2011,Arizona,fbs,Pac-12,South,64,-0.7
+2011,Navy,fbs,FBS Independents,,66,-0.8
+2011,Purdue,fbs,Big Ten,Leaders,67,-0.9
+2011,UCLA,fbs,Pac-12,South,68,-1.0
+2011,UCF,fbs,Conference USA,East,69,-1.1
+2011,SMU,fbs,Conference USA,West,70,-1.3
+2011,Western Michigan,fbs,Mid-American,West,71,-1.4
+2011,Ohio,fbs,Mid-American,East,72,-1.8
+2011,Virginia,fbs,ACC,Coastal,73,-2.5
+2011,Wake Forest,fbs,ACC,Atlantic,74,-2.6
+2011,UConn,fbs,Big East,,75,-3.1
+2011,Oregon State,fbs,Pac-12,North,76,-3.6
+2011,Washington State,fbs,Pac-12,North,77,-3.9
+2011,Boston College,fbs,ACC,Atlantic,78,-5.2
+2011,Miami (OH),fbs,Mid-American,East,79,-5.3
+2011,Hawai'i,fbs,Western Athletic,,79,-5.3
+2011,San José State,fbs,Western Athletic,,79,-5.3
+2011,Syracuse,fbs,Big East,,82,-5.5
+2011,North Dakota State,fcs,MVFC,,83,-5.6
+2011,Wyoming,fbs,Mountain West,,84,-5.7
+2011,Kentucky,fbs,SEC,East,84,-5.7
+2011,Georgia Southern,fcs,Southern,,86,-6.1
+2011,Florida International,fbs,Sun Belt,,87,-6.3
+2011,Northern Iowa,fcs,MVFC,,88,-6.4
+2011,Fresno State,fbs,Western Athletic,,88,-6.4
+2011,Minnesota,fbs,Big Ten,Legends,90,-6.6
+2011,Bowling Green,fbs,Mid-American,East,91,-6.8
+2011,Ole Miss,fbs,SEC,West,92,-7.2
+2011,East Carolina,fbs,Conference USA,East,93,-7.3
+2011,Louisiana,fbs,Sun Belt,,93,-7.3
+2011,Marshall,fbs,Conference USA,East,95,-7.5
+2011,Ball State,fbs,Mid-American,West,96,-7.9
+2011,Kansas,fbs,Big 12,,97,-8.1
+2011,Montana,fcs,Big Sky,,98,-8.3
+2011,Army,fbs,FBS Independents,,99,-8.8
+2011,UTEP,fbs,Conference USA,West,100,-9.0
+2011,Colorado,fbs,Pac-12,South,100,-9.0
+2011,Sam Houston,fcs,Southland,,102,-9.1
+2011,Maryland,fbs,ACC,Atlantic,103,-9.5
+2011,Duke,fbs,ACC,Coastal,104,-9.6
+2011,UL Monroe,fbs,Sun Belt,,105,-9.8
+2011,Rice,fbs,Conference USA,West,105,-9.8
+2011,Western Kentucky,fbs,Sun Belt,,107,-10.1
+2011,Kent State,fbs,Mid-American,East,108,-10.2
+2011,Eastern Michigan,fbs,Mid-American,West,109,-11.8
+2011,Montana State,fcs,Big Sky,,110,-11.9
+2011,Wofford,fcs,Southern,,111,-12.4
+2011,North Texas,fbs,Sun Belt,,112,-12.5
+2011,Southern Utah,fcs,Great West,,113,-12.6
+2011,Indiana,fbs,Big Ten,Leaders,114,-12.8
+2011,Harvard,fcs,Ivy,,114,-12.8
+2011,New Mexico State,fbs,Western Athletic,,116,-12.9
+2011,Illinois State,fcs,MVFC,,117,-13.1
+2011,Chattanooga,fcs,Southern,,118,-13.3
+2011,Idaho,fbs,Western Athletic,,119,-13.5
+2011,Buffalo,fbs,Mid-American,East,119,-13.5
+2011,Lehigh,fcs,Patriot,,121,-13.8
+2011,Maine,fcs,CAA,,122,-14.2
+2011,Colorado State,fbs,Mountain West,,122,-14.2
+2011,Youngstown State,fcs,MVFC,,124,-15.2
+2011,Towson,fcs,CAA,,125,-15.6
+2011,Indiana State,fcs,MVFC,,126,-15.8
+2011,Central Michigan,fbs,Mid-American,West,126,-15.8
+2011,Cal Poly,fcs,Great West,,128,-16.3
+2011,Eastern Washington,fcs,Big Sky,,129,-16.4
+2011,Old Dominion,fcs,CAA,,130,-17.3
+2011,UAB,fbs,Conference USA,East,130,-17.3
+2011,New Hampshire,fcs,CAA,,132,-17.6
+2011,Weber State,fcs,Big Sky,,133,-17.7
+2011,James Madison,fcs,CAA,,134,-18.0
+2011,Stony Brook,fcs,Big South,,135,-18.1
+2011,Furman,fcs,Southern,,136,-18.2
+2011,Troy,fbs,Sun Belt,,137,-18.3
+2011,Portland State,fcs,Big Sky,,138,-19.0
+2011,South Dakota,fcs,Great West,,138,-19.0
+2011,App State,fcs,Southern,,140,-19.2
+2011,UNLV,fbs,Mountain West,,141,-19.3
+2011,Eastern Kentucky,fcs,OVC,,142,-19.4
+2011,Delaware,fcs,CAA,,143,-19.7
+2011,Central Arkansas,fcs,Southland,,144,-19.8
+2011,North Dakota,fcs,Great West,,145,-20.0
+2011,Samford,fcs,Southern,,146,-20.5
+2011,The Citadel,fcs,Southern,,147,-20.6
+2011,Southern Illinois,fcs,MVFC,,148,-20.7
+2011,New Mexico,fbs,Mountain West,,149,-20.9
+2011,Northern Arizona,fcs,Big Sky,,150,-21.4
+2011,Middle Tennessee,fbs,Sun Belt,,151,-21.6
+2011,Tulane,fbs,Conference USA,West,152,-21.9
+2011,Murray State,fcs,OVC,,152,-21.9
+2011,South Dakota State,fcs,MVFC,,152,-21.9
+2011,UAlbany,fcs,NEC,,155,-22.3
+2011,Sacramento State,fcs,Big Sky,,156,-22.4
+2011,Liberty,fcs,Big South,,156,-22.4
+2011,Tennessee Tech,fcs,OVC,,158,-22.6
+2011,Stephen F. Austin,fcs,Southland,,159,-22.7
+2011,Holy Cross,fcs,Patriot,,160,-22.9
+2011,Memphis,fbs,Conference USA,East,161,-23.0
+2011,Massachusetts,fcs,CAA,,162,-23.2
+2011,UT Martin,fcs,OVC,,163,-23.5
+2011,Jacksonville State,fcs,OVC,,164,-23.6
+2011,Brown,fcs,Ivy,,165,-23.8
+2011,UC Davis,fcs,Great West,,166,-24.7
+2011,Georgetown,fcs,Patriot,,167,-25.2
+2011,Jackson State,fcs,SWAC,East,168,-25.7
+2011,Missouri State,fcs,MVFC,,169,-25.8
+2011,Akron,fbs,Mid-American,East,170,-26.0
+2011,William & Mary,fcs,CAA,,171,-26.3
+2011,Florida Atlantic,fbs,Sun Belt,,172,-26.5
+2011,Rhode Island,fcs,CAA,,173,-26.6
+2011,Bethune-Cookman,fcs,MEAC,,173,-26.6
+2011,Duquesne,fcs,NEC,,175,-26.9
+2011,Richmond,fcs,CAA,,175,-26.9
+2011,Northwestern State,fcs,Southland,,175,-26.9
+2011,Bucknell,fcs,Patriot,,178,-27.0
+2011,Alabama State,fcs,SWAC,East,179,-27.9
+2011,McNeese,fcs,Southland,,179,-27.9
+2011,Norfolk State,fcs,MEAC,,181,-28.2
+2011,Cornell,fcs,Ivy,,182,-28.3
+2011,Texas State,fcs,FCS Independents,,183,-28.6
+2011,Elon,fcs,Southern,,184,-28.8
+2011,Drake,fcs,Pioneer,,184,-28.8
+2011,South Carolina State,fcs,MEAC,,186,-28.9
+2011,Lafayette,fcs,Patriot,,187,-29.0
+2011,Yale,fcs,Ivy,,187,-29.0
+2011,Tennessee State,fcs,OVC,,189,-29.8
+2011,Coastal Carolina,fcs,Big South,,189,-29.8
+2011,Eastern Illinois,fcs,OVC,,191,-30.6
+2011,Presbyterian,fcs,Big South,,192,-30.8
+2011,Dartmouth,fcs,Ivy,,193,-30.9
+2011,Jacksonville,fcs,Pioneer,,194,-31.1
+2011,Pennsylvania,fcs,Ivy,,195,-31.7
+2011,Bryant,fcs,NEC,,196,-32.4
+2011,Western Illinois,fcs,MVFC,,196,-32.4
+2011,Colgate,fcs,Patriot,,198,-32.8
+2011,UTSA,fcs,FCS Independents,,198,-32.8
+2011,Hampton,fcs,MEAC,,200,-33.2
+2011,Florida A&M,fcs,MEAC,,201,-33.3
+2011,Villanova,fcs,CAA,,202,-33.4
+2011,North Carolina A&T,fcs,MEAC,,203,-35.0
+2011,Monmouth,fcs,NEC,,204,-35.8
+2011,San Diego,fcs,Pioneer,,205,-35.9
+2011,Idaho State,fcs,Big Sky,,206,-36.0
+2011,Northern Colorado,fcs,Big Sky,,207,-36.3
+2011,Grambling,fcs,SWAC,West,208,-37.0
+2011,Southeast Missouri State,fcs,OVC,,208,-37.0
+2011,SE Louisiana,fcs,Southland,,210,-37.2
+2011,Wagner,fcs,NEC,,210,-37.2
+2011,Dayton,fcs,Pioneer,,212,-37.8
+2011,Alabama A&M,fcs,SWAC,East,213,-37.9
+2011,Central Connecticut,fcs,NEC,,214,-38.0
+2011,Georgia State,fcs,FCS Independents,,215,-38.4
+2011,Sacred Heart,fcs,NEC,,216,-38.6
+2011,Arkansas-Pine Bluff,fcs,SWAC,West,217,-39.4
+2011,Prairie View A&M,fcs,SWAC,West,218,-39.7
+2011,Campbell,fcs,Pioneer,,219,-39.9
+2011,Southern,fcs,SWAC,West,220,-40.9
+2011,Howard,fcs,MEAC,,221,-41.0
+2011,Gardner-Webb,fcs,Big South,,221,-41.0
+2011,Marist,fcs,Pioneer,,223,-41.2
+2011,Nicholls,fcs,Southland,,224,-41.3
+2011,Lamar,fcs,Southland,,225,-41.4
+2011,Princeton,fcs,Ivy,,226,-42.0
+2011,Columbia,fcs,Ivy,,226,-42.0
+2011,Austin Peay,fcs,OVC,,228,-42.2
+2011,Fordham,fcs,Patriot,,229,-42.7
+2011,Western Carolina,fcs,Southern,,230,-42.8
+2011,Robert Morris,fcs,NEC,,231,-43.2
+2011,Morehead State,fcs,Pioneer,,232,-43.5
+2011,Morgan State,fcs,MEAC,,233,-43.7
+2011,Butler,fcs,Pioneer,,234,-44.0
+2011,Texas Southern,fcs,SWAC,West,235,-44.6
+2011,Saint Francis,fcs,NEC,,236,-44.9
+2011,VMI,fcs,Big South,,237,-45.3
+2011,Charleston Southern,fcs,Big South,,238,-46.7
+2011,North Carolina Central,fcs,MEAC,,239,-47.6
+2011,Alcorn State,fcs,SWAC,East,240,-48.4
+2011,Mississippi Valley State,fcs,SWAC,East,241,-50.2
+2011,Incarnate Word,ii,Lone Star,,242,-51.4
+2011,Delaware State,fcs,MEAC,,243,-51.7
+2011,Davidson,fcs,Pioneer,,244,-52.8
+2011,Savannah State,fcs,MEAC,,245,-55.3
+2011,Valparaiso,fcs,Pioneer,,246,-58.3

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE and macOS
+.idea/
+.vscode/
+.DS_Store
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Local backups and archives
+sync_backups/
+*.zip
+*.tar
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.temp

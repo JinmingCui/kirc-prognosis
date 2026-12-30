@@ -1,0 +1,256 @@
+year,team,classification,conference,division,ranking,rating
+2018,Clemson,fbs,ACC,Atlantic,1,29.0
+2018,Alabama,fbs,SEC,West,2,27.4
+2018,Georgia,fbs,SEC,East,3,22.5
+2018,Oklahoma,fbs,Big 12,,4,17.8
+2018,Notre Dame,fbs,FBS Independents,,5,16.8
+2018,Michigan,fbs,Big Ten,East,6,16.7
+2018,Ohio State,fbs,Big Ten,East,7,16.4
+2018,Florida,fbs,SEC,East,8,16.0
+2018,Mississippi State,fbs,SEC,West,9,15.8
+2018,LSU,fbs,SEC,West,10,15.5
+2018,Texas A&M,fbs,SEC,West,11,15.1
+2018,Missouri,fbs,SEC,East,11,15.1
+2018,West Virginia,fbs,Big 12,,13,14.8
+2018,Washington State,fbs,Pac-12,North,14,13.8
+2018,Iowa,fbs,Big Ten,West,15,13.5
+2018,Fresno State,fbs,Mountain West,West,16,13.2
+2018,UCF,fbs,American Athletic,East,17,12.9
+2018,Penn State,fbs,Big Ten,East,17,12.9
+2018,Washington,fbs,Pac-12,North,19,12.4
+2018,Syracuse,fbs,ACC,Atlantic,19,12.4
+2018,Kentucky,fbs,SEC,East,21,11.9
+2018,Auburn,fbs,SEC,West,22,11.8
+2018,Utah State,fbs,Mountain West,Mountain,23,11.6
+2018,Utah,fbs,Pac-12,South,24,10.5
+2018,Texas,fbs,Big 12,,25,10.0
+2018,App State,fbs,Sun Belt,East,26,9.8
+2018,Stanford,fbs,Pac-12,North,27,8.6
+2018,Wisconsin,fbs,Big Ten,West,28,8.4
+2018,Boise State,fbs,Mountain West,Mountain,29,8.1
+2018,South Carolina,fbs,SEC,East,30,8.0
+2018,Oklahoma State,fbs,Big 12,,31,7.7
+2018,Texas Tech,fbs,Big 12,,32,7.3
+2018,Cincinnati,fbs,American Athletic,East,33,7.1
+2018,Purdue,fbs,Big Ten,West,34,7.0
+2018,North Dakota State,fcs,MVFC,,34,7.0
+2018,Miami,fbs,ACC,Coastal,34,7.0
+2018,Iowa State,fbs,Big 12,,37,6.9
+2018,NC State,fbs,ACC,Atlantic,38,6.8
+2018,Virginia,fbs,ACC,Coastal,39,6.5
+2018,Boston College,fbs,ACC,Atlantic,40,6.3
+2018,Northwestern,fbs,Big Ten,West,41,6.0
+2018,Oregon,fbs,Pac-12,North,42,5.9
+2018,Vanderbilt,fbs,SEC,East,42,5.9
+2018,Michigan State,fbs,Big Ten,East,44,5.7
+2018,Duke,fbs,ACC,Coastal,45,5.4
+2018,Pittsburgh,fbs,ACC,Coastal,46,5.1
+2018,Army,fbs,FBS Independents,,47,4.9
+2018,Minnesota,fbs,Big Ten,West,48,4.8
+2018,Arizona State,fbs,Pac-12,South,49,4.5
+2018,TCU,fbs,Big 12,,50,3.9
+2018,Ohio,fbs,Mid-American,East,51,3.8
+2018,Georgia Tech,fbs,ACC,Coastal,52,3.2
+2018,Maryland,fbs,Big Ten,East,52,3.2
+2018,Ole Miss,fbs,SEC,West,54,2.9
+2018,BYU,fbs,FBS Independents,,55,2.8
+2018,Nebraska,fbs,Big Ten,West,56,2.6
+2018,Memphis,fbs,American Athletic,West,57,2.4
+2018,Wake Forest,fbs,ACC,Atlantic,58,2.1
+2018,USC,fbs,Pac-12,South,59,1.8
+2018,Baylor,fbs,Big 12,,60,1.5
+2018,Troy,fbs,Sun Belt,East,60,1.5
+2018,Tennessee,fbs,SEC,East,60,1.5
+2018,Temple,fbs,American Athletic,East,63,1.1
+2018,Indiana,fbs,Big Ten,East,64,1.0
+2018,UAB,fbs,Conference USA,West,65,0.8
+2018,Kansas State,fbs,Big 12,,66,0.7
+2018,Georgia Southern,fbs,Sun Belt,East,67,0.4
+2018,Houston,fbs,American Athletic,West,67,0.4
+2018,California,fbs,Pac-12,North,69,0.2
+2018,Toledo,fbs,Mid-American,West,70,0.0
+2018,North Texas,fbs,Conference USA,West,71,-0.1
+2018,Air Force,fbs,Mountain West,Mountain,72,-0.2
+2018,Buffalo,fbs,Mid-American,East,73,-0.4
+2018,Arkansas State,fbs,Sun Belt,West,74,-0.8
+2018,Virginia Tech,fbs,ACC,Coastal,75,-1.4
+2018,Colorado,fbs,Pac-12,South,76,-1.5
+2018,Middle Tennessee,fbs,Conference USA,East,77,-1.7
+2018,Arizona,fbs,Pac-12,South,77,-1.7
+2018,Nevada,fbs,Mountain West,West,79,-1.9
+2018,Marshall,fbs,Conference USA,East,79,-1.9
+2018,Eastern Washington,fcs,Big Sky,,81,-2.0
+2018,Miami (OH),fbs,Mid-American,East,81,-2.0
+2018,Eastern Michigan,fbs,Mid-American,West,83,-2.4
+2018,Florida State,fbs,ACC,Atlantic,84,-2.9
+2018,Florida International,fbs,Conference USA,East,85,-3.0
+2018,Tulane,fbs,American Athletic,West,85,-3.0
+2018,UCLA,fbs,Pac-12,South,87,-3.3
+2018,Wyoming,fbs,Mountain West,Mountain,88,-3.7
+2018,Northern Illinois,fbs,Mid-American,West,89,-4.1
+2018,South Dakota State,fcs,MVFC,,90,-4.2
+2018,Princeton,fcs,Ivy,,91,-4.3
+2018,Kansas,fbs,Big 12,,92,-4.5
+2018,Florida Atlantic,fbs,Conference USA,East,93,-4.7
+2018,San Diego State,fbs,Mountain West,West,94,-5.6
+2018,Southern Miss,fbs,Conference USA,West,95,-5.7
+2018,Dartmouth,fcs,Ivy,,95,-5.7
+2018,Louisiana,fbs,Sun Belt,West,97,-5.9
+2018,Louisiana Tech,fbs,Conference USA,West,98,-6.0
+2018,Arkansas,fbs,SEC,West,99,-6.5
+2018,UC Davis,fcs,Big Sky,,100,-6.7
+2018,North Carolina,fbs,ACC,Coastal,101,-6.8
+2018,Western Michigan,fbs,Mid-American,West,102,-6.9
+2018,Illinois,fbs,Big Ten,West,103,-7.8
+2018,SMU,fbs,American Athletic,West,104,-8.6
+2018,South Florida,fbs,American Athletic,East,105,-9.1
+2018,Liberty,fbs,FBS Independents,,106,-9.4
+2018,Illinois State,fcs,MVFC,,107,-9.5
+2018,Navy,fbs,American Athletic,West,107,-9.5
+2018,Hawai'i,fbs,Mountain West,West,109,-9.6
+2018,James Madison,fcs,CAA,,110,-9.8
+2018,UL Monroe,fbs,Sun Belt,West,111,-9.9
+2018,Charlotte,fbs,Conference USA,East,112,-11.3
+2018,Tulsa,fbs,American Athletic,West,112,-11.3
+2018,Colgate,fcs,Patriot,,112,-11.3
+2018,Rutgers,fbs,Big Ten,East,116,-11.6
+2018,Louisville,fbs,ACC,Atlantic,117,-11.8
+2018,UNLV,fbs,Mountain West,West,118,-12.0
+2018,New Mexico,fbs,Mountain West,Mountain,119,-12.1
+2018,Northern Iowa,fcs,MVFC,,119,-12.1
+2018,Coastal Carolina,fbs,Sun Belt,East,121,-12.4
+2018,Weber State,fcs,Big Sky,,122,-12.6
+2018,San José State,fbs,Mountain West,West,123,-13.1
+2018,Massachusetts,fbs,FBS Independents,,124,-13.5
+2018,Nicholls,fcs,Southland,,124,-13.5
+2018,Oregon State,fbs,Pac-12,North,126,-13.6
+2018,Ball State,fbs,Mid-American,West,126,-13.6
+2018,Akron,fbs,Mid-American,East,128,-14.0
+2018,Harvard,fcs,Ivy,,128,-14.0
+2018,Kennesaw State,fcs,Big South,,130,-14.1
+2018,Colorado State,fbs,Mountain West,Mountain,131,-14.3
+2018,East Carolina,fbs,American Athletic,East,132,-14.4
+2018,Old Dominion,fbs,Conference USA,East,133,-14.5
+2018,Western Kentucky,fbs,Conference USA,East,134,-14.7
+2018,Maine,fcs,CAA,,135,-15.6
+2018,Towson,fcs,CAA,,135,-15.6
+2018,Kent State,fbs,Mid-American,East,137,-16.3
+2018,Stony Brook,fcs,CAA,,137,-16.3
+2018,Western Illinois,fcs,MVFC,,139,-16.4
+2018,Indiana State,fcs,MVFC,,140,-16.8
+2018,Central Michigan,fbs,Mid-American,West,141,-16.9
+2018,Georgia State,fbs,Sun Belt,East,141,-16.9
+2018,Montana State,fcs,Big Sky,,143,-17.6
+2018,Idaho State,fcs,Big Sky,,144,-17.8
+2018,Delaware,fcs,CAA,,145,-17.9
+2018,Wofford,fcs,Southern,,146,-18.2
+2018,South Alabama,fbs,Sun Belt,West,147,-18.5
+2018,Bowling Green,fbs,Mid-American,East,148,-18.7
+2018,Montana,fcs,Big Sky,,149,-18.8
+2018,Samford,fcs,Southern,,149,-18.8
+2018,Texas State,fbs,Sun Belt,West,149,-18.8
+2018,Southeast Missouri State,fcs,OVC,,149,-18.8
+2018,Jacksonville State,fcs,OVC,,153,-18.9
+2018,Villanova,fcs,CAA,,154,-19.1
+2018,Elon,fcs,CAA,,154,-19.1
+2018,South Dakota,fcs,MVFC,,156,-19.3
+2018,UTSA,fbs,Conference USA,West,157,-19.6
+2018,North Dakota,fcs,FCS Independents,,158,-19.9
+2018,New Mexico State,fbs,FBS Independents,,158,-19.9
+2018,Youngstown State,fcs,MVFC,,160,-20.0
+2018,Rhode Island,fcs,CAA,,161,-20.2
+2018,Yale,fcs,Ivy,,162,-20.4
+2018,North Carolina A&T,fcs,MEAC,,163,-21.1
+2018,Cal Poly,fcs,Big Sky,,164,-21.3
+2018,Incarnate Word,fcs,Southland,,165,-21.9
+2018,Furman,fcs,Southern,,165,-21.9
+2018,Southern Illinois,fcs,MVFC,,167,-22.0
+2018,The Citadel,fcs,Southern,,168,-22.5
+2018,Abilene Christian,fcs,Southland,,169,-22.7
+2018,Rice,fbs,Conference USA,West,169,-22.7
+2018,Central Arkansas,fcs,Southland,,171,-22.9
+2018,New Hampshire,fcs,CAA,,172,-23.0
+2018,UConn,fbs,American Athletic,East,173,-23.3
+2018,Missouri State,fcs,MVFC,,174,-24.0
+2018,Alcorn State,fcs,SWAC,East,174,-24.0
+2018,Lamar,fcs,Southland,,176,-24.3
+2018,Columbia,fcs,Ivy,,177,-24.8
+2018,UTEP,fbs,Conference USA,West,178,-25.0
+2018,Chattanooga,fcs,Southern,,179,-25.1
+2018,Southern,fcs,SWAC,West,180,-25.5
+2018,Sam Houston,fcs,Southland,,180,-25.5
+2018,Northern Arizona,fcs,Big Sky,,182,-25.7
+2018,Cornell,fcs,Ivy,,183,-25.9
+2018,San Diego,fcs,Pioneer,,184,-26.1
+2018,Pennsylvania,fcs,Ivy,,185,-26.5
+2018,Sacred Heart,fcs,NEC,,186,-26.6
+2018,Drake,fcs,Pioneer,,187,-27.3
+2018,UT Martin,fcs,OVC,,188,-27.4
+2018,SE Louisiana,fcs,Southland,,188,-27.4
+2018,Holy Cross,fcs,Patriot,,190,-27.9
+2018,McNeese,fcs,Southland,,191,-28.1
+2018,Tennessee State,fcs,OVC,,191,-28.1
+2018,Mercer,fcs,Southern,,193,-28.3
+2018,Portland State,fcs,Big Sky,,194,-28.4
+2018,Idaho,fcs,Big Sky,,194,-28.4
+2018,East Tennessee State,fcs,Southern,,196,-28.5
+2018,Austin Peay,fcs,OVC,,197,-29.0
+2018,Duquesne,fcs,NEC,,198,-29.4
+2018,Murray State,fcs,OVC,,199,-29.5
+2018,Eastern Kentucky,fcs,OVC,,199,-29.5
+2018,William & Mary,fcs,CAA,,201,-29.8
+2018,Richmond,fcs,CAA,,202,-29.9
+2018,Monmouth,fcs,Big South,,203,-30.0
+2018,Northwestern State,fcs,Southland,,204,-30.2
+2018,Dayton,fcs,Pioneer,,204,-30.2
+2018,North Alabama,fcs,FCS Independents,,206,-30.4
+2018,Prairie View A&M,fcs,SWAC,West,207,-30.8
+2018,Central Connecticut,fcs,NEC,,208,-31.0
+2018,Eastern Illinois,fcs,OVC,,209,-31.1
+2018,UAlbany,fcs,CAA,,209,-31.1
+2018,Northern Colorado,fcs,Big Sky,,211,-31.9
+2018,Alabama A&M,fcs,SWAC,East,212,-33.3
+2018,Florida A&M,fcs,MEAC,,213,-33.5
+2018,Southern Utah,fcs,Big Sky,,214,-33.6
+2018,South Carolina State,fcs,MEAC,,215,-33.8
+2018,Howard,fcs,MEAC,,216,-34.0
+2018,Georgetown,fcs,Patriot,,217,-35.0
+2018,Bethune-Cookman,fcs,MEAC,,218,-35.2
+2018,Sacramento State,fcs,Big Sky,,219,-35.3
+2018,Grambling,fcs,SWAC,West,220,-35.5
+2018,Western Carolina,fcs,Southern,,221,-35.6
+2018,Saint Francis,fcs,NEC,,222,-35.8
+2018,Stephen F. Austin,fcs,Southland,,223,-36.4
+2018,Campbell,fcs,Big South,,224,-36.7
+2018,Charleston Southern,fcs,Big South,,225,-37.3
+2018,Brown,fcs,Ivy,,226,-38.1
+2018,Morgan State,fcs,MEAC,,226,-38.1
+2018,Marist,fcs,Pioneer,,228,-38.7
+2018,Lehigh,fcs,Patriot,,228,-38.7
+2018,Stetson,fcs,Pioneer,,230,-39.0
+2018,Fordham,fcs,Patriot,,231,-40.0
+2018,North Carolina Central,fcs,MEAC,,231,-40.0
+2018,Jackson State,fcs,SWAC,East,233,-40.3
+2018,Lafayette,fcs,Patriot,,234,-40.7
+2018,Wagner,fcs,NEC,,235,-41.4
+2018,Norfolk State,fcs,MEAC,,236,-41.9
+2018,Savannah State,fcs,MEAC,,237,-42.4
+2018,Bryant,fcs,NEC,,238,-42.7
+2018,Bucknell,fcs,Patriot,,239,-43.2
+2018,VMI,fcs,Southern,,240,-43.6
+2018,Gardner-Webb,fcs,Big South,,241,-43.9
+2018,Davidson,fcs,Pioneer,,242,-44.0
+2018,Butler,fcs,Pioneer,,243,-44.4
+2018,Valparaiso,fcs,Pioneer,,244,-45.1
+2018,Houston Christian,fcs,Southland,,245,-45.9
+2018,Texas Southern,fcs,SWAC,West,245,-45.9
+2018,Tennessee Tech,fcs,OVC,,247,-47.1
+2018,Alabama State,fcs,SWAC,East,248,-47.3
+2018,Arkansas-Pine Bluff,fcs,SWAC,West,249,-47.5
+2018,Delaware State,fcs,MEAC,,250,-47.9
+2018,Robert Morris,fcs,NEC,,251,-48.7
+2018,Hampton,fcs,FCS Independents,,252,-49.0
+2018,Jacksonville,fcs,Pioneer,,253,-50.2
+2018,Morehead State,fcs,Pioneer,,254,-51.6
+2018,Presbyterian,fcs,Big South,,255,-52.1
+2018,Mississippi Valley State,fcs,SWAC,East,256,-53.0

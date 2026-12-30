@@ -1,0 +1,9 @@
+{
+  "selection_rule": "AP and ROC AUC increase and Brier decreases versus current height_agility model",
+  "eligible_candidates": [],
+  "selected_candidate": null,
+  "promote_to_final_model": false,
+  "feature_timing": "drafted team's previous regular season; no rookie outcomes used",
+  "good_wr_definition": "previous season receiving yards >= 800",
+  "selection_caveat": "development rolling evaluation; no untouched independent test remains"
+}

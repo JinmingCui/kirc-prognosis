@@ -1,0 +1,1501 @@
+season,playerId,player,position,team,conference,category,statType,stat
+2006,181058,John Conner,FB,Kentucky,SEC,receiving,REC,2
+2006,169963,Jesson Salyards,TE,Wyoming,Mountain West,receiving,YPR,7.5
+2006,186578,Jarred Fayson,WR,Florida,SEC,receiving,LONG,9
+2006,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,YPR,9.5
+2006,175660,Montario Hardesty,RB,Tennessee,SEC,receiving,REC,6
+2006,148049,Andrew Davis,WR,Troy,Sun Belt,receiving,YPR,7.2
+2006,186575,Riley Cooper,WR,Florida,SEC,receiving,REC,4
+2006,180289,Conshario Johnson,WR,Florida Atlantic,Sun Belt,receiving,YPR,13.0
+2006,175303,Barry Turner,DE,Nebraska,Big 12,receiving,TD,1
+2006,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,REC,11
+2006,161504,Luke Lippincott,RB,Nevada,Western Athletic,receiving,REC,7
+2006,184905,Bryant Seidle,LB,North Texas,Sun Belt,receiving,TD,0
+2006,183237,Travon Patterson,WR,USC,Pac-10,receiving,REC,3
+2006,173396,Ed Dickson,TE,Oregon,Pac-10,receiving,TD,0
+2006,175598,Chane Moline,FB,UCLA,Pac-10,receiving,TD,0
+2006,170690,Ike Nduka,RB,Buffalo,Mid-American,receiving,LONG,13
+2006,173601,Mikail Baker,DB,Baylor,Big 12,receiving,REC,8
+2006,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,REC,26
+2006,169077,Riley Skinner,QB,Wake Forest,ACC,receiving,YPR,19.0
+2006,176279,Jim Dray,TE,Stanford,Pac-10,receiving,YPR,9.4
+2006,170694,Jesse Rack,TE,Buffalo,Mid-American,receiving,LONG,8
+2006,170767,Cortez Gent,WR,Florida Atlantic,Sun Belt,receiving,YDS,66
+2006,169493,Stephen Williams,WR,Toledo,Mid-American,receiving,TD,1
+2006,184418,Tufick Shadrawy,WR,UTEP,Conference USA,receiving,YPR,4.0
+2006,183222,Allen Bradford,?,USC,Pac-10,receiving,YDS,33
+2006,193861,Maxwell Anderson,FB,West Virginia,Big East,receiving,LONG,5
+2006,191196,Kordell Young,RB,Rutgers,Big East,receiving,LONG,39
+2006,175671,Austin Rogers,WR,Tennessee,SEC,receiving,LONG,28
+2006,157491,Dustin Woods,WR,Miami (OH),Mid-American,receiving,YDS,506
+2006,170616,Terrence Blevins,RB,Eastern Michigan,Mid-American,receiving,TD,0
+2006,191963,Malcolm Lane,WR,Hawai'i,Western Athletic,receiving,REC,2
+2006,175126,Alex Washington,WR,Vanderbilt,SEC,receiving,YDS,12
+2006,190183,Delone Carter,RB,Syracuse,Big East,receiving,YPR,5.1
+2006,177556,John Ellis,FB,Florida International,Sun Belt,receiving,REC,4
+2006,184905,Bryant Seidle,LB,North Texas,Sun Belt,receiving,YPR,6.5
+2006,189952,Dy'Onne Crudup,WR,Temple,FBS Independents,receiving,LONG,8
+2006,170650,Derek McBryde,WR,Kent State,Mid-American,receiving,YPR,10.5
+2006,180299,Rusty Smith,QB,Florida Atlantic,Sun Belt,receiving,LONG,7
+2006,185621,MiQuale Lewis,?,Ball State,Mid-American,receiving,YDS,38
+2006,189708,James Thomas II,QB,UTEP,Conference USA,receiving,REC,1
+2006,190539,Richard Sherman,CB,Stanford,Pac-10,receiving,TD,3
+2006,184925,Rob Housler,TE,Florida Atlantic,Sun Belt,receiving,YDS,16
+2006,190199,Mike Williams,WR,Syracuse,Big East,receiving,YDS,461
+2006,170763,Chris Bonner,WR,Florida Atlantic,Sun Belt,receiving,TD,0
+2006,175839,Brandon Smith,WR,Arizona State,Pac-10,receiving,REC,6
+2006,195497,Brandon Thompkins,WR,Arkansas State,Sun Belt,receiving,YDS,89
+2006,175407,Tommy Trott,TE,Auburn,SEC,receiving,YPR,9.5
+2006,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,YDS,8
+2006,169755,Ryan Williams,?,Air Force,Mountain West,receiving,YPR,2.0
+2006,183563,Brandon Fragger,RB,Nevada,Western Athletic,receiving,REC,1
+2006,169077,Riley Skinner,QB,Wake Forest,ACC,receiving,LONG,19
+2006,191703,Elliott Dix,WR,Florida International,Sun Belt,receiving,TD,0
+2006,188693,Andrew Quarless,TE,Penn State,Big Ten,receiving,YDS,288
+2006,189918,Rashaud Slaughter,RB,UAB,Conference USA,receiving,REC,16
+2006,190194,Andrew Robinson,TE,Syracuse,Big East,receiving,YPR,4.0
+2006,191520,Mike Hague,DB,BYU,Mountain West,receiving,TD,0
+2006,184283,Phil Garner,WR,Kent State,Mid-American,receiving,TD,0
+2006,189977,Quintin Hancock,WR,Tennessee,SEC,receiving,LONG,27
+2006,175641,Ben Hendy,TE,Temple,FBS Independents,receiving,TD,0
+2006,177261,Kerry Meier,WR,Kansas,Big 12,receiving,TD,0
+2006,190539,Richard Sherman,CB,Stanford,Pac-10,receiving,YPR,17.1
+2006,191196,Kordell Young,RB,Rutgers,Big East,receiving,TD,0
+2006,186578,Jarred Fayson,WR,Florida,SEC,receiving,YDS,1
+2006,183237,Travon Patterson,WR,USC,Pac-10,receiving,YDS,63
+2006,173479,Rocky Ross,WR,UCF,Conference USA,receiving,YDS,531
+2006,184184,Cody Slate,TE,Marshall,Conference USA,receiving,REC,43
+2006,169963,Jesson Salyards,TE,Wyoming,Mountain West,receiving,TD,0
+2006,174747,Richie Brockel,TE,Boise State,Western Athletic,receiving,YDS,20
+2006,183226,Vidal Hazelton,WR,USC,Pac-10,receiving,REC,1
+2006,170694,Jesse Rack,TE,Buffalo,Mid-American,receiving,YPR,7.5
+2006,181058,John Conner,FB,Kentucky,SEC,receiving,LONG,17
+2006,184514,Tyrone Pronty,WR,Bowling Green,Mid-American,receiving,TD,0
+2006,183547,Charles Scott,RB,LSU,SEC,receiving,REC,3
+2006,189977,Quintin Hancock,WR,Tennessee,SEC,receiving,YDS,29
+2006,192038,Jeron Mastrud,TE,Kansas State,Big 12,receiving,YPR,13.8
+2006,178607,Edward Britton,WR,Texas Tech,Big 12,receiving,YDS,131
+2006,183351,Taylor Kavanaugh,WR,Oregon State,Pac-10,receiving,YDS,9
+2006,178786,Chris Gilbert,WR,Houston,Conference USA,receiving,YPR,10.5
+2006,191444,Greg Mathews,WR,Michigan,Big Ten,receiving,YDS,68
+2006,189708,James Thomas II,QB,UTEP,Conference USA,receiving,TD,0
+2006,170594,Sam Williams,DE,Central Michigan,Mid-American,receiving,REC,10
+2006,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,REC,3
+2006,172921,Norman Gee,TE,Duke,ACC,receiving,REC,2
+2006,190541,Austin Yancy,S,Stanford,Pac-10,receiving,YPR,10.5
+2006,170625,Dontayo Gage,WR,Eastern Michigan,Mid-American,receiving,TD,0
+2006,183340,Howard Croom,TE,Oregon State,Pac-10,receiving,TD,0
+2006,191139,Toren Dixon,WR,Rice,Conference USA,receiving,YDS,40
+2006,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,YDS,20
+2006,184714,Brandon West,RB,Western Michigan,Mid-American,receiving,LONG,24
+2006,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,YPR,6.3
+2006,184233,Omar Sawyer,WR,Utah State,Western Athletic,receiving,REC,5
+2006,191153,Corbin Smiter,WR,Rice,Conference USA,receiving,REC,9
+2006,187960,Justin Jarvis,WR,Boston College,ACC,receiving,YPR,12.0
+2006,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,YPR,13.6
+2006,175598,Chane Moline,FB,UCLA,Pac-10,receiving,REC,5
+2006,191963,Malcolm Lane,WR,Hawai'i,Western Athletic,receiving,YPR,31.0
+2006,170979,Bobby Rome,FB,North Carolina,ACC,receiving,REC,8
+2006,184215,Duke Calhoun,WR,Memphis,Conference USA,receiving,YDS,681
+2006,195497,Brandon Thompkins,WR,Arkansas State,Sun Belt,receiving,REC,8
+2006,189945,Marcus Brown,OL,Temple,FBS Independents,receiving,YDS,28
+2006,175407,Tommy Trott,TE,Auburn,SEC,receiving,LONG,27
+2006,170424,Jesse Meyer,WR,Tulsa,Conference USA,receiving,LONG,27
+2006,186578,Jarred Fayson,WR,Florida,SEC,receiving,REC,1
+2006,197845,Louis Lee,WR,Louisiana,Sun Belt,receiving,TD,0
+2006,148049,Andrew Davis,WR,Troy,Sun Belt,receiving,YDS,130
+2006,190976,Jalal Beauchman,WR,San José State,Western Athletic,receiving,YDS,16
+2006,188873,Naaman Roosevelt,WR,Buffalo,Mid-American,receiving,TD,2
+2006,175351,Nnamdi Gwacham,WR,Utah State,Western Athletic,receiving,YDS,16
+2006,183526,Richard Dickson,TE,LSU,SEC,receiving,TD,0
+2006,174301,Nick Polk,S,Indiana,Big Ten,receiving,YDS,326
+2006,190675,Moe Brown,WR,South Carolina,SEC,receiving,LONG,21
+2006,175834,Chris McGaha,WR,Arizona State,Pac-10,receiving,YPR,14.9
+2006,183547,Charles Scott,RB,LSU,SEC,receiving,YPR,8.0
+2006,184416,Jeff Moturi,WR,UTEP,Conference USA,receiving,YPR,7.0
+2006,175303,Barry Turner,DE,Nebraska,Big 12,receiving,LONG,29
+2006,183514,Kris Durham,?,Georgia,SEC,receiving,YPR,10.1
+2006,184418,Tufick Shadrawy,WR,UTEP,Conference USA,receiving,REC,1
+2006,192058,Cory Jackson,RB,Maryland,ACC,receiving,LONG,23
+2006,175611,Ryan Christian,?,TCU,Mountain West,receiving,LONG,6
+2006,170091,Chastin West,WR,Fresno State,Western Athletic,receiving,REC,33
+2006,193861,Maxwell Anderson,FB,West Virginia,Big East,receiving,REC,1
+2006,191077,Dennis Morris,TE,Louisiana Tech,Western Athletic,receiving,YDS,284
+2006,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,TD,0
+2006,173558,Marshay Green,CB,Ole Miss,SEC,receiving,REC,19
+2006,192244,Keith Toston,RB,Oklahoma State,Big 12,receiving,REC,10
+2006,184922,Willie Floyd,RB,Florida Atlantic,Sun Belt,receiving,TD,0
+2006,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,YPR,12.7
+2006,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,TD,1
+2006,179767,Atiyyah Henderson,RB,San Diego State,Mountain West,receiving,TD,0
+2006,177856,Mitch Doyle,OL,UL Monroe,Sun Belt,receiving,YPR,4.8
+2006,190185,Donte Davis,WR,Syracuse,Big East,receiving,LONG,26
+2006,189767,Damian Williams,WR,Arkansas,SEC,receiving,LONG,46
+2006,173598,Justin Akers,TE,Baylor,Big 12,receiving,TD,0
+2006,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,YDS,57
+2006,170697,James Starks,RB,Buffalo,Mid-American,receiving,LONG,30
+2006,170074,Seyi Ajirotutu,WR,Fresno State,Western Athletic,receiving,YDS,34
+2006,188951,Adron Tennell,WR,Oklahoma,Big 12,receiving,REC,2
+2006,183321,Dimitri Nance,RB,Arizona State,Pac-10,receiving,YPR,8.0
+2006,173978,Martin Frierson,DB,Georgia Tech,ACC,receiving,YPR,7.5
+2006,156714,Sam Wheeler,TE,Virginia Tech,ACC,receiving,TD,2
+2006,180750,Baron Huber,RB,Alabama,SEC,receiving,REC,1
+2006,175387,Montez Billings,WR,Auburn,SEC,receiving,TD,0
+2006,177556,John Ellis,FB,Florida International,Sun Belt,receiving,TD,1
+2006,187808,Zack Marcum,WR,Troy,Sun Belt,receiving,TD,0
+2006,173635,Sylvester Mencer,WR,UAB,Conference USA,receiving,YPR,12.9
+2006,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,YDS,82
+2006,183694,Sam Shields,DB,Miami,ACC,receiving,TD,4
+2006,189574,Jarvis Williams,WR,NC State,ACC,receiving,LONG,12
+2006,188698,A.J. Wallace,CB,Penn State,Big Ten,receiving,YPR,5.0
+2006,183514,Kris Durham,?,Georgia,SEC,receiving,YDS,81
+2006,170809,Chris Garrett,RB,Ohio,Mid-American,receiving,REC,10
+2006,191341,Brandon King,TE,Duke,ACC,receiving,REC,7
+2006,187960,Justin Jarvis,WR,Boston College,ACC,receiving,LONG,12
+2006,193861,Maxwell Anderson,FB,West Virginia,Big East,receiving,YDS,5
+2006,170536,Chris Bullock,RB,Bowling Green,Mid-American,receiving,TD,0
+2006,169525,Joe Tuzze,RB,Akron,Mid-American,receiving,TD,0
+2006,169341,Trey Stross,WR,Iowa,Big Ten,receiving,REC,13
+2006,192038,Jeron Mastrud,TE,Kansas State,Big 12,receiving,REC,17
+2006,183554,Keiland Williams,RB,LSU,SEC,receiving,REC,4
+2006,170767,Cortez Gent,WR,Florida Atlantic,Sun Belt,receiving,LONG,21
+2006,170697,James Starks,RB,Buffalo,Mid-American,receiving,REC,34
+2006,173632,Zach Lankford,TE,UAB,Conference USA,receiving,REC,1
+2006,189748,Ben Cleveland,TE,Arkansas,SEC,receiving,TD,2
+2006,177864,Darrell McNeal,WR,UL Monroe,Sun Belt,receiving,TD,2
+2006,169294,Rich Gunnell,WR,Boston College,ACC,receiving,LONG,23
+2006,188524,Toby Gerhart,RB,Stanford,Pac-10,receiving,REC,15
+2006,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,YDS,331
+2006,169265,Andrew Brewer,WR,Northwestern,Big Ten,receiving,TD,0
+2006,175387,Montez Billings,WR,Auburn,SEC,receiving,YPR,15.7
+2006,190477,Jeffrey Solomon,WR,Eastern Washington,Big Sky,receiving,REC,1
+2006,170763,Chris Bonner,WR,Florida Atlantic,Sun Belt,receiving,REC,14
+2006,184839,Baron Batch,RB,Texas Tech,Big 12,receiving,LONG,12
+2006,188255,Arnil Stallworth,RB,Mississippi State,SEC,receiving,LONG,22
+2006,184924,Avery Holley,WR,Florida Atlantic,Sun Belt,receiving,LONG,33
+2006,170979,Bobby Rome,FB,North Carolina,ACC,receiving,TD,0
+2006,175611,Ryan Christian,?,TCU,Mountain West,receiving,REC,2
+2006,192058,Cory Jackson,RB,Maryland,ACC,receiving,TD,0
+2006,184730,Corey Rabazinski,TE,UCF,Conference USA,receiving,YDS,145
+2006,176752,Jon Toledo,WR,San Diego State,Mountain West,receiving,YPR,7.0
+2006,190812,Tory Harrison,RB,Southern Miss,Conference USA,receiving,LONG,0
+2006,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,LONG,25
+2006,190812,Tory Harrison,RB,Southern Miss,Conference USA,receiving,REC,2
+2006,176126,Eric Decker,WR,Minnesota,Big Ten,receiving,REC,26
+2006,183526,Richard Dickson,TE,LSU,SEC,receiving,REC,6
+2006,169294,Rich Gunnell,WR,Boston College,ACC,receiving,REC,8
+2006,191161,Tim Brown,WR,Rutgers,Big East,receiving,REC,8
+2006,190985,Cameron Island,RB,San José State,Western Athletic,receiving,LONG,23
+2006,169077,Riley Skinner,QB,Wake Forest,ACC,receiving,REC,1
+2006,189195,Robby Parris,WR,Notre Dame,FBS Independents,receiving,YDS,7
+2006,174559,Brody Eldridge,TE,Oklahoma,Big 12,receiving,REC,3
+2006,188873,Naaman Roosevelt,WR,Buffalo,Mid-American,receiving,REC,31
+2006,178786,Chris Gilbert,WR,Houston,Conference USA,receiving,REC,2
+2006,189711,Jason Williams,RB,UTEP,Conference USA,receiving,REC,3
+2006,176752,Jon Toledo,WR,San Diego State,Mountain West,receiving,TD,0
+2006,176392,Brandon LaFell,WR,LSU,SEC,receiving,YPR,28.0
+2006,161504,Luke Lippincott,RB,Nevada,Western Athletic,receiving,YDS,29
+2006,184139,Chris Buckner,DB,New Mexico State,Western Athletic,receiving,YDS,151
+2006,184680,Cornelius Williams,WR,Troy,Sun Belt,receiving,TD,0
+2006,172872,Michael Moore,?,Georgia,SEC,receiving,LONG,19
+2006,185079,Ryan Wolfe,WR,UNLV,Mountain West,receiving,LONG,75
+2006,183335,Kyle Williams,WR,Arizona State,Pac-10,receiving,TD,0
+2006,191161,Tim Brown,WR,Rutgers,Big East,receiving,YDS,202
+2006,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,TD,0
+2006,173601,Mikail Baker,DB,Baylor,Big 12,receiving,YPR,8.1
+2006,180838,LaTerryal Savoy,WR,Michigan,Big Ten,receiving,TD,0
+2006,162413,Jordan Shipley,WR,Texas,Big 12,receiving,TD,4
+2006,184298,Jacoby Ford,WR,Clemson,ACC,receiving,REC,12
+2006,188315,Ray Small,WR,Ohio State,Big Ten,receiving,YPR,8.5
+2006,172908,Re'quan Boyette,RB,Duke,ACC,receiving,LONG,14
+2006,188301,Jake Ballard,TE,Ohio State,Big Ten,receiving,YDS,5
+2006,169997,Luke Walters,TE,New Mexico,Mountain West,receiving,TD,0
+2006,191216,Dexter McCluster,WR,Ole Miss,SEC,receiving,YDS,232
+2006,189682,Donald Buckram,RB,UTEP,Conference USA,receiving,REC,12
+2006,183797,Colby Erskin,WR,South Florida,Big East,receiving,LONG,29
+2006,189767,Damian Williams,WR,Arkansas,SEC,receiving,YDS,235
+2006,185013,Marcus Lewis,WR,Northern Illinois,Mid-American,receiving,LONG,28
+2006,173601,Mikail Baker,DB,Baylor,Big 12,receiving,TD,1
+2006,176155,Jay Thomas,RB,Minnesota,Big Ten,receiving,YPR,49.0
+2006,183686,Ryan Hill,DB,Miami,ACC,receiving,YPR,9.6
+2006,169341,Trey Stross,WR,Iowa,Big Ten,receiving,YDS,189
+2006,186575,Riley Cooper,WR,Florida,SEC,receiving,TD,3
+2006,188951,Adron Tennell,WR,Oklahoma,Big 12,receiving,LONG,15
+2006,184925,Rob Housler,TE,Florida Atlantic,Sun Belt,receiving,TD,0
+2006,190047,Earl Mitchell,DT,Arizona,Pac-10,receiving,LONG,37
+2006,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,YDS,43
+2006,190199,Mike Williams,WR,Syracuse,Big East,receiving,YPR,19.2
+2006,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,REC,12
+2006,172155,Jake Gaebler,WR,Western Kentucky,Gateway Football,receiving,TD,0
+2006,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,REC,7
+2006,185013,Marcus Lewis,WR,Northern Illinois,Mid-American,receiving,YDS,68
+2006,183514,Kris Durham,?,Georgia,SEC,receiving,REC,8
+2006,170767,Cortez Gent,WR,Florida Atlantic,Sun Belt,receiving,TD,0
+2006,175399,Gabe McKenzie,TE,Auburn,SEC,receiving,YPR,10.5
+2006,170677,Andre Bratton,RB,Miami (OH),Mid-American,receiving,LONG,25
+2006,170677,Andre Bratton,RB,Miami (OH),Mid-American,receiving,YDS,60
+2006,183278,Kevin Collier,RB,Pittsburgh,Big East,receiving,YPR,6.0
+2006,176287,Erik Lorig,DE,Stanford,Pac-10,receiving,LONG,9
+2006,197845,Louis Lee,WR,Louisiana,Sun Belt,receiving,LONG,23
+2006,191341,Brandon King,TE,Duke,ACC,receiving,LONG,12
+2006,183694,Sam Shields,DB,Miami,ACC,receiving,REC,37
+2006,192244,Keith Toston,RB,Oklahoma State,Big 12,receiving,TD,2
+2006,190477,Jeffrey Solomon,WR,Eastern Washington,Big Sky,receiving,YPR,3.0
+2006,184680,Cornelius Williams,WR,Troy,Sun Belt,receiving,REC,6
+2006,180838,LaTerryal Savoy,WR,Michigan,Big Ten,receiving,LONG,7
+2006,170809,Chris Garrett,RB,Ohio,Mid-American,receiving,LONG,15
+2006,184184,Cody Slate,TE,Marshall,Conference USA,receiving,TD,6
+2006,185162,Lucas Miller,WR,Arkansas,SEC,receiving,YPR,19.0
+2006,190194,Andrew Robinson,TE,Syracuse,Big East,receiving,TD,0
+2006,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,REC,2
+2006,174105,Mekell Wesley,WR,San Diego State,Mountain West,receiving,YPR,4.5
+2006,170941,Michael Smith,?,Arkansas,SEC,receiving,YPR,3.0
+2006,177556,John Ellis,FB,Florida International,Sun Belt,receiving,YPR,4.0
+2006,183351,Taylor Kavanaugh,WR,Oregon State,Pac-10,receiving,YPR,9.0
+2006,189748,Ben Cleveland,TE,Arkansas,SEC,receiving,REC,12
+2006,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,LONG,64
+2006,177414,Mikell Simpson,?,Virginia,ACC,receiving,YDS,12
+2006,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,YDS,10
+2006,184375,Zach Zimmerman,WR,SMU,Conference USA,receiving,TD,0
+2006,169265,Andrew Brewer,WR,Northwestern,Big Ten,receiving,LONG,48
+2006,183482,Ben Tate,RB,Auburn,SEC,receiving,LONG,2
+2006,185162,Lucas Miller,WR,Arkansas,SEC,receiving,TD,0
+2006,180299,Rusty Smith,QB,Florida Atlantic,Sun Belt,receiving,REC,1
+2006,170533,Freddie Barnes,WR,Bowling Green,Mid-American,receiving,YPR,10.2
+2006,173646,Matt Dunham,FB,Florida State,ACC,receiving,TD,0
+2006,169963,Jesson Salyards,TE,Wyoming,Mountain West,receiving,REC,2
+2006,191583,Danario Alexander,WR,Missouri,Big 12,receiving,TD,1
+2006,187960,Justin Jarvis,WR,Boston College,ACC,receiving,TD,0
+2006,169991,Daryl Jones,WR,New Mexico,Mountain West,receiving,REC,1
+2006,192244,Keith Toston,RB,Oklahoma State,Big 12,receiving,YPR,9.2
+2006,183281,Dorin Dickerson,TE,Pittsburgh,Big East,receiving,YDS,5
+2006,187950,Terrence Austin,WR,UCLA,Pac-10,receiving,LONG,16
+2006,183056,A.J. Jimmerson,RB,Michigan State,Big Ten,receiving,REC,12
+2006,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,LONG,23
+2006,188079,Isaac Anderson,WR,Wisconsin,Big Ten,receiving,YDS,49
+2006,192038,Jeron Mastrud,TE,Kansas State,Big 12,receiving,TD,0
+2006,175129,Greg Boone,TE,Virginia Tech,ACC,receiving,YPR,13.6
+2006,183056,A.J. Jimmerson,RB,Michigan State,Big Ten,receiving,YDS,63
+2006,184339,Cody Beyer,WR,Texas A&M,Big 12,receiving,YDS,7
+2006,184776,Jason Harper,WR,Temple,FBS Independents,receiving,YDS,99
+2006,188698,A.J. Wallace,CB,Penn State,Big Ten,receiving,YDS,5
+2006,187938,DeAnthony White,WR,Eastern Michigan,Mid-American,receiving,REC,15
+2006,170594,Sam Williams,DE,Central Michigan,Mid-American,receiving,LONG,28
+2006,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,YDS,5
+2006,169972,Karsten Sween,QB,Wyoming,Mountain West,receiving,YDS,1
+2006,177825,Riar Geer,TE,Colorado,Big 12,receiving,TD,3
+2006,170625,Dontayo Gage,WR,Eastern Michigan,Mid-American,receiving,YDS,169
+2006,189574,Jarvis Williams,WR,NC State,ACC,receiving,YPR,8.5
+2006,184008,Greg Bolling,WR,Wyoming,Mountain West,receiving,YDS,0
+2006,173598,Justin Akers,TE,Baylor,Big 12,receiving,YDS,54
+2006,184819,Desmond Gee,WR,Middle Tennessee,Sun Belt,receiving,REC,27
+2006,170856,Phillip Nevels,?,Louisiana,Sun Belt,receiving,YPR,9.7
+2006,176745,Matthew Kawulok,FB,San Diego State,Mountain West,receiving,YDS,66
+2006,189574,Jarvis Williams,WR,NC State,ACC,receiving,YDS,17
+2006,173601,Mikail Baker,DB,Baylor,Big 12,receiving,YDS,65
+2006,183514,Kris Durham,?,Georgia,SEC,receiving,LONG,16
+2006,171345,J.T. Jordan,TE,Arkansas State,Sun Belt,receiving,YPR,8.7
+2006,184375,Zach Zimmerman,WR,SMU,Conference USA,receiving,LONG,5
+2006,196784,Brandon Minor,RB,Michigan,Big Ten,receiving,YPR,9.0
+2006,192171,Michael Palmer,TE,Clemson,ACC,receiving,REC,4
+2006,189767,Damian Williams,WR,Arkansas,SEC,receiving,TD,2
+2006,175920,Lavar Lobdell,WR,Syracuse,Big East,receiving,LONG,25
+2006,185079,Ryan Wolfe,WR,UNLV,Mountain West,receiving,REC,50
+2006,177863,J.J. McCoy,WR,UL Monroe,Sun Belt,receiving,YPR,13.5
+2006,184514,Tyrone Pronty,WR,Bowling Green,Mid-American,receiving,REC,5
+2006,189945,Marcus Brown,OL,Temple,FBS Independents,receiving,REC,6
+2006,176655,Durrell Barry,TE,Clemson,ACC,receiving,YDS,41
+2006,184925,Rob Housler,TE,Florida Atlantic,Sun Belt,receiving,YPR,8.0
+2006,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,LONG,34
+2006,184233,Omar Sawyer,WR,Utah State,Western Athletic,receiving,LONG,22
+2006,183225,Stanley Havili,FB,USC,Pac-10,receiving,REC,4
+2006,190199,Mike Williams,WR,Syracuse,Big East,receiving,LONG,47
+2006,177115,Jeremy Williams,WR,Tulane,Conference USA,receiving,YPR,12.1
+2006,190047,Earl Mitchell,DT,Arizona,Pac-10,receiving,REC,9
+2006,191010,Anthony Allen,RB,Louisville,Big East,receiving,REC,4
+2006,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,TD,0
+2006,191161,Tim Brown,WR,Rutgers,Big East,receiving,YPR,25.3
+2006,175920,Lavar Lobdell,WR,Syracuse,Big East,receiving,TD,0
+2006,190812,Tory Harrison,RB,Southern Miss,Conference USA,receiving,TD,0
+2006,191161,Tim Brown,WR,Rutgers,Big East,receiving,LONG,72
+2006,183775,Brandon Warren,WR,Florida State,ACC,receiving,YPR,10.8
+2006,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,LONG,5
+2006,189559,Donald Bowens,WR,NC State,ACC,receiving,YPR,12.5
+2006,188255,Arnil Stallworth,RB,Mississippi State,SEC,receiving,YPR,6.9
+2006,188942,Jermaine Gresham,TE,Oklahoma,Big 12,receiving,TD,1
+2006,177115,Jeremy Williams,WR,Tulane,Conference USA,receiving,TD,2
+2006,175247,Jamelle Eugene,?,NC State,ACC,receiving,YPR,10.0
+2006,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,LONG,32
+2006,183222,Allen Bradford,?,USC,Pac-10,receiving,REC,3
+2006,189965,Steve Maneri,TE,Temple,FBS Independents,receiving,YDS,31
+2006,176392,Brandon LaFell,WR,LSU,SEC,receiving,YDS,140
+2006,183278,Kevin Collier,RB,Pittsburgh,Big East,receiving,YDS,18
+2006,177825,Riar Geer,TE,Colorado,Big 12,receiving,LONG,28
+2006,174747,Richie Brockel,TE,Boise State,Western Athletic,receiving,REC,2
+2006,184924,Avery Holley,WR,Florida Atlantic,Sun Belt,receiving,YDS,223
+2006,183526,Richard Dickson,TE,LSU,SEC,receiving,LONG,55
+2006,186575,Riley Cooper,WR,Florida,SEC,receiving,LONG,55
+2006,189879,Anthony Harding,RB,Fresno State,Western Athletic,receiving,YPR,10.3
+2006,191153,Corbin Smiter,WR,Rice,Conference USA,receiving,YPR,10.7
+2006,185621,MiQuale Lewis,?,Ball State,Mid-American,receiving,REC,5
+2006,170677,Andre Bratton,RB,Miami (OH),Mid-American,receiving,REC,14
+2006,170856,Phillip Nevels,?,Louisiana,Sun Belt,receiving,REC,13
+2006,189307,Justin Fenty,WR,Baylor,Big 12,receiving,YDS,183
+2006,175671,Austin Rogers,WR,Tennessee,SEC,receiving,TD,0
+2006,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,TD,0
+2006,173396,Ed Dickson,TE,Oregon,Pac-10,receiving,LONG,16
+2006,170650,Derek McBryde,WR,Kent State,Mid-American,receiving,TD,0
+2006,173649,Richard Goodman,WR,Florida State,ACC,receiving,REC,3
+2006,188693,Andrew Quarless,TE,Penn State,Big Ten,receiving,YPR,13.7
+2006,191208,Greg Hardy,DE,Ole Miss,SEC,receiving,LONG,23
+2006,170424,Jesse Meyer,WR,Tulsa,Conference USA,receiving,YDS,97
+2006,175826,Shaun DeWitty,RB,Arizona State,Pac-10,receiving,LONG,26
+2006,169997,Luke Walters,TE,New Mexico,Mountain West,receiving,YPR,14.0
+2006,184389,Rory Cavaille,WR,Oregon,Pac-10,receiving,YDS,13
+2006,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,YPR,18.5
+2006,183351,Taylor Kavanaugh,WR,Oregon State,Pac-10,receiving,LONG,9
+2006,183278,Kevin Collier,RB,Pittsburgh,Big East,receiving,REC,3
+2006,169755,Ryan Williams,?,Air Force,Mountain West,receiving,YDS,2
+2006,170747,Matt Stevens,TE,Western Michigan,Mid-American,receiving,REC,4
+2006,172155,Jake Gaebler,WR,Western Kentucky,Gateway Football,receiving,YPR,10.0
+2006,183351,Taylor Kavanaugh,WR,Oregon State,Pac-10,receiving,TD,0
+2006,173598,Justin Akers,TE,Baylor,Big 12,receiving,REC,5
+2006,169397,Kazeem Alli,TE,Cincinnati,Big East,receiving,YDS,81
+2006,170965,Reggie Arnold,RB,Arkansas State,Sun Belt,receiving,TD,0
+2006,156714,Sam Wheeler,TE,Virginia Tech,ACC,receiving,YPR,15.3
+2006,188813,Wes Lyons,WR,West Virginia,Big East,receiving,TD,0
+2006,185162,Lucas Miller,WR,Arkansas,SEC,receiving,YDS,19
+2006,183775,Brandon Warren,WR,Florida State,ACC,receiving,REC,28
+2006,170693,Alex Pierre,WR,Buffalo,Mid-American,receiving,REC,3
+2006,190059,Terrell Turner,WR,Arizona,Pac-10,receiving,YPR,7.0
+2006,188315,Ray Small,WR,Ohio State,Big Ten,receiving,YDS,68
+2006,191703,Elliott Dix,WR,Florida International,Sun Belt,receiving,YPR,10.0
+2006,184418,Tufick Shadrawy,WR,UTEP,Conference USA,receiving,TD,0
+2006,190477,Jeffrey Solomon,WR,Eastern Washington,Big Sky,receiving,LONG,0
+2006,173514,Madaris Grant,TE,Ball State,Mid-American,receiving,LONG,1
+2006,189748,Ben Cleveland,TE,Arkansas,SEC,receiving,YDS,103
+2006,190985,Cameron Island,RB,San José State,Western Athletic,receiving,YPR,23.0
+2006,188698,A.J. Wallace,CB,Penn State,Big Ten,receiving,LONG,5
+2006,169651,Maurice Grinter,TE,Kentucky,SEC,receiving,YPR,6.0
+2006,179767,Atiyyah Henderson,RB,San Diego State,Mountain West,receiving,LONG,32
+2006,183234,Emmanuel Moody,RB,USC,Pac-10,receiving,REC,3
+2006,169972,Karsten Sween,QB,Wyoming,Mountain West,receiving,LONG,1
+2006,172921,Norman Gee,TE,Duke,ACC,receiving,YDS,18
+2006,172155,Jake Gaebler,WR,Western Kentucky,Gateway Football,receiving,YDS,20
+2006,173558,Marshay Green,CB,Ole Miss,SEC,receiving,YDS,174
+2006,184714,Brandon West,RB,Western Michigan,Mid-American,receiving,TD,0
+2006,185621,MiQuale Lewis,?,Ball State,Mid-American,receiving,TD,0
+2006,170091,Chastin West,WR,Fresno State,Western Athletic,receiving,LONG,60
+2006,177863,J.J. McCoy,WR,UL Monroe,Sun Belt,receiving,LONG,61
+2006,183225,Stanley Havili,FB,USC,Pac-10,receiving,LONG,8
+2006,185799,McKay Jacobson,WR,BYU,Mountain West,receiving,LONG,52
+2006,170697,James Starks,RB,Buffalo,Mid-American,receiving,YPR,6.6
+2006,184375,Zach Zimmerman,WR,SMU,Conference USA,receiving,YDS,5
+2006,170697,James Starks,RB,Buffalo,Mid-American,receiving,TD,0
+2006,177556,John Ellis,FB,Florida International,Sun Belt,receiving,YDS,16
+2006,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,YPR,10.0
+2006,183482,Ben Tate,RB,Auburn,SEC,receiving,YPR,-1.5
+2006,179360,Brandon Perez,FB,New Mexico State,Western Athletic,receiving,YPR,3.8
+2006,180289,Conshario Johnson,WR,Florida Atlantic,Sun Belt,receiving,LONG,37
+2006,184922,Willie Floyd,RB,Florida Atlantic,Sun Belt,receiving,REC,1
+2006,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,TD,0
+2006,184714,Brandon West,RB,Western Michigan,Mid-American,receiving,REC,16
+2006,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,TD,3
+2006,183335,Kyle Williams,WR,Arizona State,Pac-10,receiving,YPR,21.8
+2006,189708,James Thomas II,QB,UTEP,Conference USA,receiving,LONG,10
+2006,183222,Allen Bradford,?,USC,Pac-10,receiving,TD,1
+2006,179360,Brandon Perez,FB,New Mexico State,Western Athletic,receiving,LONG,10
+2006,170084,Isaac Kinter,TE,Fresno State,Western Athletic,receiving,REC,10
+2006,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,YDS,795
+2006,170586,Dan LeFevour,QB,Central Michigan,Mid-American,receiving,YDS,2
+2006,169074,Mike Rinfrette,FB,Wake Forest,ACC,receiving,YPR,11.0
+2006,169991,Daryl Jones,WR,New Mexico,Mountain West,receiving,YDS,25
+2006,190183,Delone Carter,RB,Syracuse,Big East,receiving,TD,0
+2006,187806,Justin Brooks,RB,Troy,Sun Belt,receiving,REC,1
+2006,191718,Ashlyn Parker,DB,Florida International,Sun Belt,receiving,YDS,231
+2006,184339,Cody Beyer,WR,Texas A&M,Big 12,receiving,LONG,7
+2006,183945,Jaycen Taylor,RB,Purdue,Big Ten,receiving,YPR,10.0
+2006,170183,Dwayne Sanders,WR,Nevada,Western Athletic,receiving,TD,0
+2006,188711,Ray Fisher,CB,Indiana,Big Ten,receiving,YPR,9.0
+2006,170650,Derek McBryde,WR,Kent State,Mid-American,receiving,REC,2
+2006,176126,Eric Decker,WR,Minnesota,Big Ten,receiving,YDS,378
+2006,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,LONG,21
+2006,183945,Jaycen Taylor,RB,Purdue,Big Ten,receiving,TD,1
+2006,183554,Keiland Williams,RB,LSU,SEC,receiving,YPR,3.5
+2006,188543,Kyle Adams,QB,Purdue,Big Ten,receiving,REC,6
+2006,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,TD,0
+2006,183694,Sam Shields,DB,Miami,ACC,receiving,YDS,501
+2006,174430,Chris Maragos,DB,Western Michigan,Mid-American,receiving,YDS,222
+2006,190199,Mike Williams,WR,Syracuse,Big East,receiving,TD,4
+2006,188711,Ray Fisher,CB,Indiana,Big Ten,receiving,LONG,32
+2006,189748,Ben Cleveland,TE,Arkansas,SEC,receiving,LONG,22
+2006,193861,Maxwell Anderson,FB,West Virginia,Big East,receiving,YPR,5.0
+2006,175351,Nnamdi Gwacham,WR,Utah State,Western Athletic,receiving,YPR,16.0
+2006,190675,Moe Brown,WR,South Carolina,SEC,receiving,YPR,8.2
+2006,195497,Brandon Thompkins,WR,Arkansas State,Sun Belt,receiving,TD,0
+2006,189977,Quintin Hancock,WR,Tennessee,SEC,receiving,YPR,14.5
+2006,170086,Marlon Moore,WR,Fresno State,Western Athletic,receiving,YPR,26.3
+2006,177261,Kerry Meier,WR,Kansas,Big 12,receiving,REC,1
+2006,189307,Justin Fenty,WR,Baylor,Big 12,receiving,TD,1
+2006,177864,Darrell McNeal,WR,UL Monroe,Sun Belt,receiving,LONG,40
+2006,191213,Shay Hodge,WR,Ole Miss,SEC,receiving,TD,0
+2006,173978,Martin Frierson,DB,Georgia Tech,ACC,receiving,REC,4
+2006,183797,Colby Erskin,WR,South Florida,Big East,receiving,YDS,73
+2006,191010,Anthony Allen,RB,Louisville,Big East,receiving,YDS,48
+2006,189977,Quintin Hancock,WR,Tennessee,SEC,receiving,REC,2
+2006,189965,Steve Maneri,TE,Temple,FBS Independents,receiving,REC,5
+2006,175920,Lavar Lobdell,WR,Syracuse,Big East,receiving,YPR,13.6
+2006,170091,Chastin West,WR,Fresno State,Western Athletic,receiving,YDS,365
+2006,175598,Chane Moline,FB,UCLA,Pac-10,receiving,YDS,40
+2006,191196,Kordell Young,RB,Rutgers,Big East,receiving,YPR,13.0
+2006,175126,Alex Washington,WR,Vanderbilt,SEC,receiving,LONG,12
+2006,188942,Jermaine Gresham,TE,Oklahoma,Big 12,receiving,REC,8
+2006,170558,Bryan Anderson,WR,Central Michigan,Mid-American,receiving,YDS,867
+2006,189276,Brad Kanuch,WR,UConn,Big East,receiving,YPR,22.2
+2006,177359,Emmanuel Sanders,WR,SMU,Conference USA,receiving,YPR,13.2
+2006,173632,Zach Lankford,TE,UAB,Conference USA,receiving,YPR,6.0
+2006,191598,Jared Perry,WR,Missouri,Big 12,receiving,YDS,429
+2006,178607,Edward Britton,WR,Texas Tech,Big 12,receiving,YPR,13.1
+2006,176184,Carlos Singleton,WR,Memphis,Conference USA,receiving,LONG,37
+2006,174448,Carmen Connolly,WR,West Virginia,Big East,receiving,REC,1
+2006,177863,J.J. McCoy,WR,UL Monroe,Sun Belt,receiving,REC,16
+2006,170645,Eugene Jarvis,RB,Kent State,Mid-American,receiving,REC,16
+2006,180289,Conshario Johnson,WR,Florida Atlantic,Sun Belt,receiving,TD,0
+2006,170809,Chris Garrett,RB,Ohio,Mid-American,receiving,TD,0
+2006,175407,Tommy Trott,TE,Auburn,SEC,receiving,YDS,95
+2006,173649,Richard Goodman,WR,Florida State,ACC,receiving,YDS,33
+2006,170558,Bryan Anderson,WR,Central Michigan,Mid-American,receiving,YPR,11.9
+2006,190059,Terrell Turner,WR,Arizona,Pac-10,receiving,REC,1
+2006,170536,Chris Bullock,RB,Bowling Green,Mid-American,receiving,REC,14
+2006,173635,Sylvester Mencer,WR,UAB,Conference USA,receiving,REC,31
+2006,170693,Alex Pierre,WR,Buffalo,Mid-American,receiving,YDS,35
+2006,178786,Chris Gilbert,WR,Houston,Conference USA,receiving,YDS,21
+2006,192151,C.J. Spiller,RB,Clemson,ACC,receiving,REC,18
+2006,192245,Daniel Porter,RB,Louisiana Tech,Western Athletic,receiving,LONG,20
+2006,160044,Dion Morton,WR,Colorado State,Mountain West,receiving,REC,2
+2006,184776,Jason Harper,WR,Temple,FBS Independents,receiving,REC,9
+2006,191216,Dexter McCluster,WR,Ole Miss,SEC,receiving,LONG,49
+2006,175839,Brandon Smith,WR,Arizona State,Pac-10,receiving,LONG,62
+2006,170694,Jesse Rack,TE,Buffalo,Mid-American,receiving,YDS,15
+2006,169997,Luke Walters,TE,New Mexico,Mountain West,receiving,LONG,14
+2006,183234,Emmanuel Moody,RB,USC,Pac-10,receiving,TD,0
+2006,191963,Malcolm Lane,WR,Hawai'i,Western Athletic,receiving,TD,0
+2006,185079,Ryan Wolfe,WR,UNLV,Mountain West,receiving,YDS,831
+2006,190541,Austin Yancy,S,Stanford,Pac-10,receiving,YDS,168
+2006,177856,Mitch Doyle,OL,UL Monroe,Sun Belt,receiving,YDS,19
+2006,174105,Mekell Wesley,WR,San Diego State,Mountain West,receiving,YDS,18
+2006,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,YDS,72
+2006,191444,Greg Mathews,WR,Michigan,Big Ten,receiving,TD,0
+2006,175839,Brandon Smith,WR,Arizona State,Pac-10,receiving,YPR,27.8
+2006,185799,McKay Jacobson,WR,BYU,Mountain West,receiving,REC,28
+2006,189229,Jeff Cumberland,WR,Illinois,Big Ten,receiving,REC,16
+2006,157491,Dustin Woods,WR,Miami (OH),Mid-American,receiving,REC,25
+2006,176184,Carlos Singleton,WR,Memphis,Conference USA,receiving,TD,3
+2006,174747,Richie Brockel,TE,Boise State,Western Athletic,receiving,TD,0
+2006,189229,Jeff Cumberland,WR,Illinois,Big Ten,receiving,YPR,14.5
+2006,175834,Chris McGaha,WR,Arizona State,Pac-10,receiving,YDS,238
+2006,170594,Sam Williams,DE,Central Michigan,Mid-American,receiving,YPR,12.0
+2006,191010,Anthony Allen,RB,Louisville,Big East,receiving,TD,1
+2006,170586,Dan LeFevour,QB,Central Michigan,Mid-American,receiving,TD,0
+2006,176678,Rendrick Taylor,FB,Clemson,ACC,receiving,YDS,152
+2006,170558,Bryan Anderson,WR,Central Michigan,Mid-American,receiving,REC,73
+2006,176155,Jay Thomas,RB,Minnesota,Big Ten,receiving,TD,0
+2006,175240,Toney Baker,?,NC State,ACC,receiving,YPR,8.4
+2006,174559,Brody Eldridge,TE,Oklahoma,Big 12,receiving,YPR,6.0
+2006,170941,Michael Smith,?,Arkansas,SEC,receiving,YDS,3
+2006,174296,Demetrius McCray,RB,Indiana,Big Ten,receiving,YPR,8.6
+2006,183768,Caz Piurowski,TE,Florida State,ACC,receiving,REC,7
+2006,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,YDS,261
+2006,170424,Jesse Meyer,WR,Tulsa,Conference USA,receiving,TD,0
+2006,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,YPR,11.7
+2006,189660,Xavier Bowman,WR,Utah State,Western Athletic,receiving,TD,0
+2006,183686,Ryan Hill,DB,Miami,ACC,receiving,YDS,77
+2006,185013,Marcus Lewis,WR,Northern Illinois,Mid-American,receiving,REC,4
+2006,174469,Nate Sowers,DB,West Virginia,Big East,receiving,YDS,6
+2006,175247,Jamelle Eugene,?,NC State,ACC,receiving,REC,9
+2006,157491,Dustin Woods,WR,Miami (OH),Mid-American,receiving,LONG,80
+2006,191598,Jared Perry,WR,Missouri,Big 12,receiving,YPR,11.6
+2006,191213,Shay Hodge,WR,Ole Miss,SEC,receiving,LONG,21
+2006,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,TD,3
+2006,183687,Javarris James,RB,Miami,ACC,receiving,REC,17
+2006,169997,Luke Walters,TE,New Mexico,Mountain West,receiving,YDS,14
+2006,184215,Duke Calhoun,WR,Memphis,Conference USA,receiving,REC,42
+2006,191139,Toren Dixon,WR,Rice,Conference USA,receiving,REC,5
+2006,174301,Nick Polk,S,Indiana,Big Ten,receiving,YPR,10.2
+2006,189887,Lonyae Miller,RB,Fresno State,Western Athletic,receiving,LONG,11
+2006,184598,Aaron Opelt,QB,Toledo,Mid-American,receiving,TD,0
+2006,191155,Taylor Wardlow,TE,Rice,Conference USA,receiving,YPR,14.2
+2006,188079,Isaac Anderson,WR,Wisconsin,Big Ten,receiving,TD,0
+2006,192171,Michael Palmer,TE,Clemson,ACC,receiving,TD,0
+2006,191718,Ashlyn Parker,DB,Florida International,Sun Belt,receiving,LONG,42
+2006,170086,Marlon Moore,WR,Fresno State,Western Athletic,receiving,TD,1
+2006,187938,DeAnthony White,WR,Eastern Michigan,Mid-American,receiving,YDS,175
+2006,169440,DaJuane Collins,RB,Toledo,Mid-American,receiving,YPR,8.8
+2006,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,REC,2
+2006,191583,Danario Alexander,WR,Missouri,Big 12,receiving,REC,15
+2006,170694,Jesse Rack,TE,Buffalo,Mid-American,receiving,TD,1
+2006,170767,Cortez Gent,WR,Florida Atlantic,Sun Belt,receiving,YPR,11.0
+2006,184839,Baron Batch,RB,Texas Tech,Big 12,receiving,YPR,6.8
+2006,189660,Xavier Bowman,WR,Utah State,Western Athletic,receiving,REC,6
+2006,191583,Danario Alexander,WR,Missouri,Big 12,receiving,YPR,16.7
+2006,170763,Chris Bonner,WR,Florida Atlantic,Sun Belt,receiving,LONG,47
+2006,183686,Ryan Hill,DB,Miami,ACC,receiving,LONG,22
+2006,170586,Dan LeFevour,QB,Central Michigan,Mid-American,receiving,LONG,2
+2006,183278,Kevin Collier,RB,Pittsburgh,Big East,receiving,TD,0
+2006,197845,Louis Lee,WR,Louisiana,Sun Belt,receiving,REC,8
+2006,173635,Sylvester Mencer,WR,UAB,Conference USA,receiving,TD,3
+2006,176126,Eric Decker,WR,Minnesota,Big Ten,receiving,YPR,14.5
+2006,160044,Dion Morton,WR,Colorado State,Mountain West,receiving,YDS,51
+2006,187808,Zack Marcum,WR,Troy,Sun Belt,receiving,YPR,0.8
+2006,190419,Jamar Bryant,WR,East Carolina,Conference USA,receiving,TD,0
+2006,183563,Brandon Fragger,RB,Nevada,Western Athletic,receiving,YPR,11.0
+2006,187950,Terrence Austin,WR,UCLA,Pac-10,receiving,REC,2
+2006,189239,Chris James,WR,Illinois,Big Ten,receiving,TD,0
+2006,173598,Justin Akers,TE,Baylor,Big 12,receiving,YPR,10.8
+2006,189276,Brad Kanuch,WR,UConn,Big East,receiving,YDS,288
+2006,172921,Norman Gee,TE,Duke,ACC,receiving,TD,0
+2006,183237,Travon Patterson,WR,USC,Pac-10,receiving,TD,0
+2006,183563,Brandon Fragger,RB,Nevada,Western Athletic,receiving,TD,1
+2006,156714,Sam Wheeler,TE,Virginia Tech,ACC,receiving,LONG,53
+2006,188873,Naaman Roosevelt,WR,Buffalo,Mid-American,receiving,YDS,429
+2006,170616,Terrence Blevins,RB,Eastern Michigan,Mid-American,receiving,LONG,8
+2006,175303,Barry Turner,DE,Nebraska,Big 12,receiving,YPR,29.0
+2006,180750,Baron Huber,RB,Alabama,SEC,receiving,YDS,4
+2006,188543,Kyle Adams,QB,Purdue,Big Ten,receiving,YPR,9.7
+2006,177863,J.J. McCoy,WR,UL Monroe,Sun Belt,receiving,YDS,216
+2006,170616,Terrence Blevins,RB,Eastern Michigan,Mid-American,receiving,YPR,8.0
+2006,170645,Eugene Jarvis,RB,Kent State,Mid-American,receiving,YDS,126
+2006,183540,Chris Mitchell,WR,LSU,SEC,receiving,LONG,3
+2006,169651,Maurice Grinter,TE,Kentucky,SEC,receiving,LONG,11
+2006,173558,Marshay Green,CB,Ole Miss,SEC,receiving,LONG,47
+2006,189749,London Crawford,WR,Arkansas,SEC,receiving,LONG,45
+2006,183482,Ben Tate,RB,Auburn,SEC,receiving,REC,2
+2006,177261,Kerry Meier,WR,Kansas,Big 12,receiving,YDS,5
+2006,175247,Jamelle Eugene,?,NC State,ACC,receiving,YDS,90
+2006,175240,Toney Baker,?,NC State,ACC,receiving,REC,21
+2006,177414,Mikell Simpson,?,Virginia,ACC,receiving,LONG,12
+2006,188693,Andrew Quarless,TE,Penn State,Big Ten,receiving,LONG,29
+2006,191341,Brandon King,TE,Duke,ACC,receiving,YDS,54
+2006,189239,Chris James,WR,Illinois,Big Ten,receiving,YPR,15.2
+2006,179750,Ryan Franzoy,TE,New Mexico State,Western Athletic,receiving,YDS,5
+2006,170856,Phillip Nevels,?,Louisiana,Sun Belt,receiving,YDS,126
+2006,184839,Baron Batch,RB,Texas Tech,Big 12,receiving,TD,0
+2006,188388,Dexter Taylor,DB,Tulsa,Conference USA,receiving,YPR,21.0
+2006,189708,James Thomas II,QB,UTEP,Conference USA,receiving,YPR,10.0
+2006,190539,Richard Sherman,CB,Stanford,Pac-10,receiving,LONG,74
+2006,169341,Trey Stross,WR,Iowa,Big Ten,receiving,LONG,47
+2006,174448,Carmen Connolly,WR,West Virginia,Big East,receiving,LONG,3
+2006,170590,Allen Ollenburger,OL,Central Michigan,Mid-American,receiving,TD,0
+2006,192151,C.J. Spiller,RB,Clemson,ACC,receiving,YDS,206
+2006,170690,Ike Nduka,RB,Buffalo,Mid-American,receiving,YPR,13.0
+2006,183687,Javarris James,RB,Miami,ACC,receiving,YPR,11.8
+2006,189195,Robby Parris,WR,Notre Dame,FBS Independents,receiving,TD,0
+2006,191598,Jared Perry,WR,Missouri,Big 12,receiving,TD,3
+2006,170303,John Welch,CB,Rice,Conference USA,receiving,YPR,10.3
+2006,174660,Dwight Tardy,RB,Washington State,Pac-10,receiving,YDS,107
+2006,188698,A.J. Wallace,CB,Penn State,Big Ten,receiving,REC,1
+2006,175920,Lavar Lobdell,WR,Syracuse,Big East,receiving,REC,5
+2006,196784,Brandon Minor,RB,Michigan,Big Ten,receiving,REC,1
+2006,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,LONG,11
+2006,169651,Maurice Grinter,TE,Kentucky,SEC,receiving,REC,3
+2006,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,TD,0
+2006,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,YPR,10.0
+2006,169755,Ryan Williams,?,Air Force,Mountain West,receiving,REC,1
+2006,171345,J.T. Jordan,TE,Arkansas State,Sun Belt,receiving,TD,0
+2006,189682,Donald Buckram,RB,UTEP,Conference USA,receiving,YDS,218
+2006,191213,Shay Hodge,WR,Ole Miss,SEC,receiving,YPR,12.1
+2006,174296,Demetrius McCray,RB,Indiana,Big Ten,receiving,YDS,69
+2006,170769,Jamari Grant,TE,Florida Atlantic,Sun Belt,receiving,REC,12
+2006,170677,Andre Bratton,RB,Miami (OH),Mid-American,receiving,TD,0
+2006,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,YDS,140
+2006,170965,Reggie Arnold,RB,Arkansas State,Sun Belt,receiving,LONG,13
+2006,189749,London Crawford,WR,Arkansas,SEC,receiving,YDS,105
+2006,170694,Jesse Rack,TE,Buffalo,Mid-American,receiving,REC,2
+2006,173649,Richard Goodman,WR,Florida State,ACC,receiving,TD,0
+2006,173139,Matt Grothe,QB,South Florida,Big East,receiving,TD,0
+2006,169297,Clarence Megwa,WR,Boston College,ACC,receiving,REC,12
+2006,183540,Chris Mitchell,WR,LSU,SEC,receiving,TD,0
+2006,171345,J.T. Jordan,TE,Arkansas State,Sun Belt,receiving,LONG,13
+2006,175129,Greg Boone,TE,Virginia Tech,ACC,receiving,REC,5
+2006,170424,Jesse Meyer,WR,Tulsa,Conference USA,receiving,REC,8
+2006,190810,Damion Fletcher,RB,Southern Miss,Conference USA,receiving,LONG,20
+2006,180750,Baron Huber,RB,Alabama,SEC,receiving,YPR,4.0
+2006,175598,Chane Moline,FB,UCLA,Pac-10,receiving,LONG,15
+2006,191213,Shay Hodge,WR,Ole Miss,SEC,receiving,YDS,193
+2006,170590,Allen Ollenburger,OL,Central Michigan,Mid-American,receiving,REC,3
+2006,177261,Kerry Meier,WR,Kansas,Big 12,receiving,YPR,5.0
+2006,184139,Chris Buckner,DB,New Mexico State,Western Athletic,receiving,LONG,18
+2006,178786,Chris Gilbert,WR,Houston,Conference USA,receiving,TD,0
+2006,175920,Lavar Lobdell,WR,Syracuse,Big East,receiving,YDS,68
+2006,176745,Matthew Kawulok,FB,San Diego State,Mountain West,receiving,REC,5
+2006,188315,Ray Small,WR,Ohio State,Big Ten,receiving,LONG,36
+2006,173978,Martin Frierson,DB,Georgia Tech,ACC,receiving,YDS,30
+2006,179750,Ryan Franzoy,TE,New Mexico State,Western Athletic,receiving,REC,1
+2006,170625,Dontayo Gage,WR,Eastern Michigan,Mid-American,receiving,YPR,6.0
+2006,169525,Joe Tuzze,RB,Akron,Mid-American,receiving,YPR,5.0
+2006,191214,Kendrick Lewis,S,Ole Miss,SEC,receiving,REC,5
+2006,184730,Corey Rabazinski,TE,UCF,Conference USA,receiving,YPR,12.1
+2006,189711,Jason Williams,RB,UTEP,Conference USA,receiving,YDS,16
+2006,177414,Mikell Simpson,?,Virginia,ACC,receiving,REC,1
+2006,175247,Jamelle Eugene,?,NC State,ACC,receiving,LONG,37
+2006,183775,Brandon Warren,WR,Florida State,ACC,receiving,LONG,29
+2006,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,LONG,10
+2006,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,YDS,19
+2006,170763,Chris Bonner,WR,Florida Atlantic,Sun Belt,receiving,YDS,178
+2006,184283,Phil Garner,WR,Kent State,Mid-American,receiving,YPR,10.8
+2006,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,LONG,46
+2006,177359,Emmanuel Sanders,WR,SMU,Conference USA,receiving,LONG,56
+2006,188813,Wes Lyons,WR,West Virginia,Big East,receiving,YDS,39
+2006,192058,Cory Jackson,RB,Maryland,ACC,receiving,YDS,46
+2006,170625,Dontayo Gage,WR,Eastern Michigan,Mid-American,receiving,REC,28
+2006,191077,Dennis Morris,TE,Louisiana Tech,Western Athletic,receiving,LONG,53
+2006,183686,Ryan Hill,DB,Miami,ACC,receiving,TD,0
+2006,169065,Kevin Harris,RB,Wake Forest,ACC,receiving,LONG,8
+2006,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,YDS,108
+2006,169297,Clarence Megwa,WR,Boston College,ACC,receiving,YPR,10.4
+2006,190059,Terrell Turner,WR,Arizona,Pac-10,receiving,YDS,7
+2006,175598,Chane Moline,FB,UCLA,Pac-10,receiving,YPR,8.0
+2006,174660,Dwight Tardy,RB,Washington State,Pac-10,receiving,YPR,6.3
+2006,188925,Taylor Price,WR,Ohio,Mid-American,receiving,TD,0
+2006,175826,Shaun DeWitty,RB,Arizona State,Pac-10,receiving,REC,9
+2006,191559,Jake Sharp,RB,Kansas,Big 12,receiving,YDS,73
+2006,175387,Montez Billings,WR,Auburn,SEC,receiving,LONG,21
+2006,172155,Jake Gaebler,WR,Western Kentucky,Gateway Football,receiving,REC,2
+2006,190675,Moe Brown,WR,South Carolina,SEC,receiving,YDS,74
+2006,176752,Jon Toledo,WR,San Diego State,Mountain West,receiving,REC,1
+2006,148049,Andrew Davis,WR,Troy,Sun Belt,receiving,REC,18
+2006,178759,Alfonso Smith,?,Kentucky,SEC,receiving,TD,0
+2006,190185,Donte Davis,WR,Syracuse,Big East,receiving,YPR,9.3
+2006,190541,Austin Yancy,S,Stanford,Pac-10,receiving,REC,16
+2006,183340,Howard Croom,TE,Oregon State,Pac-10,receiving,REC,1
+2006,184598,Aaron Opelt,QB,Toledo,Mid-American,receiving,LONG,11
+2006,183797,Colby Erskin,WR,South Florida,Big East,receiving,REC,5
+2006,189317,Ernest Smith,WR,Baylor,Big 12,receiving,YPR,9.2
+2006,191718,Ashlyn Parker,DB,Florida International,Sun Belt,receiving,TD,0
+2006,170558,Bryan Anderson,WR,Central Michigan,Mid-American,receiving,TD,5
+2006,181058,John Conner,FB,Kentucky,SEC,receiving,TD,1
+2006,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,YPR,11.4
+2006,175126,Alex Washington,WR,Vanderbilt,SEC,receiving,TD,0
+2006,184233,Omar Sawyer,WR,Utah State,Western Athletic,receiving,YDS,51
+2006,186575,Riley Cooper,WR,Florida,SEC,receiving,YDS,92
+2006,176752,Jon Toledo,WR,San Diego State,Mountain West,receiving,YDS,7
+2006,170616,Terrence Blevins,RB,Eastern Michigan,Mid-American,receiving,REC,1
+2006,173160,Ben Busbee,TE,South Florida,Big East,receiving,TD,0
+2006,180289,Conshario Johnson,WR,Florida Atlantic,Sun Belt,receiving,YDS,195
+2006,189682,Donald Buckram,RB,UTEP,Conference USA,receiving,LONG,80
+2006,191559,Jake Sharp,RB,Kansas,Big 12,receiving,LONG,42
+2006,170558,Bryan Anderson,WR,Central Michigan,Mid-American,receiving,LONG,50
+2006,191214,Kendrick Lewis,S,Ole Miss,SEC,receiving,YDS,31
+2006,185162,Lucas Miller,WR,Arkansas,SEC,receiving,REC,1
+2006,188711,Ray Fisher,CB,Indiana,Big Ten,receiving,YDS,215
+2006,170533,Freddie Barnes,WR,Bowling Green,Mid-American,receiving,REC,20
+2006,170941,Michael Smith,?,Arkansas,SEC,receiving,TD,0
+2006,184416,Jeff Moturi,WR,UTEP,Conference USA,receiving,REC,1
+2006,184925,Rob Housler,TE,Florida Atlantic,Sun Belt,receiving,REC,2
+2006,183056,A.J. Jimmerson,RB,Michigan State,Big Ten,receiving,TD,2
+2006,183694,Sam Shields,DB,Miami,ACC,receiving,LONG,78
+2006,169755,Ryan Williams,?,Air Force,Mountain West,receiving,LONG,2
+2006,188301,Jake Ballard,TE,Ohio State,Big Ten,receiving,YPR,2.5
+2006,184233,Omar Sawyer,WR,Utah State,Western Athletic,receiving,YPR,10.2
+2006,191208,Greg Hardy,DE,Ole Miss,SEC,receiving,YDS,23
+2006,170965,Reggie Arnold,RB,Arkansas State,Sun Belt,receiving,REC,4
+2006,176655,Durrell Barry,TE,Clemson,ACC,receiving,REC,2
+2006,183945,Jaycen Taylor,RB,Purdue,Big Ten,receiving,LONG,46
+2006,190419,Jamar Bryant,WR,East Carolina,Conference USA,receiving,LONG,25
+2006,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,REC,7
+2006,170303,John Welch,CB,Rice,Conference USA,receiving,TD,0
+2006,175240,Toney Baker,?,NC State,ACC,receiving,TD,0
+2006,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,TD,0
+2006,184922,Willie Floyd,RB,Florida Atlantic,Sun Belt,receiving,YPR,13.0
+2006,176287,Erik Lorig,DE,Stanford,Pac-10,receiving,TD,0
+2006,173396,Ed Dickson,TE,Oregon,Pac-10,receiving,YPR,11.3
+2006,188255,Arnil Stallworth,RB,Mississippi State,SEC,receiving,YDS,97
+2006,181058,John Conner,FB,Kentucky,SEC,receiving,YDS,21
+2006,169493,Stephen Williams,WR,Toledo,Mid-American,receiving,YPR,14.5
+2006,188543,Kyle Adams,QB,Purdue,Big Ten,receiving,YDS,58
+2006,195497,Brandon Thompkins,WR,Arkansas State,Sun Belt,receiving,LONG,33
+2006,170424,Jesse Meyer,WR,Tulsa,Conference USA,receiving,YPR,12.1
+2006,187808,Zack Marcum,WR,Troy,Sun Belt,receiving,REC,4
+2006,170183,Dwayne Sanders,WR,Nevada,Western Athletic,receiving,LONG,54
+2006,173635,Sylvester Mencer,WR,UAB,Conference USA,receiving,LONG,38
+2006,188873,Naaman Roosevelt,WR,Buffalo,Mid-American,receiving,LONG,53
+2006,183335,Kyle Williams,WR,Arizona State,Pac-10,receiving,LONG,55
+2006,175834,Chris McGaha,WR,Arizona State,Pac-10,receiving,LONG,35
+2006,170536,Chris Bullock,RB,Bowling Green,Mid-American,receiving,LONG,15
+2006,189559,Donald Bowens,WR,NC State,ACC,receiving,TD,2
+2006,189195,Robby Parris,WR,Notre Dame,FBS Independents,receiving,YPR,7.0
+2006,169972,Karsten Sween,QB,Wyoming,Mountain West,receiving,TD,0
+2006,173160,Ben Busbee,TE,South Florida,Big East,receiving,REC,1
+2006,187950,Terrence Austin,WR,UCLA,Pac-10,receiving,YPR,14.5
+2006,169077,Riley Skinner,QB,Wake Forest,ACC,receiving,YDS,19
+2006,184215,Duke Calhoun,WR,Memphis,Conference USA,receiving,LONG,60
+2006,170590,Allen Ollenburger,OL,Central Michigan,Mid-American,receiving,LONG,48
+2006,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,TD,0
+2006,189945,Marcus Brown,OL,Temple,FBS Independents,receiving,LONG,10
+2006,192244,Keith Toston,RB,Oklahoma State,Big 12,receiving,LONG,33
+2006,178759,Alfonso Smith,?,Kentucky,SEC,receiving,YDS,96
+2006,188873,Naaman Roosevelt,WR,Buffalo,Mid-American,receiving,YPR,13.8
+2006,184905,Bryant Seidle,LB,North Texas,Sun Belt,receiving,REC,2
+2006,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,YPR,21.5
+2006,177871,LaGregory Sapp,WR,UL Monroe,Sun Belt,receiving,REC,43
+2006,188255,Arnil Stallworth,RB,Mississippi State,SEC,receiving,TD,0
+2006,184184,Cody Slate,TE,Marshall,Conference USA,receiving,YPR,15.9
+2006,183945,Jaycen Taylor,RB,Purdue,Big Ten,receiving,YDS,261
+2006,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,YPR,14.4
+2006,184008,Greg Bolling,WR,Wyoming,Mountain West,receiving,YPR,0.0
+2006,191155,Taylor Wardlow,TE,Rice,Conference USA,receiving,LONG,30
+2006,188813,Wes Lyons,WR,West Virginia,Big East,receiving,LONG,12
+2006,184714,Brandon West,RB,Western Michigan,Mid-American,receiving,YDS,96
+2006,184730,Corey Rabazinski,TE,UCF,Conference USA,receiving,TD,0
+2006,175641,Ben Hendy,TE,Temple,FBS Independents,receiving,REC,2
+2006,184298,Jacoby Ford,WR,Clemson,ACC,receiving,LONG,76
+2006,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,LONG,20
+2006,180093,Rodelin Anthony,WR,UNLV,Mountain West,receiving,TD,1
+2006,189660,Xavier Bowman,WR,Utah State,Western Athletic,receiving,YPR,12.3
+2006,183281,Dorin Dickerson,TE,Pittsburgh,Big East,receiving,REC,1
+2006,185799,McKay Jacobson,WR,BYU,Mountain West,receiving,YPR,19.5
+2006,180750,Baron Huber,RB,Alabama,SEC,receiving,LONG,4
+2006,183321,Dimitri Nance,RB,Arizona State,Pac-10,receiving,TD,0
+2006,170650,Derek McBryde,WR,Kent State,Mid-American,receiving,LONG,13
+2006,190185,Donte Davis,WR,Syracuse,Big East,receiving,TD,0
+2006,191216,Dexter McCluster,WR,Ole Miss,SEC,receiving,REC,15
+2006,184184,Cody Slate,TE,Marshall,Conference USA,receiving,LONG,75
+2006,160044,Dion Morton,WR,Colorado State,Mountain West,receiving,LONG,40
+2006,183226,Vidal Hazelton,WR,USC,Pac-10,receiving,TD,0
+2006,170091,Chastin West,WR,Fresno State,Western Athletic,receiving,TD,3
+2006,170645,Eugene Jarvis,RB,Kent State,Mid-American,receiving,LONG,22
+2006,184389,Rory Cavaille,WR,Oregon,Pac-10,receiving,TD,0
+2006,174448,Carmen Connolly,WR,West Virginia,Big East,receiving,TD,0
+2006,184924,Avery Holley,WR,Florida Atlantic,Sun Belt,receiving,REC,18
+2006,169297,Clarence Megwa,WR,Boston College,ACC,receiving,YDS,125
+2006,172921,Norman Gee,TE,Duke,ACC,receiving,YPR,9.0
+2006,175126,Alex Washington,WR,Vanderbilt,SEC,receiving,REC,3
+2006,177856,Mitch Doyle,OL,UL Monroe,Sun Belt,receiving,REC,4
+2006,190185,Donte Davis,WR,Syracuse,Big East,receiving,REC,9
+2006,162413,Jordan Shipley,WR,Texas,Big 12,receiving,YDS,229
+2006,173455,David Nelson,WR,Florida,SEC,receiving,LONG,23
+2006,170086,Marlon Moore,WR,Fresno State,Western Athletic,receiving,REC,4
+2006,184514,Tyrone Pronty,WR,Bowling Green,Mid-American,receiving,YDS,37
+2006,183281,Dorin Dickerson,TE,Pittsburgh,Big East,receiving,TD,0
+2006,187950,Terrence Austin,WR,UCLA,Pac-10,receiving,TD,0
+2006,183540,Chris Mitchell,WR,LSU,SEC,receiving,REC,1
+2006,172908,Re'quan Boyette,RB,Duke,ACC,receiving,REC,9
+2006,180093,Rodelin Anthony,WR,UNLV,Mountain West,receiving,YPR,14.3
+2006,189887,Lonyae Miller,RB,Fresno State,Western Athletic,receiving,YDS,30
+2006,197845,Louis Lee,WR,Louisiana,Sun Belt,receiving,YPR,8.0
+2006,190047,Earl Mitchell,DT,Arizona,Pac-10,receiving,YPR,15.1
+2006,175129,Greg Boone,TE,Virginia Tech,ACC,receiving,LONG,41
+2006,173601,Mikail Baker,DB,Baylor,Big 12,receiving,LONG,21
+2006,196784,Brandon Minor,RB,Michigan,Big Ten,receiving,LONG,9
+2006,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,REC,12
+2006,170635,Jacory Stone,WR,Eastern Michigan,Mid-American,receiving,TD,1
+2006,184298,Jacoby Ford,WR,Clemson,ACC,receiving,TD,1
+2006,175387,Montez Billings,WR,Auburn,SEC,receiving,REC,3
+2006,190675,Moe Brown,WR,South Carolina,SEC,receiving,REC,9
+2006,175671,Austin Rogers,WR,Tennessee,SEC,receiving,YPR,13.8
+2006,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,LONG,35
+2006,177825,Riar Geer,TE,Colorado,Big 12,receiving,REC,24
+2006,175660,Montario Hardesty,RB,Tennessee,SEC,receiving,YDS,54
+2006,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,YDS,95
+2006,169065,Kevin Harris,RB,Wake Forest,ACC,receiving,YDS,6
+2006,184418,Tufick Shadrawy,WR,UTEP,Conference USA,receiving,LONG,4
+2006,189879,Anthony Harding,RB,Fresno State,Western Athletic,receiving,LONG,15
+2006,191963,Malcolm Lane,WR,Hawai'i,Western Athletic,receiving,YDS,62
+2006,184922,Willie Floyd,RB,Florida Atlantic,Sun Belt,receiving,LONG,13
+2006,192151,C.J. Spiller,RB,Clemson,ACC,receiving,LONG,82
+2006,183768,Caz Piurowski,TE,Florida State,ACC,receiving,LONG,13
+2006,185799,McKay Jacobson,WR,BYU,Mountain West,receiving,YDS,547
+2006,189887,Lonyae Miller,RB,Fresno State,Western Athletic,receiving,TD,0
+2006,189965,Steve Maneri,TE,Temple,FBS Independents,receiving,LONG,13
+2006,176126,Eric Decker,WR,Minnesota,Big Ten,receiving,TD,3
+2006,184008,Greg Bolling,WR,Wyoming,Mountain West,receiving,REC,1
+2006,174430,Chris Maragos,DB,Western Michigan,Mid-American,receiving,LONG,23
+2006,175126,Alex Washington,WR,Vanderbilt,SEC,receiving,YPR,4.0
+2006,184283,Phil Garner,WR,Kent State,Mid-American,receiving,YDS,65
+2006,192171,Michael Palmer,TE,Clemson,ACC,receiving,YDS,19
+2006,173396,Ed Dickson,TE,Oregon,Pac-10,receiving,YDS,45
+2006,169440,DaJuane Collins,RB,Toledo,Mid-American,receiving,TD,0
+2006,191216,Dexter McCluster,WR,Ole Miss,SEC,receiving,TD,1
+2006,169074,Mike Rinfrette,FB,Wake Forest,ACC,receiving,TD,0
+2006,179750,Ryan Franzoy,TE,New Mexico State,Western Athletic,receiving,TD,0
+2006,183514,Kris Durham,?,Georgia,SEC,receiving,TD,0
+2006,183526,Richard Dickson,TE,LSU,SEC,receiving,YDS,96
+2006,177359,Emmanuel Sanders,WR,SMU,Conference USA,receiving,REC,46
+2006,190810,Damion Fletcher,RB,Southern Miss,Conference USA,receiving,YDS,142
+2006,176745,Matthew Kawulok,FB,San Diego State,Mountain West,receiving,TD,0
+2006,170769,Jamari Grant,TE,Florida Atlantic,Sun Belt,receiving,TD,1
+2006,174301,Nick Polk,S,Indiana,Big Ten,receiving,REC,32
+2006,169963,Jesson Salyards,TE,Wyoming,Mountain West,receiving,LONG,9
+2006,176287,Erik Lorig,DE,Stanford,Pac-10,receiving,YPR,7.0
+2006,184924,Avery Holley,WR,Florida Atlantic,Sun Belt,receiving,TD,2
+2006,172872,Michael Moore,?,Georgia,SEC,receiving,YDS,36
+2006,188711,Ray Fisher,CB,Indiana,Big Ten,receiving,TD,0
+2006,191155,Taylor Wardlow,TE,Rice,Conference USA,receiving,REC,10
+2006,191153,Corbin Smiter,WR,Rice,Conference USA,receiving,TD,0
+2006,176392,Brandon LaFell,WR,LSU,SEC,receiving,LONG,58
+2006,169997,Luke Walters,TE,New Mexico,Mountain West,receiving,REC,1
+2006,170769,Jamari Grant,TE,Florida Atlantic,Sun Belt,receiving,LONG,19
+2006,188693,Andrew Quarless,TE,Penn State,Big Ten,receiving,REC,21
+2006,189660,Xavier Bowman,WR,Utah State,Western Athletic,receiving,LONG,22
+2006,183687,Javarris James,RB,Miami,ACC,receiving,TD,1
+2006,179767,Atiyyah Henderson,RB,San Diego State,Mountain West,receiving,YPR,4.3
+2006,174469,Nate Sowers,DB,West Virginia,Big East,receiving,TD,0
+2006,175641,Ben Hendy,TE,Temple,FBS Independents,receiving,YDS,17
+2006,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,LONG,19
+2006,187938,DeAnthony White,WR,Eastern Michigan,Mid-American,receiving,TD,0
+2006,173646,Matt Dunham,FB,Florida State,ACC,receiving,LONG,6
+2006,180299,Rusty Smith,QB,Florida Atlantic,Sun Belt,receiving,YDS,7
+2006,191077,Dennis Morris,TE,Louisiana Tech,Western Athletic,receiving,YPR,17.8
+2006,190047,Earl Mitchell,DT,Arizona,Pac-10,receiving,TD,1
+2006,170074,Seyi Ajirotutu,WR,Fresno State,Western Athletic,receiving,REC,4
+2006,169440,DaJuane Collins,RB,Toledo,Mid-American,receiving,REC,6
+2006,192245,Daniel Porter,RB,Louisiana Tech,Western Athletic,receiving,REC,9
+2006,190539,Richard Sherman,CB,Stanford,Pac-10,receiving,REC,34
+2006,188813,Wes Lyons,WR,West Virginia,Big East,receiving,YPR,9.8
+2006,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,YPR,6.7
+2006,188255,Arnil Stallworth,RB,Mississippi State,SEC,receiving,REC,14
+2006,184652,Justin Bray,DB,Troy,Sun Belt,receiving,LONG,8
+2006,175611,Ryan Christian,?,TCU,Mountain West,receiving,YPR,3.0
+2006,173549,Oderick Turner,WR,Pittsburgh,Big East,receiving,REC,44
+2006,191520,Mike Hague,DB,BYU,Mountain West,receiving,YPR,4.0
+2006,177864,Darrell McNeal,WR,UL Monroe,Sun Belt,receiving,YDS,276
+2006,170645,Eugene Jarvis,RB,Kent State,Mid-American,receiving,YPR,7.9
+2006,188388,Dexter Taylor,DB,Tulsa,Conference USA,receiving,TD,0
+2006,189711,Jason Williams,RB,UTEP,Conference USA,receiving,YPR,5.3
+2006,169651,Maurice Grinter,TE,Kentucky,SEC,receiving,TD,1
+2006,170690,Ike Nduka,RB,Buffalo,Mid-American,receiving,REC,1
+2006,176392,Brandon LaFell,WR,LSU,SEC,receiving,REC,5
+2006,184652,Justin Bray,DB,Troy,Sun Belt,receiving,YPR,3.9
+2006,187808,Zack Marcum,WR,Troy,Sun Belt,receiving,YDS,3
+2006,183687,Javarris James,RB,Miami,ACC,receiving,LONG,25
+2006,196784,Brandon Minor,RB,Michigan,Big Ten,receiving,YDS,9
+2006,170183,Dwayne Sanders,WR,Nevada,Western Athletic,receiving,YDS,89
+2006,183482,Ben Tate,RB,Auburn,SEC,receiving,TD,0
+2006,184514,Tyrone Pronty,WR,Bowling Green,Mid-American,receiving,YPR,7.4
+2006,188388,Dexter Taylor,DB,Tulsa,Conference USA,receiving,LONG,37
+2006,170183,Dwayne Sanders,WR,Nevada,Western Athletic,receiving,REC,6
+2006,184652,Justin Bray,DB,Troy,Sun Belt,receiving,YDS,39
+2006,176155,Jay Thomas,RB,Minnesota,Big Ten,receiving,YDS,49
+2006,188951,Adron Tennell,WR,Oklahoma,Big 12,receiving,YPR,13.0
+2006,170635,Jacory Stone,WR,Eastern Michigan,Mid-American,receiving,YPR,7.6
+2006,175839,Brandon Smith,WR,Arizona State,Pac-10,receiving,TD,2
+2006,184416,Jeff Moturi,WR,UTEP,Conference USA,receiving,YDS,7
+2006,183237,Travon Patterson,WR,USC,Pac-10,receiving,LONG,22
+2006,169230,Marquis Hamilton,WR,Iowa State,Big 12,receiving,TD,0
+2006,189711,Jason Williams,RB,UTEP,Conference USA,receiving,LONG,8
+2006,175660,Montario Hardesty,RB,Tennessee,SEC,receiving,TD,0
+2006,169991,Daryl Jones,WR,New Mexico,Mountain West,receiving,YPR,25.0
+2006,177115,Jeremy Williams,WR,Tulane,Conference USA,receiving,REC,40
+2006,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,YPR,10.5
+2006,191718,Ashlyn Parker,DB,Florida International,Sun Belt,receiving,YPR,10.0
+2006,189918,Rashaud Slaughter,RB,UAB,Conference USA,receiving,YDS,113
+2006,190183,Delone Carter,RB,Syracuse,Big East,receiving,YDS,46
+2006,184905,Bryant Seidle,LB,North Texas,Sun Belt,receiving,YDS,13
+2006,191161,Tim Brown,WR,Rutgers,Big East,receiving,TD,3
+2006,184389,Rory Cavaille,WR,Oregon,Pac-10,receiving,LONG,9
+2006,190541,Austin Yancy,S,Stanford,Pac-10,receiving,TD,0
+2006,174430,Chris Maragos,DB,Western Michigan,Mid-American,receiving,TD,0
+2006,170809,Chris Garrett,RB,Ohio,Mid-American,receiving,YDS,84
+2006,236616,C.J. Gable,?,USC,Pac-10,receiving,REC,9
+2006,191196,Kordell Young,RB,Rutgers,Big East,receiving,REC,3
+2006,170941,Michael Smith,?,Arkansas,SEC,receiving,REC,1
+2006,189307,Justin Fenty,WR,Baylor,Big 12,receiving,YPR,9.6
+2006,177864,Darrell McNeal,WR,UL Monroe,Sun Belt,receiving,YPR,11.0
+2006,183056,A.J. Jimmerson,RB,Michigan State,Big Ten,receiving,LONG,35
+2006,170693,Alex Pierre,WR,Buffalo,Mid-American,receiving,LONG,16
+2006,189749,London Crawford,WR,Arkansas,SEC,receiving,YPR,26.3
+2006,183278,Kevin Collier,RB,Pittsburgh,Big East,receiving,LONG,8
+2006,175399,Gabe McKenzie,TE,Auburn,SEC,receiving,LONG,25
+2006,188693,Andrew Quarless,TE,Penn State,Big Ten,receiving,TD,2
+2006,183768,Caz Piurowski,TE,Florida State,ACC,receiving,YPR,7.9
+2006,189229,Jeff Cumberland,WR,Illinois,Big Ten,receiving,LONG,45
+2006,170763,Chris Bonner,WR,Florida Atlantic,Sun Belt,receiving,YPR,12.7
+2006,188524,Toby Gerhart,RB,Stanford,Pac-10,receiving,TD,0
+2006,184139,Chris Buckner,DB,New Mexico State,Western Athletic,receiving,YPR,6.6
+2006,180093,Rodelin Anthony,WR,UNLV,Mountain West,receiving,LONG,25
+2006,186578,Jarred Fayson,WR,Florida,SEC,receiving,YPR,1.0
+2006,188388,Dexter Taylor,DB,Tulsa,Conference USA,receiving,YDS,42
+2006,189317,Ernest Smith,WR,Baylor,Big 12,receiving,YDS,55
+2006,172155,Jake Gaebler,WR,Western Kentucky,Gateway Football,receiving,LONG,11
+2006,192058,Cory Jackson,RB,Maryland,ACC,receiving,REC,4
+2006,184008,Greg Bolling,WR,Wyoming,Mountain West,receiving,TD,0
+2006,170809,Chris Garrett,RB,Ohio,Mid-American,receiving,YPR,8.4
+2006,174430,Chris Maragos,DB,Western Michigan,Mid-American,receiving,REC,25
+2006,183686,Ryan Hill,DB,Miami,ACC,receiving,REC,8
+2006,191077,Dennis Morris,TE,Louisiana Tech,Western Athletic,receiving,REC,16
+2006,180289,Conshario Johnson,WR,Florida Atlantic,Sun Belt,receiving,REC,15
+2006,183222,Allen Bradford,?,USC,Pac-10,receiving,LONG,17
+2006,183225,Stanley Havili,FB,USC,Pac-10,receiving,TD,0
+2006,190419,Jamar Bryant,WR,East Carolina,Conference USA,receiving,REC,11
+2006,191703,Elliott Dix,WR,Florida International,Sun Belt,receiving,REC,8
+2006,189879,Anthony Harding,RB,Fresno State,Western Athletic,receiving,REC,3
+2006,191598,Jared Perry,WR,Missouri,Big 12,receiving,LONG,74
+2006,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,TD,0
+2006,184680,Cornelius Williams,WR,Troy,Sun Belt,receiving,YDS,32
+2006,169493,Stephen Williams,WR,Toledo,Mid-American,receiving,REC,6
+2006,174469,Nate Sowers,DB,West Virginia,Big East,receiving,YPR,6.0
+2006,190985,Cameron Island,RB,San José State,Western Athletic,receiving,YDS,23
+2006,190047,Earl Mitchell,DT,Arizona,Pac-10,receiving,YDS,136
+2006,190185,Donte Davis,WR,Syracuse,Big East,receiving,YDS,84
+2006,187806,Justin Brooks,RB,Troy,Sun Belt,receiving,TD,0
+2006,169065,Kevin Harris,RB,Wake Forest,ACC,receiving,REC,5
+2006,173649,Richard Goodman,WR,Florida State,ACC,receiving,YPR,11.0
+2006,173558,Marshay Green,CB,Ole Miss,SEC,receiving,TD,2
+2006,188079,Isaac Anderson,WR,Wisconsin,Big Ten,receiving,REC,5
+2006,170771,Jason Harmon,TE,Florida Atlantic,Sun Belt,receiving,TD,2
+2006,183775,Brandon Warren,WR,Florida State,ACC,receiving,YDS,301
+2006,183321,Dimitri Nance,RB,Arizona State,Pac-10,receiving,YDS,16
+2006,180750,Baron Huber,RB,Alabama,SEC,receiving,TD,0
+2006,169265,Andrew Brewer,WR,Northwestern,Big Ten,receiving,REC,1
+2006,169065,Kevin Harris,RB,Wake Forest,ACC,receiving,TD,0
+2006,169493,Stephen Williams,WR,Toledo,Mid-American,receiving,LONG,37
+2006,192171,Michael Palmer,TE,Clemson,ACC,receiving,LONG,7
+2006,170590,Allen Ollenburger,OL,Central Michigan,Mid-American,receiving,YPR,21.3
+2006,183056,A.J. Jimmerson,RB,Michigan State,Big Ten,receiving,YPR,5.3
+2006,170536,Chris Bullock,RB,Bowling Green,Mid-American,receiving,YPR,8.5
+2006,189879,Anthony Harding,RB,Fresno State,Western Athletic,receiving,TD,0
+2006,169297,Clarence Megwa,WR,Boston College,ACC,receiving,LONG,21
+2006,180838,LaTerryal Savoy,WR,Michigan,Big Ten,receiving,YDS,7
+2006,184819,Desmond Gee,WR,Middle Tennessee,Sun Belt,receiving,YDS,351
+2006,184598,Aaron Opelt,QB,Toledo,Mid-American,receiving,YDS,11
+2006,176184,Carlos Singleton,WR,Memphis,Conference USA,receiving,YDS,300
+2006,188925,Taylor Price,WR,Ohio,Mid-American,receiving,REC,9
+2006,161504,Luke Lippincott,RB,Nevada,Western Athletic,receiving,TD,0
+2006,170645,Eugene Jarvis,RB,Kent State,Mid-American,receiving,TD,0
+2006,176655,Durrell Barry,TE,Clemson,ACC,receiving,LONG,32
+2006,172908,Re'quan Boyette,RB,Duke,ACC,receiving,TD,0
+2006,191077,Dennis Morris,TE,Louisiana Tech,Western Athletic,receiving,TD,3
+2006,176126,Eric Decker,WR,Minnesota,Big Ten,receiving,LONG,39
+2006,192038,Jeron Mastrud,TE,Kansas State,Big 12,receiving,LONG,66
+2006,174296,Demetrius McCray,RB,Indiana,Big Ten,receiving,TD,2
+2006,190194,Andrew Robinson,TE,Syracuse,Big East,receiving,YDS,4
+2006,170533,Freddie Barnes,WR,Bowling Green,Mid-American,receiving,YDS,203
+2006,175351,Nnamdi Gwacham,WR,Utah State,Western Athletic,receiving,TD,0
+2006,174660,Dwight Tardy,RB,Washington State,Pac-10,receiving,TD,1
+2006,184139,Chris Buckner,DB,New Mexico State,Western Athletic,receiving,TD,0
+2006,184776,Jason Harper,WR,Temple,FBS Independents,receiving,LONG,67
+2006,191703,Elliott Dix,WR,Florida International,Sun Belt,receiving,YDS,80
+2006,191196,Kordell Young,RB,Rutgers,Big East,receiving,YDS,39
+2006,175351,Nnamdi Gwacham,WR,Utah State,Western Athletic,receiving,REC,1
+2006,173549,Oderick Turner,WR,Pittsburgh,Big East,receiving,TD,8
+2006,191153,Corbin Smiter,WR,Rice,Conference USA,receiving,LONG,32
+2006,173455,David Nelson,WR,Florida,SEC,receiving,REC,5
+2006,178607,Edward Britton,WR,Texas Tech,Big 12,receiving,LONG,20
+2006,177825,Riar Geer,TE,Colorado,Big 12,receiving,YDS,261
+2006,162413,Jordan Shipley,WR,Texas,Big 12,receiving,REC,16
+2006,175303,Barry Turner,DE,Nebraska,Big 12,receiving,YDS,29
+2006,174301,Nick Polk,S,Indiana,Big Ten,receiving,LONG,39
+2006,188813,Wes Lyons,WR,West Virginia,Big East,receiving,REC,4
+2006,183281,Dorin Dickerson,TE,Pittsburgh,Big East,receiving,LONG,5
+2006,174469,Nate Sowers,DB,West Virginia,Big East,receiving,LONG,6
+2006,170594,Sam Williams,DE,Central Michigan,Mid-American,receiving,TD,0
+2006,173479,Rocky Ross,WR,UCF,Conference USA,receiving,TD,2
+2006,175129,Greg Boone,TE,Virginia Tech,ACC,receiving,TD,1
+2006,189708,James Thomas II,QB,UTEP,Conference USA,receiving,YDS,10
+2006,183482,Ben Tate,RB,Auburn,SEC,receiving,YDS,-3
+2006,175129,Greg Boone,TE,Virginia Tech,ACC,receiving,YDS,68
+2006,183234,Emmanuel Moody,RB,USC,Pac-10,receiving,YDS,39
+2006,183351,Taylor Kavanaugh,WR,Oregon State,Pac-10,receiving,REC,1
+2006,175660,Montario Hardesty,RB,Tennessee,SEC,receiving,LONG,22
+2006,187808,Zack Marcum,WR,Troy,Sun Belt,receiving,LONG,2
+2006,187938,DeAnthony White,WR,Eastern Michigan,Mid-American,receiving,YPR,11.7
+2006,191155,Taylor Wardlow,TE,Rice,Conference USA,receiving,TD,1
+2006,170303,John Welch,CB,Rice,Conference USA,receiving,LONG,21
+2006,176392,Brandon LaFell,WR,LSU,SEC,receiving,TD,2
+2006,176287,Erik Lorig,DE,Stanford,Pac-10,receiving,REC,3
+2006,183768,Caz Piurowski,TE,Florida State,ACC,receiving,TD,0
+2006,236616,C.J. Gable,?,USC,Pac-10,receiving,LONG,35
+2006,169525,Joe Tuzze,RB,Akron,Mid-American,receiving,YDS,5
+2006,185013,Marcus Lewis,WR,Northern Illinois,Mid-American,receiving,YPR,17.0
+2006,170086,Marlon Moore,WR,Fresno State,Western Athletic,receiving,YDS,105
+2006,173598,Justin Akers,TE,Baylor,Big 12,receiving,LONG,19
+2006,184839,Baron Batch,RB,Texas Tech,Big 12,receiving,REC,6
+2006,191520,Mike Hague,DB,BYU,Mountain West,receiving,YDS,4
+2006,236616,C.J. Gable,?,USC,Pac-10,receiving,YPR,10.0
+2006,189767,Damian Williams,WR,Arkansas,SEC,receiving,REC,19
+2006,184730,Corey Rabazinski,TE,UCF,Conference USA,receiving,REC,12
+2006,192151,C.J. Spiller,RB,Clemson,ACC,receiving,TD,2
+2006,189748,Ben Cleveland,TE,Arkansas,SEC,receiving,YPR,8.6
+2006,188942,Jermaine Gresham,TE,Oklahoma,Big 12,receiving,YPR,20.1
+2006,173455,David Nelson,WR,Florida,SEC,receiving,TD,0
+2006,184819,Desmond Gee,WR,Middle Tennessee,Sun Belt,receiving,LONG,73
+2006,169397,Kazeem Alli,TE,Cincinnati,Big East,receiving,TD,0
+2006,169397,Kazeem Alli,TE,Cincinnati,Big East,receiving,REC,6
+2006,189952,Dy'Onne Crudup,WR,Temple,FBS Independents,receiving,TD,0
+2006,170586,Dan LeFevour,QB,Central Michigan,Mid-American,receiving,YPR,2.0
+2006,191341,Brandon King,TE,Duke,ACC,receiving,YPR,7.7
+2006,169525,Joe Tuzze,RB,Akron,Mid-American,receiving,REC,1
+2006,191214,Kendrick Lewis,S,Ole Miss,SEC,receiving,TD,0
+2006,184598,Aaron Opelt,QB,Toledo,Mid-American,receiving,YPR,11.0
+2006,170586,Dan LeFevour,QB,Central Michigan,Mid-American,receiving,REC,1
+2006,189229,Jeff Cumberland,WR,Illinois,Big Ten,receiving,YDS,232
+2006,156714,Sam Wheeler,TE,Virginia Tech,ACC,receiving,YDS,199
+2006,173646,Matt Dunham,FB,Florida State,ACC,receiving,REC,2
+2006,191559,Jake Sharp,RB,Kansas,Big 12,receiving,YPR,12.2
+2006,171369,Brandon Williams,CB,Arkansas State,Sun Belt,receiving,REC,0
+2006,188925,Taylor Price,WR,Ohio,Mid-American,receiving,YPR,8.6
+2006,173160,Ben Busbee,TE,South Florida,Big East,receiving,YPR,14.0
+2006,189574,Jarvis Williams,WR,NC State,ACC,receiving,TD,0
+2006,184233,Omar Sawyer,WR,Utah State,Western Athletic,receiving,TD,0
+2006,184416,Jeff Moturi,WR,UTEP,Conference USA,receiving,LONG,7
+2006,170965,Reggie Arnold,RB,Arkansas State,Sun Belt,receiving,YDS,16
+2006,188925,Taylor Price,WR,Ohio,Mid-American,receiving,YDS,77
+2006,186575,Riley Cooper,WR,Florida,SEC,receiving,YPR,23.0
+2006,170650,Derek McBryde,WR,Kent State,Mid-American,receiving,YDS,21
+2006,183321,Dimitri Nance,RB,Arizona State,Pac-10,receiving,REC,2
+2006,173978,Martin Frierson,DB,Georgia Tech,ACC,receiving,TD,0
+2006,169991,Daryl Jones,WR,New Mexico,Mountain West,receiving,LONG,25
+2006,169297,Clarence Megwa,WR,Boston College,ACC,receiving,TD,0
+2006,189977,Quintin Hancock,WR,Tennessee,SEC,receiving,TD,0
+2006,169074,Mike Rinfrette,FB,Wake Forest,ACC,receiving,YDS,22
+2006,174105,Mekell Wesley,WR,San Diego State,Mountain West,receiving,TD,0
+2006,183547,Charles Scott,RB,LSU,SEC,receiving,LONG,16
+2006,189945,Marcus Brown,OL,Temple,FBS Independents,receiving,TD,2
+2006,176745,Matthew Kawulok,FB,San Diego State,Mountain West,receiving,LONG,24
+2006,183226,Vidal Hazelton,WR,USC,Pac-10,receiving,YPR,8.0
+2006,177261,Kerry Meier,WR,Kansas,Big 12,receiving,LONG,5
+2006,174559,Brody Eldridge,TE,Oklahoma,Big 12,receiving,YDS,18
+2006,175407,Tommy Trott,TE,Auburn,SEC,receiving,REC,10
+2006,174469,Nate Sowers,DB,West Virginia,Big East,receiving,REC,1
+2006,175826,Shaun DeWitty,RB,Arizona State,Pac-10,receiving,YPR,11.9
+2006,190477,Jeffrey Solomon,WR,Eastern Washington,Big Sky,receiving,YDS,3
+2006,184190,Courtney Edmonson,WR,Marshall,Conference USA,receiving,LONG,42
+2006,190810,Damion Fletcher,RB,Southern Miss,Conference USA,receiving,YPR,7.9
+2006,190976,Jalal Beauchman,WR,San José State,Western Athletic,receiving,YPR,8.0
+2006,175834,Chris McGaha,WR,Arizona State,Pac-10,receiving,TD,3
+2006,169341,Trey Stross,WR,Iowa,Big Ten,receiving,TD,1
+2006,189879,Anthony Harding,RB,Fresno State,Western Athletic,receiving,YDS,31
+2006,183547,Charles Scott,RB,LSU,SEC,receiving,YDS,24
+2006,174105,Mekell Wesley,WR,San Diego State,Mountain West,receiving,LONG,8
+2006,183797,Colby Erskin,WR,South Florida,Big East,receiving,YPR,14.6
+2006,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,TD,0
+2006,173396,Ed Dickson,TE,Oregon,Pac-10,receiving,REC,4
+2006,190477,Jeffrey Solomon,WR,Eastern Washington,Big Sky,receiving,TD,0
+2006,175399,Gabe McKenzie,TE,Auburn,SEC,receiving,YDS,137
+2006,170303,John Welch,CB,Rice,Conference USA,receiving,REC,4
+2006,189307,Justin Fenty,WR,Baylor,Big 12,receiving,LONG,19
+2006,183340,Howard Croom,TE,Oregon State,Pac-10,receiving,YDS,3
+2006,170697,James Starks,RB,Buffalo,Mid-American,receiving,YDS,226
+2006,148049,Andrew Davis,WR,Troy,Sun Belt,receiving,LONG,28
+2006,189317,Ernest Smith,WR,Baylor,Big 12,receiving,TD,0
+2006,186578,Jarred Fayson,WR,Florida,SEC,receiving,TD,0
+2006,187950,Terrence Austin,WR,UCLA,Pac-10,receiving,YDS,29
+2006,183540,Chris Mitchell,WR,LSU,SEC,receiving,YPR,3.0
+2006,184925,Rob Housler,TE,Florida Atlantic,Sun Belt,receiving,LONG,14
+2006,177864,Darrell McNeal,WR,UL Monroe,Sun Belt,receiving,REC,25
+2006,175594,Gavin Ketchum,WR,UCLA,Pac-10,receiving,REC,5
+2006,183340,Howard Croom,TE,Oregon State,Pac-10,receiving,LONG,3
+2006,170635,Jacory Stone,WR,Eastern Michigan,Mid-American,receiving,YDS,99
+2006,184714,Brandon West,RB,Western Michigan,Mid-American,receiving,YPR,6.0
+2006,189195,Robby Parris,WR,Notre Dame,FBS Independents,receiving,REC,1
+2006,177115,Jeremy Williams,WR,Tulane,Conference USA,receiving,YDS,484
+2006,170747,Matt Stevens,TE,Western Michigan,Mid-American,receiving,YDS,38
+2006,169972,Karsten Sween,QB,Wyoming,Mountain West,receiving,REC,1
+2006,169493,Stephen Williams,WR,Toledo,Mid-American,receiving,YDS,87
+2006,193861,Maxwell Anderson,FB,West Virginia,Big East,receiving,TD,0
+2006,177863,J.J. McCoy,WR,UL Monroe,Sun Belt,receiving,TD,1
+2006,184190,Courtney Edmonson,WR,Marshall,Conference USA,receiving,REC,5
+2006,183563,Brandon Fragger,RB,Nevada,Western Athletic,receiving,YDS,11
+2006,184776,Jason Harper,WR,Temple,FBS Independents,receiving,TD,0
+2006,173479,Rocky Ross,WR,UCF,Conference USA,receiving,YPR,14.8
+2006,183563,Brandon Fragger,RB,Nevada,Western Athletic,receiving,LONG,11
+2006,189918,Rashaud Slaughter,RB,UAB,Conference USA,receiving,LONG,22
+2006,176184,Carlos Singleton,WR,Memphis,Conference USA,receiving,REC,22
+2006,174430,Chris Maragos,DB,Western Michigan,Mid-American,receiving,YPR,8.9
+2006,180838,LaTerryal Savoy,WR,Michigan,Big Ten,receiving,YPR,0
+2006,192058,Cory Jackson,RB,Maryland,ACC,receiving,YPR,11.5
+2006,190976,Jalal Beauchman,WR,San José State,Western Athletic,receiving,TD,0
+2006,170303,John Welch,CB,Rice,Conference USA,receiving,YDS,41
+2006,184339,Cody Beyer,WR,Texas A&M,Big 12,receiving,TD,0
+2006,189307,Justin Fenty,WR,Baylor,Big 12,receiving,REC,19
+2006,173479,Rocky Ross,WR,UCF,Conference USA,receiving,LONG,55
+2006,179767,Atiyyah Henderson,RB,San Diego State,Mountain West,receiving,REC,18
+2006,177414,Mikell Simpson,?,Virginia,ACC,receiving,TD,0
+2006,184190,Courtney Edmonson,WR,Marshall,Conference USA,receiving,TD,1
+2006,184375,Zach Zimmerman,WR,SMU,Conference USA,receiving,YPR,5.0
+2006,192245,Daniel Porter,RB,Louisiana Tech,Western Athletic,receiving,YPR,5.8
+2006,191214,Kendrick Lewis,S,Ole Miss,SEC,receiving,YPR,6.2
+2006,173479,Rocky Ross,WR,UCF,Conference USA,receiving,REC,36
+2006,184416,Jeff Moturi,WR,UTEP,Conference USA,receiving,TD,0
+2006,189965,Steve Maneri,TE,Temple,FBS Independents,receiving,YPR,6.2
+2006,189952,Dy'Onne Crudup,WR,Temple,FBS Independents,receiving,YPR,8.0
+2006,173160,Ben Busbee,TE,South Florida,Big East,receiving,YDS,14
+2006,169265,Andrew Brewer,WR,Northwestern,Big Ten,receiving,YPR,48.0
+2006,191963,Malcolm Lane,WR,Hawai'i,Western Athletic,receiving,LONG,45
+2006,184680,Cornelius Williams,WR,Troy,Sun Belt,receiving,LONG,9
+2006,187938,DeAnthony White,WR,Eastern Michigan,Mid-American,receiving,LONG,38
+2006,170533,Freddie Barnes,WR,Bowling Green,Mid-American,receiving,LONG,31
+2006,190985,Cameron Island,RB,San José State,Western Athletic,receiving,TD,0
+2006,175240,Toney Baker,?,NC State,ACC,receiving,LONG,26
+2006,173455,David Nelson,WR,Florida,SEC,receiving,YDS,76
+2006,170979,Bobby Rome,FB,North Carolina,ACC,receiving,YPR,10.4
+2006,189682,Donald Buckram,RB,UTEP,Conference USA,receiving,TD,1
+2006,173455,David Nelson,WR,Florida,SEC,receiving,YPR,15.2
+2006,188301,Jake Ballard,TE,Ohio State,Big Ten,receiving,LONG,4
+2006,184298,Jacoby Ford,WR,Clemson,ACC,receiving,YPR,10.0
+2006,175671,Austin Rogers,WR,Tennessee,SEC,receiving,REC,5
+2006,176279,Jim Dray,TE,Stanford,Pac-10,receiving,YDS,178
+2006,174559,Brody Eldridge,TE,Oklahoma,Big 12,receiving,LONG,10
+2006,188543,Kyle Adams,QB,Purdue,Big Ten,receiving,TD,1
+2006,178607,Edward Britton,WR,Texas Tech,Big 12,receiving,TD,1
+2006,169440,DaJuane Collins,RB,Toledo,Mid-American,receiving,YDS,53
+2006,187960,Justin Jarvis,WR,Boston College,ACC,receiving,REC,1
+2006,148049,Andrew Davis,WR,Troy,Sun Belt,receiving,TD,2
+2006,170536,Chris Bullock,RB,Bowling Green,Mid-American,receiving,YDS,119
+2006,175826,Shaun DeWitty,RB,Arizona State,Pac-10,receiving,YDS,107
+2006,183797,Colby Erskin,WR,South Florida,Big East,receiving,TD,0
+2006,184389,Rory Cavaille,WR,Oregon,Pac-10,receiving,REC,2
+2006,178008,Dominique Lindsay,RB,East Carolina,Conference USA,receiving,LONG,9
+2006,191703,Elliott Dix,WR,Florida International,Sun Belt,receiving,LONG,18
+2006,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,TD,0
+2006,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,REC,27
+2006,185079,Ryan Wolfe,WR,UNLV,Mountain West,receiving,TD,5
+2006,173514,Madaris Grant,TE,Ball State,Mid-American,receiving,REC,1
+2006,189239,Chris James,WR,Illinois,Big Ten,receiving,REC,5
+2006,170979,Bobby Rome,FB,North Carolina,ACC,receiving,LONG,28
+2006,178786,Chris Gilbert,WR,Houston,Conference USA,receiving,LONG,14
+2006,190541,Austin Yancy,S,Stanford,Pac-10,receiving,LONG,25
+2006,170183,Dwayne Sanders,WR,Nevada,Western Athletic,receiving,YPR,14.8
+2006,190059,Terrell Turner,WR,Arizona,Pac-10,receiving,TD,0
+2006,177383,Howard Morrow,WR,Texas A&M,Big 12,receiving,LONG,28
+2006,170747,Matt Stevens,TE,Western Michigan,Mid-American,receiving,YPR,9.5
+2006,189918,Rashaud Slaughter,RB,UAB,Conference USA,receiving,YPR,7.1
+2006,170084,Isaac Kinter,TE,Fresno State,Western Athletic,receiving,YDS,79
+2006,170084,Isaac Kinter,TE,Fresno State,Western Athletic,receiving,TD,2
+2006,173160,Ben Busbee,TE,South Florida,Big East,receiving,LONG,14
+2006,189195,Robby Parris,WR,Notre Dame,FBS Independents,receiving,LONG,7
+2006,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,LONG,31
+2006,183222,Allen Bradford,?,USC,Pac-10,receiving,YPR,11.0
+2006,191213,Shay Hodge,WR,Ole Miss,SEC,receiving,REC,16
+2006,188942,Jermaine Gresham,TE,Oklahoma,Big 12,receiving,LONG,41
+2006,172872,Michael Moore,?,Georgia,SEC,receiving,TD,0
+2006,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,YDS,126
+2006,169963,Jesson Salyards,TE,Wyoming,Mountain West,receiving,YDS,15
+2006,177856,Mitch Doyle,OL,UL Monroe,Sun Belt,receiving,TD,1
+2006,170084,Isaac Kinter,TE,Fresno State,Western Athletic,receiving,LONG,19
+2006,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,LONG,8
+2006,173549,Oderick Turner,WR,Pittsburgh,Big East,receiving,YDS,660
+2006,160044,Dion Morton,WR,Colorado State,Mountain West,receiving,YPR,25.5
+2006,188524,Toby Gerhart,RB,Stanford,Pac-10,receiving,YPR,8.3
+2006,178759,Alfonso Smith,?,Kentucky,SEC,receiving,LONG,45
+2006,190985,Cameron Island,RB,San José State,Western Athletic,receiving,REC,1
+2006,187806,Justin Brooks,RB,Troy,Sun Belt,receiving,YPR,4.0
+2006,191208,Greg Hardy,DE,Ole Miss,SEC,receiving,TD,1
+2006,173514,Madaris Grant,TE,Ball State,Mid-American,receiving,TD,1
+2006,185013,Marcus Lewis,WR,Northern Illinois,Mid-American,receiving,TD,0
+2006,173139,Matt Grothe,QB,South Florida,Big East,receiving,LONG,14
+2006,188079,Isaac Anderson,WR,Wisconsin,Big Ten,receiving,YPR,9.8
+2006,178759,Alfonso Smith,?,Kentucky,SEC,receiving,YPR,16.0
+2006,191559,Jake Sharp,RB,Kansas,Big 12,receiving,REC,6
+2006,184298,Jacoby Ford,WR,Clemson,ACC,receiving,YDS,120
+2006,175671,Austin Rogers,WR,Tennessee,SEC,receiving,YDS,69
+2006,185621,MiQuale Lewis,?,Ball State,Mid-American,receiving,LONG,11
+2006,177556,John Ellis,FB,Florida International,Sun Belt,receiving,LONG,6
+2006,173646,Matt Dunham,FB,Florida State,ACC,receiving,YDS,10
+2006,162269,Patrick Perry,RB,San José State,Western Athletic,receiving,REC,3
+2006,188698,A.J. Wallace,CB,Penn State,Big Ten,receiving,TD,0
+2006,184922,Willie Floyd,RB,Florida Atlantic,Sun Belt,receiving,YDS,13
+2006,183281,Dorin Dickerson,TE,Pittsburgh,Big East,receiving,YPR,5.0
+2006,173139,Matt Grothe,QB,South Florida,Big East,receiving,YPR,14.0
+2006,170965,Reggie Arnold,RB,Arkansas State,Sun Belt,receiving,YPR,4.0
+2006,170856,Phillip Nevels,?,Louisiana,Sun Belt,receiving,TD,2
+2006,196784,Brandon Minor,RB,Michigan,Big Ten,receiving,TD,0
+2006,171369,Brandon Williams,CB,Arkansas State,Sun Belt,receiving,LONG,3
+2006,189660,Xavier Bowman,WR,Utah State,Western Athletic,receiving,YDS,74
+2006,181058,John Conner,FB,Kentucky,SEC,receiving,YPR,10.5
+2006,170690,Ike Nduka,RB,Buffalo,Mid-American,receiving,TD,0
+2006,169077,Riley Skinner,QB,Wake Forest,ACC,receiving,TD,1
+2006,161504,Luke Lippincott,RB,Nevada,Western Athletic,receiving,YPR,4.1
+2006,169074,Mike Rinfrette,FB,Wake Forest,ACC,receiving,LONG,18
+2006,176655,Durrell Barry,TE,Clemson,ACC,receiving,TD,1
+2006,190810,Damion Fletcher,RB,Southern Miss,Conference USA,receiving,REC,18
+2006,183321,Dimitri Nance,RB,Arizona State,Pac-10,receiving,LONG,10
+2006,184215,Duke Calhoun,WR,Memphis,Conference USA,receiving,YPR,16.2
+2006,175826,Shaun DeWitty,RB,Arizona State,Pac-10,receiving,TD,2
+2006,184190,Courtney Edmonson,WR,Marshall,Conference USA,receiving,YPR,20.8
+2006,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,YPR,6.7
+2006,184389,Rory Cavaille,WR,Oregon,Pac-10,receiving,YPR,6.5
+2006,173632,Zach Lankford,TE,UAB,Conference USA,receiving,YDS,6
+2006,177115,Jeremy Williams,WR,Tulane,Conference USA,receiving,LONG,25
+2006,169265,Andrew Brewer,WR,Northwestern,Big Ten,receiving,YDS,48
+2006,191341,Brandon King,TE,Duke,ACC,receiving,TD,0
+2006,178759,Alfonso Smith,?,Kentucky,SEC,receiving,REC,6
+2006,192151,C.J. Spiller,RB,Clemson,ACC,receiving,YPR,11.4
+2006,189317,Ernest Smith,WR,Baylor,Big 12,receiving,LONG,15
+2006,188524,Toby Gerhart,RB,Stanford,Pac-10,receiving,LONG,16
+2006,169440,DaJuane Collins,RB,Toledo,Mid-American,receiving,LONG,24
+2006,188301,Jake Ballard,TE,Ohio State,Big Ten,receiving,REC,2
+2006,183225,Stanley Havili,FB,USC,Pac-10,receiving,YPR,6.0
+2006,175660,Montario Hardesty,RB,Tennessee,SEC,receiving,YPR,9.0
+2006,191559,Jake Sharp,RB,Kansas,Big 12,receiving,TD,0
+2006,189711,Jason Williams,RB,UTEP,Conference USA,receiving,TD,0
+2006,170091,Chastin West,WR,Fresno State,Western Athletic,receiving,YPR,11.1
+2006,190194,Andrew Robinson,TE,Syracuse,Big East,receiving,REC,1
+2006,180017,Michael Washington,DB,Hawai'i,Western Athletic,receiving,LONG,23
+2006,189276,Brad Kanuch,WR,UConn,Big East,receiving,LONG,45
+2006,190199,Mike Williams,WR,Syracuse,Big East,receiving,REC,24
+2006,183225,Stanley Havili,FB,USC,Pac-10,receiving,YDS,24
+2006,190194,Andrew Robinson,TE,Syracuse,Big East,receiving,LONG,4
+2006,170074,Seyi Ajirotutu,WR,Fresno State,Western Athletic,receiving,TD,0
+2006,191444,Greg Mathews,WR,Michigan,Big Ten,receiving,REC,7
+2006,189239,Chris James,WR,Illinois,Big Ten,receiving,YDS,76
+2006,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,REC,1
+2006,185079,Ryan Wolfe,WR,UNLV,Mountain West,receiving,YPR,16.6
+2006,188315,Ray Small,WR,Ohio State,Big Ten,receiving,REC,8
+2006,183335,Kyle Williams,WR,Arizona State,Pac-10,receiving,YDS,87
+2006,191155,Taylor Wardlow,TE,Rice,Conference USA,receiving,YDS,142
+2006,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,TD,0
+2006,162413,Jordan Shipley,WR,Texas,Big 12,receiving,YPR,14.3
+2006,170941,Michael Smith,?,Arkansas,SEC,receiving,LONG,3
+2006,183945,Jaycen Taylor,RB,Purdue,Big Ten,receiving,REC,26
+2006,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,YDS,47
+2006,189239,Chris James,WR,Illinois,Big Ten,receiving,LONG,47
+2006,183340,Howard Croom,TE,Oregon State,Pac-10,receiving,YPR,3.0
+2006,183547,Charles Scott,RB,LSU,SEC,receiving,TD,0
+2006,173649,Richard Goodman,WR,Florida State,ACC,receiving,LONG,22
+2006,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,REC,1
+2006,188942,Jermaine Gresham,TE,Oklahoma,Big 12,receiving,YDS,161
+2006,191010,Anthony Allen,RB,Louisville,Big East,receiving,LONG,24
+2006,175407,Tommy Trott,TE,Auburn,SEC,receiving,TD,2
+2006,184184,Cody Slate,TE,Marshall,Conference USA,receiving,YDS,684
+2006,190675,Moe Brown,WR,South Carolina,SEC,receiving,TD,0
+2006,189965,Steve Maneri,TE,Temple,FBS Independents,receiving,TD,1
+2006,184924,Avery Holley,WR,Florida Atlantic,Sun Belt,receiving,YPR,12.4
+2006,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,YPR,6.8
+2006,170074,Seyi Ajirotutu,WR,Fresno State,Western Athletic,receiving,YPR,8.5
+2006,180093,Rodelin Anthony,WR,UNLV,Mountain West,receiving,YDS,215
+2006,169294,Rich Gunnell,WR,Boston College,ACC,receiving,YDS,97
+2006,190976,Jalal Beauchman,WR,San José State,Western Athletic,receiving,LONG,8
+2006,170616,Terrence Blevins,RB,Eastern Michigan,Mid-American,receiving,YDS,8
+2006,191520,Mike Hague,DB,BYU,Mountain West,receiving,REC,1
+2006,169074,Mike Rinfrette,FB,Wake Forest,ACC,receiving,REC,2
+2006,184905,Bryant Seidle,LB,North Texas,Sun Belt,receiving,LONG,10
+2006,171345,J.T. Jordan,TE,Arkansas State,Sun Belt,receiving,REC,3
+2006,184283,Phil Garner,WR,Kent State,Mid-American,receiving,REC,6
+2006,176287,Erik Lorig,DE,Stanford,Pac-10,receiving,YDS,21
+2006,169230,Marquis Hamilton,WR,Iowa State,Big 12,receiving,YDS,68
+2006,190539,Richard Sherman,CB,Stanford,Pac-10,receiving,YDS,581
+2006,184215,Duke Calhoun,WR,Memphis,Conference USA,receiving,TD,6
+2006,183237,Travon Patterson,WR,USC,Pac-10,receiving,YPR,21.0
+2006,188543,Kyle Adams,QB,Purdue,Big Ten,receiving,LONG,25
+2006,192245,Daniel Porter,RB,Louisiana Tech,Western Athletic,receiving,TD,1
+2006,188951,Adron Tennell,WR,Oklahoma,Big 12,receiving,TD,0
+2006,175839,Brandon Smith,WR,Arizona State,Pac-10,receiving,YDS,167
+2006,191520,Mike Hague,DB,BYU,Mountain West,receiving,LONG,4
+2006,172872,Michael Moore,?,Georgia,SEC,receiving,REC,2
+2006,191139,Toren Dixon,WR,Rice,Conference USA,receiving,YPR,8.0
+2006,191153,Corbin Smiter,WR,Rice,Conference USA,receiving,YDS,96
+2006,170767,Cortez Gent,WR,Florida Atlantic,Sun Belt,receiving,REC,6
+2006,169341,Trey Stross,WR,Iowa,Big Ten,receiving,YPR,14.5
+2006,189559,Donald Bowens,WR,NC State,ACC,receiving,YDS,200
+2006,180093,Rodelin Anthony,WR,UNLV,Mountain West,receiving,REC,15
+2006,191208,Greg Hardy,DE,Ole Miss,SEC,receiving,REC,1
+2006,179360,Brandon Perez,FB,New Mexico State,Western Athletic,receiving,YDS,15
+2006,157491,Dustin Woods,WR,Miami (OH),Mid-American,receiving,TD,4
+2006,180838,LaTerryal Savoy,WR,Michigan,Big Ten,receiving,REC,0
+2006,184339,Cody Beyer,WR,Texas A&M,Big 12,receiving,REC,1
+2006,174448,Carmen Connolly,WR,West Virginia,Big East,receiving,YDS,3
+2006,188315,Ray Small,WR,Ohio State,Big Ten,receiving,TD,1
+2006,170881,Michael Cannon,WR,Middle Tennessee,Sun Belt,receiving,YDS,19
+2006,183526,Richard Dickson,TE,LSU,SEC,receiving,YPR,16.0
+2006,190419,Jamar Bryant,WR,East Carolina,Conference USA,receiving,YPR,9.8
+2006,177359,Emmanuel Sanders,WR,SMU,Conference USA,receiving,TD,9
+2006,187806,Justin Brooks,RB,Troy,Sun Belt,receiving,YDS,4
+2006,174559,Brody Eldridge,TE,Oklahoma,Big 12,receiving,TD,0
+2006,175602,Logan Paulsen,TE,UCLA,Pac-10,receiving,YPR,12.3
+2006,180299,Rusty Smith,QB,Florida Atlantic,Sun Belt,receiving,YPR,7.0
+2006,189276,Brad Kanuch,WR,UConn,Big East,receiving,REC,13
+2006,162413,Jordan Shipley,WR,Texas,Big 12,receiving,LONG,56
+2006,188951,Adron Tennell,WR,Oklahoma,Big 12,receiving,YDS,26
+2006,184190,Courtney Edmonson,WR,Marshall,Conference USA,receiving,YDS,104
+2006,169991,Daryl Jones,WR,New Mexico,Mountain West,receiving,TD,0
+2006,183234,Emmanuel Moody,RB,USC,Pac-10,receiving,LONG,33
+2006,189887,Lonyae Miller,RB,Fresno State,Western Athletic,receiving,REC,3
+2006,189559,Donald Bowens,WR,NC State,ACC,receiving,LONG,46
+2006,183226,Vidal Hazelton,WR,USC,Pac-10,receiving,YDS,8
+2006,173632,Zach Lankford,TE,UAB,Conference USA,receiving,TD,0
+2006,184339,Cody Beyer,WR,Texas A&M,Big 12,receiving,YPR,7.0
+2006,191583,Danario Alexander,WR,Missouri,Big 12,receiving,YDS,251
+2006,170747,Matt Stevens,TE,Western Michigan,Mid-American,receiving,TD,1
+2006,176155,Jay Thomas,RB,Minnesota,Big Ten,receiving,LONG,49
+2006,170693,Alex Pierre,WR,Buffalo,Mid-American,receiving,TD,0
+2006,169651,Maurice Grinter,TE,Kentucky,SEC,receiving,YDS,18
+2006,175387,Montez Billings,WR,Auburn,SEC,receiving,YDS,47
+2006,170084,Isaac Kinter,TE,Fresno State,Western Athletic,receiving,YPR,7.9
+2006,171345,J.T. Jordan,TE,Arkansas State,Sun Belt,receiving,YDS,26
+2006,187806,Justin Brooks,RB,Troy,Sun Belt,receiving,LONG,4
+2006,173139,Matt Grothe,QB,South Florida,Big East,receiving,REC,1
+2006,183554,Keiland Williams,RB,LSU,SEC,receiving,LONG,12
+2006,173635,Sylvester Mencer,WR,UAB,Conference USA,receiving,YDS,400
+2006,191214,Kendrick Lewis,S,Ole Miss,SEC,receiving,LONG,14
+2006,173558,Marshay Green,CB,Ole Miss,SEC,receiving,YPR,9.2
+2006,170856,Phillip Nevels,?,Louisiana,Sun Belt,receiving,LONG,17
+2006,189887,Lonyae Miller,RB,Fresno State,Western Athletic,receiving,YPR,10.0
+2006,189559,Donald Bowens,WR,NC State,ACC,receiving,REC,16
+2006,177414,Mikell Simpson,?,Virginia,ACC,receiving,YPR,12.0
+2006,169230,Marquis Hamilton,WR,Iowa State,Big 12,receiving,LONG,20
+2006,188388,Dexter Taylor,DB,Tulsa,Conference USA,receiving,REC,2
+2006,197845,Louis Lee,WR,Louisiana,Sun Belt,receiving,YDS,64
+2006,170635,Jacory Stone,WR,Eastern Michigan,Mid-American,receiving,REC,13
+2006,173978,Martin Frierson,DB,Georgia Tech,ACC,receiving,LONG,10
+2006,170617,John Bonner,TE,Eastern Michigan,Mid-American,receiving,REC,7
+2006,169294,Rich Gunnell,WR,Boston College,ACC,receiving,YPR,12.1
+2006,191444,Greg Mathews,WR,Michigan,Big Ten,receiving,LONG,22
+2006,174747,Richie Brockel,TE,Boise State,Western Athletic,receiving,YPR,10.0
+2006,174105,Mekell Wesley,WR,San Diego State,Mountain West,receiving,REC,4
+2006,185799,McKay Jacobson,WR,BYU,Mountain West,receiving,TD,3
+2006,195497,Brandon Thompkins,WR,Arkansas State,Sun Belt,receiving,YPR,11.1
+2006,177856,Mitch Doyle,OL,UL Monroe,Sun Belt,receiving,LONG,11
+2006,191216,Dexter McCluster,WR,Ole Miss,SEC,receiving,YPR,15.5
+2006,183554,Keiland Williams,RB,LSU,SEC,receiving,YDS,14
+2006,190183,Delone Carter,RB,Syracuse,Big East,receiving,LONG,15
+2006,172872,Michael Moore,?,Georgia,SEC,receiving,YPR,18.0
+2006,170533,Freddie Barnes,WR,Bowling Green,Mid-American,receiving,TD,2
+2006,175641,Ben Hendy,TE,Temple,FBS Independents,receiving,YPR,8.5
+2006,175240,Toney Baker,?,NC State,ACC,receiving,YDS,177
+2006,174296,Demetrius McCray,RB,Indiana,Big Ten,receiving,LONG,43
+2006,173646,Matt Dunham,FB,Florida State,ACC,receiving,YPR,5.0
+2006,190976,Jalal Beauchman,WR,San José State,Western Athletic,receiving,REC,2
+2006,189276,Brad Kanuch,WR,UConn,Big East,receiving,TD,1
+2006,175399,Gabe McKenzie,TE,Auburn,SEC,receiving,TD,1
+2006,184680,Cornelius Williams,WR,Troy,Sun Belt,receiving,YPR,5.3
+2006,169230,Marquis Hamilton,WR,Iowa State,Big 12,receiving,YPR,11.3
+2006,191444,Greg Mathews,WR,Michigan,Big Ten,receiving,YPR,9.7
+2006,175351,Nnamdi Gwacham,WR,Utah State,Western Athletic,receiving,LONG,16
+2006,175641,Ben Hendy,TE,Temple,FBS Independents,receiving,LONG,11
+2006,173549,Oderick Turner,WR,Pittsburgh,Big East,receiving,YPR,15.0
+2006,172908,Re'quan Boyette,RB,Duke,ACC,receiving,YPR,5.4
+2006,174747,Richie Brockel,TE,Boise State,Western Athletic,receiving,LONG,12
+2006,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,YPR,8.0
+2006,170074,Seyi Ajirotutu,WR,Fresno State,Western Athletic,receiving,LONG,17
+2006,184819,Desmond Gee,WR,Middle Tennessee,Sun Belt,receiving,YPR,13.0
+2006,236616,C.J. Gable,?,USC,Pac-10,receiving,TD,0
+2006,188925,Taylor Price,WR,Ohio,Mid-American,receiving,LONG,27
+2006,192038,Jeron Mastrud,TE,Kansas State,Big 12,receiving,YDS,235
+2006,177359,Emmanuel Sanders,WR,SMU,Conference USA,receiving,YDS,605
+2006,183768,Caz Piurowski,TE,Florida State,ACC,receiving,YDS,55
+2006,189952,Dy'Onne Crudup,WR,Temple,FBS Independents,receiving,REC,2
+2006,169202,Kevin Grady,RB,Michigan,Big Ten,receiving,REC,1
+2006,191010,Anthony Allen,RB,Louisville,Big East,receiving,YPR,12.0
+2006,176655,Durrell Barry,TE,Clemson,ACC,receiving,YPR,20.5
+2006,188711,Ray Fisher,CB,Indiana,Big Ten,receiving,REC,24
+2006,191583,Danario Alexander,WR,Missouri,Big 12,receiving,LONG,74
+2006,170747,Matt Stevens,TE,Western Michigan,Mid-American,receiving,LONG,18
+2006,189767,Damian Williams,WR,Arkansas,SEC,receiving,YPR,12.4
+2006,169065,Kevin Harris,RB,Wake Forest,ACC,receiving,YPR,1.2
+2006,179767,Atiyyah Henderson,RB,San Diego State,Mountain West,receiving,YDS,78
+2006,169337,Tony Moeaki,TE,Iowa,Big Ten,receiving,YPR,12.7
+2006,170590,Allen Ollenburger,OL,Central Michigan,Mid-American,receiving,YDS,64
+2006,175303,Barry Turner,DE,Nebraska,Big 12,receiving,REC,1
+2006,189749,London Crawford,WR,Arkansas,SEC,receiving,REC,4
+2006,184418,Tufick Shadrawy,WR,UTEP,Conference USA,receiving,YDS,4
+2006,187960,Justin Jarvis,WR,Boston College,ACC,receiving,YDS,12
+2006,170769,Jamari Grant,TE,Florida Atlantic,Sun Belt,receiving,YPR,11.3
+2006,173139,Matt Grothe,QB,South Florida,Big East,receiving,YDS,14
+2006,185621,MiQuale Lewis,?,Ball State,Mid-American,receiving,YPR,7.6
+2006,176279,Jim Dray,TE,Stanford,Pac-10,receiving,LONG,19
+2006,191598,Jared Perry,WR,Missouri,Big 12,receiving,REC,37
+2006,176155,Jay Thomas,RB,Minnesota,Big Ten,receiving,REC,1
+2006,174660,Dwight Tardy,RB,Washington State,Pac-10,receiving,REC,17
+2006,176279,Jim Dray,TE,Stanford,Pac-10,receiving,TD,1
+2006,175599,Ryan Moya,TE,UCLA,Pac-10,receiving,TD,1
+2006,189682,Donald Buckram,RB,UTEP,Conference USA,receiving,YPR,18.2
+2006,183554,Keiland Williams,RB,LSU,SEC,receiving,TD,0
+2006,189918,Rashaud Slaughter,RB,UAB,Conference USA,receiving,TD,0
+2006,191139,Toren Dixon,WR,Rice,Conference USA,receiving,LONG,12
+2006,160044,Dion Morton,WR,Colorado State,Mountain West,receiving,TD,0
+2006,191718,Ashlyn Parker,DB,Florida International,Sun Belt,receiving,REC,23
+2006,179360,Brandon Perez,FB,New Mexico State,Western Athletic,receiving,REC,4
+2006,184139,Chris Buckner,DB,New Mexico State,Western Athletic,receiving,REC,23
+2006,177825,Riar Geer,TE,Colorado,Big 12,receiving,YPR,10.9
+2006,176745,Matthew Kawulok,FB,San Diego State,Mountain West,receiving,YPR,13.2
+2006,173514,Madaris Grant,TE,Ball State,Mid-American,receiving,YDS,1
+2006,190810,Damion Fletcher,RB,Southern Miss,Conference USA,receiving,TD,0
+2006,169755,Ryan Williams,?,Air Force,Mountain West,receiving,TD,0
+2006,176752,Jon Toledo,WR,San Diego State,Mountain West,receiving,LONG,7
+2006,170690,Ike Nduka,RB,Buffalo,Mid-American,receiving,YDS,13
+2006,189749,London Crawford,WR,Arkansas,SEC,receiving,TD,2
+2006,173514,Madaris Grant,TE,Ball State,Mid-American,receiving,YPR,1.0
+2006,188524,Toby Gerhart,RB,Stanford,Pac-10,receiving,YDS,124
+2006,189317,Ernest Smith,WR,Baylor,Big 12,receiving,REC,6
+2006,180116,Renan Saint Preux,WR,UNLV,Mountain West,receiving,REC,16
+2006,170594,Sam Williams,DE,Central Michigan,Mid-American,receiving,YDS,120
+2006,169397,Kazeem Alli,TE,Cincinnati,Big East,receiving,LONG,29
+2006,184652,Justin Bray,DB,Troy,Sun Belt,receiving,TD,1
+2006,191139,Toren Dixon,WR,Rice,Conference USA,receiving,TD,0
+2006,171369,Brandon Williams,CB,Arkansas State,Sun Belt,receiving,TD,0
+2006,176184,Carlos Singleton,WR,Memphis,Conference USA,receiving,YPR,13.6
+2006,184375,Zach Zimmerman,WR,SMU,Conference USA,receiving,REC,1
+2006,175611,Ryan Christian,?,TCU,Mountain West,receiving,YDS,6
+2006,183234,Emmanuel Moody,RB,USC,Pac-10,receiving,YPR,13.0
+2006,171369,Brandon Williams,CB,Arkansas State,Sun Belt,receiving,YPR,0
+2006,161504,Luke Lippincott,RB,Nevada,Western Athletic,receiving,LONG,21
+2006,183775,Brandon Warren,WR,Florida State,ACC,receiving,TD,1
+2006,189952,Dy'Onne Crudup,WR,Temple,FBS Independents,receiving,YDS,16
+2006,184730,Corey Rabazinski,TE,UCF,Conference USA,receiving,LONG,28
+2006,172921,Norman Gee,TE,Duke,ACC,receiving,LONG,12
+2006,174444,Jeremy Bruce,WR,West Virginia,Big East,receiving,REC,5
+2006,184514,Tyrone Pronty,WR,Bowling Green,Mid-American,receiving,LONG,10
+2006,174296,Demetrius McCray,RB,Indiana,Big Ten,receiving,REC,8
+2006,169525,Joe Tuzze,RB,Akron,Mid-American,receiving,LONG,5
+2006,183335,Kyle Williams,WR,Arizona State,Pac-10,receiving,REC,4
+2006,170685,Brett Hamlin,WR,Buffalo,Mid-American,receiving,LONG,14
+2006,184008,Greg Bolling,WR,Wyoming,Mountain West,receiving,LONG,0
+2006,189229,Jeff Cumberland,WR,Illinois,Big Ten,receiving,TD,1
+2006,176279,Jim Dray,TE,Stanford,Pac-10,receiving,REC,19
+2006,190812,Tory Harrison,RB,Southern Miss,Conference USA,receiving,YPR,-4.0
+2006,175247,Jamelle Eugene,?,NC State,ACC,receiving,TD,1
+2006,183540,Chris Mitchell,WR,LSU,SEC,receiving,YDS,3
+2006,236616,C.J. Gable,?,USC,Pac-10,receiving,YDS,90
+2006,184839,Baron Batch,RB,Texas Tech,Big 12,receiving,YDS,41
+2006,184283,Phil Garner,WR,Kent State,Mid-American,receiving,LONG,21
+2006,190419,Jamar Bryant,WR,East Carolina,Conference USA,receiving,YDS,108
+2006,173632,Zach Lankford,TE,UAB,Conference USA,receiving,LONG,6
+2006,189574,Jarvis Williams,WR,NC State,ACC,receiving,REC,2
+2006,169972,Karsten Sween,QB,Wyoming,Mountain West,receiving,YPR,1.0
+2006,184652,Justin Bray,DB,Troy,Sun Belt,receiving,REC,10
+2006,190059,Terrell Turner,WR,Arizona,Pac-10,receiving,LONG,7
+2006,188079,Isaac Anderson,WR,Wisconsin,Big Ten,receiving,LONG,20
+2006,180299,Rusty Smith,QB,Florida Atlantic,Sun Belt,receiving,TD,0
+2006,169294,Rich Gunnell,WR,Boston College,ACC,receiving,TD,0
+2006,174660,Dwight Tardy,RB,Washington State,Pac-10,receiving,LONG,23
+2006,175611,Ryan Christian,?,TCU,Mountain West,receiving,TD,0
+2006,189945,Marcus Brown,OL,Temple,FBS Independents,receiving,YPR,4.7
+2006,173549,Oderick Turner,WR,Pittsburgh,Big East,receiving,LONG,72
+2006,192171,Michael Palmer,TE,Clemson,ACC,receiving,YPR,4.8
+2006,174448,Carmen Connolly,WR,West Virginia,Big East,receiving,YPR,3.0
+2006,169230,Marquis Hamilton,WR,Iowa State,Big 12,receiving,REC,6
+2006,192245,Daniel Porter,RB,Louisiana Tech,Western Athletic,receiving,YDS,52
+2006,188301,Jake Ballard,TE,Ohio State,Big Ten,receiving,TD,1
+2006,179750,Ryan Franzoy,TE,New Mexico State,Western Athletic,receiving,LONG,5
+2006,174301,Nick Polk,S,Indiana,Big Ten,receiving,TD,1
+2006,190183,Delone Carter,RB,Syracuse,Big East,receiving,REC,9
+2006,170693,Alex Pierre,WR,Buffalo,Mid-American,receiving,YPR,11.7
+2006,179360,Brandon Perez,FB,New Mexico State,Western Athletic,receiving,TD,0
+2006,184776,Jason Harper,WR,Temple,FBS Independents,receiving,YPR,11.0
+2006,183694,Sam Shields,DB,Miami,ACC,receiving,YPR,13.5
+2006,171369,Brandon Williams,CB,Arkansas State,Sun Belt,receiving,YDS,3
+2006,170625,Dontayo Gage,WR,Eastern Michigan,Mid-American,receiving,LONG,16
+2006,170781,William Rose,RB,Florida Atlantic,Sun Belt,receiving,YPR,5.0
+2006,191208,Greg Hardy,DE,Ole Miss,SEC,receiving,YPR,23.0
+2006,178607,Edward Britton,WR,Texas Tech,Big 12,receiving,REC,10
+2006,156714,Sam Wheeler,TE,Virginia Tech,ACC,receiving,REC,13
+2006,175399,Gabe McKenzie,TE,Auburn,SEC,receiving,REC,13
+2006,183687,Javarris James,RB,Miami,ACC,receiving,YDS,200
+2006,170979,Bobby Rome,FB,North Carolina,ACC,receiving,YDS,83
+2006,170635,Jacory Stone,WR,Eastern Michigan,Mid-American,receiving,LONG,23
+2006,172908,Re'quan Boyette,RB,Duke,ACC,receiving,YDS,49
+2006,175834,Chris McGaha,WR,Arizona State,Pac-10,receiving,REC,16
+2006,185162,Lucas Miller,WR,Arkansas,SEC,receiving,LONG,19
+2006,170677,Andre Bratton,RB,Miami (OH),Mid-American,receiving,YPR,4.3
+2006,170086,Marlon Moore,WR,Fresno State,Western Athletic,receiving,LONG,75
+2006,169397,Kazeem Alli,TE,Cincinnati,Big East,receiving,YPR,13.5
+2006,192244,Keith Toston,RB,Oklahoma State,Big 12,receiving,YDS,92
+2006,170660,Mark Woodson,WR,Kent State,Mid-American,receiving,TD,0
+2006,184598,Aaron Opelt,QB,Toledo,Mid-American,receiving,REC,1
+2006,190812,Tory Harrison,RB,Southern Miss,Conference USA,receiving,YDS,-8
+2006,184819,Desmond Gee,WR,Middle Tennessee,Sun Belt,receiving,TD,3
+2006,183226,Vidal Hazelton,WR,USC,Pac-10,receiving,LONG,8
+2006,179750,Ryan Franzoy,TE,New Mexico State,Western Athletic,receiving,YPR,5.0
+2006,170769,Jamari Grant,TE,Florida Atlantic,Sun Belt,receiving,YDS,135
+2006,157491,Dustin Woods,WR,Miami (OH),Mid-American,receiving,YPR,20.2

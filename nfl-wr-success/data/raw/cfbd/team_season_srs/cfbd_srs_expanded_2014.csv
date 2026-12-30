@@ -1,0 +1,253 @@
+year,team,classification,conference,division,ranking,rating
+2014,Alabama,fbs,SEC,West,1,23.5
+2014,Oregon,fbs,Pac-12,North,2,22.9
+2014,TCU,fbs,Big 12,,3,22.6
+2014,Georgia,fbs,SEC,East,4,22.3
+2014,Ohio State,fbs,Big Ten,East,5,21.2
+2014,Ole Miss,fbs,SEC,West,6,19.6
+2014,Baylor,fbs,Big 12,,6,19.6
+2014,Auburn,fbs,SEC,West,8,18.1
+2014,Arkansas,fbs,SEC,West,8,18.1
+2014,Michigan State,fbs,Big Ten,East,10,17.8
+2014,Mississippi State,fbs,SEC,West,11,16.6
+2014,Kansas State,fbs,Big 12,,12,16.2
+2014,Georgia Tech,fbs,ACC,Coastal,13,16.1
+2014,LSU,fbs,SEC,West,14,14.9
+2014,USC,fbs,Pac-12,South,15,14.3
+2014,Wisconsin,fbs,Big Ten,West,16,13.8
+2014,Missouri,fbs,SEC,East,17,13.7
+2014,Clemson,fbs,ACC,Atlantic,18,13.5
+2014,Oklahoma,fbs,Big 12,,18,13.5
+2014,UCLA,fbs,Pac-12,South,20,13.4
+2014,Stanford,fbs,Pac-12,North,21,13.3
+2014,Texas A&M,fbs,SEC,West,22,12.6
+2014,Florida State,fbs,ACC,Atlantic,23,12.5
+2014,Tennessee,fbs,SEC,East,24,11.7
+2014,Marshall,fbs,Conference USA,East,25,11.4
+2014,Arizona State,fbs,Pac-12,South,26,11.2
+2014,Florida,fbs,SEC,East,27,11.0
+2014,West Virginia,fbs,Big 12,,28,10.6
+2014,Utah,fbs,Pac-12,South,29,10.3
+2014,Louisville,fbs,ACC,Atlantic,29,10.3
+2014,Nebraska,fbs,Big Ten,West,31,10.2
+2014,Boise State,fbs,Mountain West,Mountain,32,8.5
+2014,Notre Dame,fbs,FBS Independents,,33,8.1
+2014,Arizona,fbs,Pac-12,South,34,8.0
+2014,Miami,fbs,ACC,Coastal,35,7.4
+2014,Memphis,fbs,American Athletic,,35,7.4
+2014,South Carolina,fbs,SEC,East,37,7.3
+2014,Minnesota,fbs,Big Ten,West,38,6.2
+2014,Washington,fbs,Pac-12,North,38,6.2
+2014,Duke,fbs,ACC,Coastal,38,6.2
+2014,Virginia Tech,fbs,ACC,Coastal,41,6.1
+2014,Louisiana Tech,fbs,Conference USA,West,41,6.1
+2014,Texas,fbs,Big 12,,43,5.5
+2014,Boston College,fbs,ACC,Atlantic,44,5.3
+2014,Virginia,fbs,ACC,Coastal,45,4.9
+2014,Pittsburgh,fbs,ACC,Coastal,46,4.4
+2014,East Carolina,fbs,American Athletic,,47,3.3
+2014,Iowa,fbs,Big Ten,West,48,3.1
+2014,Kentucky,fbs,SEC,East,48,3.1
+2014,BYU,fbs,FBS Independents,,50,2.7
+2014,NC State,fbs,ACC,Atlantic,50,2.7
+2014,Colorado State,fbs,Mountain West,Mountain,50,2.7
+2014,Maryland,fbs,Big Ten,East,53,2.6
+2014,North Dakota State,fcs,MVFC,,54,2.0
+2014,California,fbs,Pac-12,North,55,1.8
+2014,Utah State,fbs,Mountain West,Mountain,56,1.7
+2014,Cincinnati,fbs,American Athletic,,56,1.7
+2014,Oklahoma State,fbs,Big 12,,58,1.6
+2014,Penn State,fbs,Big Ten,East,59,1.5
+2014,UCF,fbs,American Athletic,,60,1.0
+2014,Georgia Southern,fbs,Sun Belt,,61,0.9
+2014,Michigan,fbs,Big Ten,East,62,0.7
+2014,Western Kentucky,fbs,Conference USA,East,63,0.1
+2014,Houston,fbs,American Athletic,,64,-0.1
+2014,Rutgers,fbs,Big Ten,East,65,-0.2
+2014,Northwestern,fbs,Big Ten,West,65,-0.2
+2014,Navy,fbs,FBS Independents,,67,-0.5
+2014,Toledo,fbs,Mid-American,West,68,-1.3
+2014,North Carolina,fbs,ACC,Coastal,69,-1.4
+2014,Northern Illinois,fbs,Mid-American,West,70,-1.9
+2014,Northern Iowa,fcs,MVFC,,71,-2.2
+2014,Temple,fbs,American Athletic,,72,-2.5
+2014,UAB,fbs,Conference USA,East,72,-2.5
+2014,Air Force,fbs,Mountain West,Mountain,74,-2.6
+2014,Illinois State,fcs,MVFC,,74,-2.6
+2014,Washington State,fbs,Pac-12,North,76,-2.7
+2014,Rice,fbs,Conference USA,West,77,-2.9
+2014,Texas Tech,fbs,Big 12,,78,-3.0
+2014,Western Michigan,fbs,Mid-American,West,79,-3.1
+2014,San Diego State,fbs,Mountain West,West,80,-3.6
+2014,Arkansas State,fbs,Sun Belt,,80,-3.6
+2014,Nevada,fbs,Mountain West,West,80,-3.6
+2014,Oregon State,fbs,Pac-12,North,83,-3.7
+2014,Louisiana,fbs,Sun Belt,,83,-3.7
+2014,Illinois,fbs,Big Ten,West,85,-4.5
+2014,Indiana,fbs,Big Ten,East,86,-4.9
+2014,South Dakota State,fcs,MVFC,,87,-5.2
+2014,Syracuse,fbs,ACC,Atlantic,87,-5.2
+2014,Colorado,fbs,Pac-12,South,87,-5.2
+2014,Iowa State,fbs,Big 12,,90,-5.8
+2014,Central Michigan,fbs,Mid-American,West,91,-5.9
+2014,UTEP,fbs,Conference USA,West,91,-5.9
+2014,Purdue,fbs,Big Ten,West,93,-6.1
+2014,Chattanooga,fcs,Southern,,94,-6.4
+2014,Middle Tennessee,fbs,Conference USA,East,95,-6.6
+2014,Coastal Carolina,fcs,Big South,,96,-7.5
+2014,App State,fbs,Sun Belt,,97,-7.7
+2014,Kansas,fbs,Big 12,,97,-7.7
+2014,Texas State,fbs,Sun Belt,,99,-8.0
+2014,New Hampshire,fcs,CAA,,100,-8.7
+2014,Vanderbilt,fbs,SEC,East,101,-8.8
+2014,Fresno State,fbs,Mountain West,West,102,-8.9
+2014,Florida International,fbs,Conference USA,East,103,-9.0
+2014,Eastern Washington,fcs,Big Sky,,103,-9.0
+2014,Indiana State,fcs,MVFC,,105,-9.6
+2014,South Alabama,fbs,Sun Belt,,105,-9.6
+2014,Ball State,fbs,Mid-American,West,107,-9.8
+2014,Bowling Green,fbs,Mid-American,East,108,-10.0
+2014,Villanova,fcs,CAA,,109,-10.3
+2014,Wyoming,fbs,Mountain West,Mountain,109,-10.3
+2014,UL Monroe,fbs,Sun Belt,,111,-10.6
+2014,Florida Atlantic,fbs,Conference USA,East,112,-10.7
+2014,Hawai'i,fbs,Mountain West,West,113,-10.8
+2014,Old Dominion,fbs,Conference USA,East,114,-11.0
+2014,Akron,fbs,Mid-American,East,115,-11.1
+2014,Jacksonville State,fcs,OVC,,115,-11.1
+2014,Wake Forest,fbs,ACC,Atlantic,117,-11.4
+2014,UTSA,fbs,Conference USA,West,118,-11.8
+2014,New Mexico,fbs,Mountain West,Mountain,119,-11.9
+2014,Buffalo,fbs,Mid-American,East,120,-12.0
+2014,Samford,fcs,Southern,,120,-12.0
+2014,SE Louisiana,fcs,Southland,,122,-12.3
+2014,Southern Illinois,fcs,MVFC,,123,-12.5
+2014,Ohio,fbs,Mid-American,East,124,-12.6
+2014,Sam Houston,fcs,Southland,,124,-12.6
+2014,Tulane,fbs,American Athletic,,126,-12.9
+2014,South Florida,fbs,American Athletic,,127,-13.0
+2014,San José State,fbs,Mountain West,West,128,-13.2
+2014,Idaho State,fcs,Big Sky,,128,-13.2
+2014,Youngstown State,fcs,MVFC,,128,-13.2
+2014,Southern Miss,fbs,Conference USA,West,131,-13.4
+2014,Massachusetts,fbs,Mid-American,East,132,-13.7
+2014,North Texas,fbs,Conference USA,West,133,-13.8
+2014,Missouri State,fcs,MVFC,,134,-13.9
+2014,Liberty,fcs,Big South,,135,-14.3
+2014,Montana,fcs,Big Sky,,136,-14.7
+2014,Fordham,fcs,Patriot,,137,-14.8
+2014,Western Illinois,fcs,MVFC,,138,-15.0
+2014,Kent State,fbs,Mid-American,East,139,-15.5
+2014,Army,fbs,FBS Independents,,140,-15.8
+2014,Miami (OH),fbs,Mid-American,East,141,-16.0
+2014,Tulsa,fbs,American Athletic,,142,-16.2
+2014,Northwestern State,fcs,Southland,,143,-16.6
+2014,Western Carolina,fcs,Southern,,144,-16.9
+2014,Troy,fbs,Sun Belt,,145,-17.2
+2014,Charleston Southern,fcs,Big South,,146,-17.6
+2014,Eastern Illinois,fcs,OVC,,147,-17.8
+2014,McNeese,fcs,Southland,,148,-17.9
+2014,Wofford,fcs,Southern,,149,-18.0
+2014,Stephen F. Austin,fcs,Southland,,150,-18.4
+2014,Harvard,fcs,Ivy,,151,-18.5
+2014,Richmond,fcs,CAA,,151,-18.5
+2014,Cal Poly,fcs,Big Sky,,153,-18.6
+2014,Central Arkansas,fcs,Southland,,154,-18.7
+2014,Alcorn State,fcs,SWAC,East,155,-18.8
+2014,UConn,fbs,American Athletic,,156,-18.9
+2014,Montana State,fcs,Big Sky,,157,-19.2
+2014,James Madison,fcs,CAA,,158,-19.7
+2014,SMU,fbs,American Athletic,,159,-19.8
+2014,The Citadel,fcs,Southern,,160,-20.0
+2014,UNLV,fbs,Mountain West,West,161,-20.6
+2014,Idaho,fbs,Sun Belt,,162,-20.8
+2014,New Mexico State,fbs,Sun Belt,,163,-21.0
+2014,William & Mary,fcs,CAA,,164,-21.1
+2014,Eastern Kentucky,fcs,OVC,,165,-21.7
+2014,Bryant,fcs,NEC,,166,-22.0
+2014,Abilene Christian,fcs,Southland,,167,-22.5
+2014,UT Martin,fcs,OVC,,168,-23.0
+2014,Georgia State,fbs,Sun Belt,,169,-23.2
+2014,North Carolina A&T,fcs,MEAC,,169,-23.2
+2014,Yale,fcs,Ivy,,171,-23.5
+2014,Dartmouth,fcs,Ivy,,172,-23.6
+2014,Eastern Michigan,fbs,Mid-American,West,172,-23.6
+2014,Stony Brook,fcs,CAA,,174,-24.6
+2014,Sacramento State,fcs,Big Sky,,175,-24.8
+2014,UAlbany,fcs,CAA,,176,-25.1
+2014,Bethune-Cookman,fcs,MEAC,,177,-25.5
+2014,South Dakota,fcs,MVFC,,178,-25.9
+2014,Southeast Missouri State,fcs,OVC,,179,-26.1
+2014,Lamar,fcs,Southland,,180,-26.2
+2014,Mercer,fcs,Southern,,181,-26.4
+2014,Northern Arizona,fcs,Big Sky,,181,-26.4
+2014,Sacred Heart,fcs,NEC,,183,-26.5
+2014,Bucknell,fcs,Patriot,,184,-27.1
+2014,Monmouth,fcs,Big South,,185,-27.4
+2014,Weber State,fcs,Big Sky,,186,-27.5
+2014,Presbyterian,fcs,Big South,,186,-27.5
+2014,Maine,fcs,CAA,,188,-27.7
+2014,South Carolina State,fcs,MEAC,,189,-27.9
+2014,Duquesne,fcs,NEC,,189,-27.9
+2014,Furman,fcs,Southern,,189,-27.9
+2014,Southern Utah,fcs,Big Sky,,192,-28.3
+2014,Charlotte,fcs,FCS Independents,,193,-28.4
+2014,Tennessee State,fcs,OVC,,195,-28.6
+2014,Portland State,fcs,Big Sky,,196,-28.7
+2014,Wagner,fcs,NEC,,197,-28.9
+2014,Lafayette,fcs,Patriot,,198,-29.4
+2014,North Carolina Central,fcs,MEAC,,199,-29.8
+2014,Colgate,fcs,Patriot,,200,-30.4
+2014,Jacksonville,fcs,Pioneer,,201,-30.5
+2014,Delaware,fcs,CAA,,202,-30.6
+2014,Tennessee Tech,fcs,OVC,,203,-30.7
+2014,UC Davis,fcs,Big Sky,,204,-30.8
+2014,Morgan State,fcs,MEAC,,205,-31.2
+2014,Holy Cross,fcs,Patriot,,206,-31.3
+2014,Alabama State,fcs,SWAC,East,207,-31.7
+2014,North Dakota,fcs,Big Sky,,208,-31.9
+2014,Northern Colorado,fcs,Big Sky,,209,-32.1
+2014,Southern,fcs,SWAC,West,210,-32.7
+2014,Saint Francis,fcs,NEC,,211,-33.0
+2014,Grambling,fcs,SWAC,West,212,-33.1
+2014,Brown,fcs,Ivy,,213,-33.3
+2014,Gardner-Webb,fcs,Big South,,214,-33.7
+2014,Lehigh,fcs,Patriot,,215,-34.3
+2014,Prairie View A&M,fcs,SWAC,West,216,-34.9
+2014,Elon,fcs,CAA,,217,-35.6
+2014,VMI,fcs,Southern,,218,-35.7
+2014,Princeton,fcs,Ivy,,219,-36.0
+2014,Norfolk State,fcs,MEAC,,220,-36.3
+2014,Murray State,fcs,OVC,,221,-36.6
+2014,Towson,fcs,CAA,,222,-36.8
+2014,Incarnate Word,fcs,Southland,,223,-37.3
+2014,Hampton,fcs,MEAC,,223,-37.3
+2014,Howard,fcs,MEAC,,225,-37.4
+2014,Central Connecticut,fcs,NEC,,226,-37.7
+2014,Georgetown,fcs,Patriot,,226,-37.7
+2014,Pennsylvania,fcs,Ivy,,228,-37.8
+2014,Florida A&M,fcs,MEAC,,229,-38.1
+2014,San Diego,fcs,Pioneer,,230,-39.5
+2014,Dayton,fcs,Pioneer,,231,-39.8
+2014,Rhode Island,fcs,CAA,,232,-40.5
+2014,Drake,fcs,Pioneer,,233,-40.6
+2014,Alabama A&M,fcs,SWAC,East,234,-41.1
+2014,Austin Peay,fcs,OVC,,235,-44.2
+2014,Jackson State,fcs,SWAC,East,236,-44.7
+2014,Texas Southern,fcs,SWAC,West,237,-44.8
+2014,Marist,fcs,Pioneer,,238,-45.2
+2014,Houston Christian,fcs,Southland,,239,-46.0
+2014,Nicholls,fcs,Southland,,240,-47.1
+2014,Cornell,fcs,Ivy,,241,-47.2
+2014,Butler,fcs,Pioneer,,242,-48.8
+2014,Delaware State,fcs,MEAC,,243,-49.1
+2014,Robert Morris,fcs,NEC,,244,-50.1
+2014,Arkansas-Pine Bluff,fcs,SWAC,West,245,-51.1
+2014,Mississippi Valley State,fcs,SWAC,East,246,-51.4
+2014,Campbell,fcs,Pioneer,,247,-51.7
+2014,Valparaiso,fcs,Pioneer,,248,-51.9
+2014,Columbia,fcs,Ivy,,249,-52.5
+2014,Morehead State,fcs,Pioneer,,250,-53.3
+2014,Stetson,fcs,Pioneer,,251,-54.4
+2014,Savannah State,fcs,MEAC,,252,-55.5
+2014,Davidson,fcs,Pioneer,,253,-60.6

@@ -1,0 +1,8 @@
+rule,value
+label,success_800_ever_observed
+rule,any NFL season receiving yards strictly greater than 800 through 2025
+evaluation,same rolling origin 2016-2021 and same 248-player primary sample as 2.0
+primary_successes_observed,64
+zero_caveat,not yet successful through 2025; recent careers are unfinished
+cross_label_metric_warning,AUC under different label definitions is not a model-improvement comparison
+final_model_trained,no; development comparison only

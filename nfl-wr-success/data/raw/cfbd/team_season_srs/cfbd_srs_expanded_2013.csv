@@ -1,0 +1,252 @@
+year,team,classification,conference,division,ranking,rating
+2013,Florida State,fbs,ACC,Atlantic,1,26.7
+2013,Alabama,fbs,SEC,West,2,23.2
+2013,Oregon,fbs,Pac-12,North,3,23.0
+2013,Missouri,fbs,SEC,East,4,21.3
+2013,Baylor,fbs,Big 12,,5,20.7
+2013,Oklahoma State,fbs,Big 12,,6,20.3
+2013,Auburn,fbs,SEC,West,7,20.2
+2013,South Carolina,fbs,SEC,East,8,18.4
+2013,Stanford,fbs,Pac-12,North,9,18.1
+2013,UCLA,fbs,Pac-12,South,10,17.9
+2013,Arizona State,fbs,Pac-12,South,11,17.7
+2013,Ohio State,fbs,Big Ten,Leaders,12,17.3
+2013,Washington,fbs,Pac-12,North,13,16.9
+2013,Wisconsin,fbs,Big Ten,Leaders,14,16.6
+2013,Clemson,fbs,ACC,Atlantic,15,16.5
+2013,LSU,fbs,SEC,West,16,16.2
+2013,Michigan State,fbs,Big Ten,Legends,17,14.9
+2013,Oklahoma,fbs,Big 12,,18,14.7
+2013,Texas A&M,fbs,SEC,West,19,14.6
+2013,USC,fbs,Pac-12,South,20,13.8
+2013,Georgia,fbs,SEC,East,21,13.7
+2013,Kansas State,fbs,Big 12,,22,13.0
+2013,Arizona,fbs,Pac-12,South,23,12.9
+2013,Louisville,fbs,American Athletic,,24,10.5
+2013,BYU,fbs,FBS Independents,,24,10.5
+2013,Ole Miss,fbs,SEC,West,26,10.4
+2013,Oregon State,fbs,Pac-12,North,27,9.4
+2013,Georgia Tech,fbs,ACC,Coastal,28,8.5
+2013,Texas,fbs,Big 12,,28,8.5
+2013,Utah,fbs,Pac-12,South,30,8.4
+2013,Utah State,fbs,Mountain West,Mountain,30,8.4
+2013,Mississippi State,fbs,SEC,West,32,8.1
+2013,Notre Dame,fbs,FBS Independents,,33,8.0
+2013,Eastern Illinois,fcs,OVC,,34,7.9
+2013,Iowa,fbs,Big Ten,Legends,35,7.8
+2013,UCF,fbs,American Athletic,,36,7.7
+2013,North Dakota State,fcs,MVFC,,37,7.0
+2013,Duke,fbs,ACC,Coastal,38,6.9
+2013,Michigan,fbs,Big Ten,Legends,39,6.5
+2013,North Carolina,fbs,ACC,Coastal,39,6.5
+2013,Texas Tech,fbs,Big 12,,41,6.3
+2013,Virginia Tech,fbs,ACC,Coastal,42,6.2
+2013,Boise State,fbs,Mountain West,Mountain,42,6.2
+2013,Bowling Green,fbs,Mid-American,East,44,5.8
+2013,Washington State,fbs,Pac-12,North,45,5.7
+2013,TCU,fbs,Big 12,,46,5.6
+2013,Vanderbilt,fbs,SEC,East,47,5.5
+2013,Miami,fbs,ACC,Coastal,48,5.3
+2013,Houston,fbs,American Athletic,,49,5.1
+2013,Florida,fbs,SEC,East,50,5.0
+2013,Nebraska,fbs,Big Ten,Legends,51,4.9
+2013,East Carolina,fbs,Conference USA,East,52,4.8
+2013,Marshall,fbs,Conference USA,East,53,4.7
+2013,Northern Illinois,fbs,Mid-American,West,54,4.5
+2013,Navy,fbs,FBS Independents,,55,4.3
+2013,Indiana,fbs,Big Ten,Leaders,56,3.8
+2013,Minnesota,fbs,Big Ten,Legends,57,3.5
+2013,Fresno State,fbs,Mountain West,West,58,3.3
+2013,Tennessee,fbs,SEC,East,59,3.0
+2013,Pittsburgh,fbs,ACC,Coastal,59,3.0
+2013,Penn State,fbs,Big Ten,Leaders,61,2.9
+2013,North Texas,fbs,Conference USA,West,62,2.8
+2013,Syracuse,fbs,ACC,Atlantic,63,1.4
+2013,Cincinnati,fbs,American Athletic,,64,1.3
+2013,Ball State,fbs,Mid-American,West,64,1.3
+2013,Northwestern,fbs,Big Ten,Legends,66,0.8
+2013,Boston College,fbs,ACC,Atlantic,67,0.7
+2013,Toledo,fbs,Mid-American,West,68,0.0
+2013,Colorado State,fbs,Mountain West,Mountain,69,-0.4
+2013,Maryland,fbs,ACC,Atlantic,70,-0.6
+2013,Rice,fbs,Conference USA,West,71,-1.4
+2013,Arkansas,fbs,SEC,West,72,-1.6
+2013,Buffalo,fbs,Mid-American,East,73,-1.9
+2013,Iowa State,fbs,Big 12,,74,-2.1
+2013,Wake Forest,fbs,ACC,Atlantic,75,-2.5
+2013,Louisiana,fbs,Sun Belt,,76,-3.1
+2013,West Virginia,fbs,Big 12,,77,-3.2
+2013,Illinois,fbs,Big Ten,Leaders,78,-3.5
+2013,Colorado,fbs,Pac-12,South,79,-3.7
+2013,SE Louisiana,fcs,Southland,,79,-3.7
+2013,Western Kentucky,fbs,Sun Belt,,81,-3.9
+2013,Florida Atlantic,fbs,Conference USA,East,82,-4.2
+2013,South Alabama,fbs,Sun Belt,,83,-4.3
+2013,UTSA,fbs,Conference USA,West,84,-4.5
+2013,San Diego State,fbs,Mountain West,West,85,-4.9
+2013,San José State,fbs,Mountain West,West,85,-4.9
+2013,Kentucky,fbs,SEC,East,85,-4.9
+2013,Arkansas State,fbs,Sun Belt,,88,-5.2
+2013,Nevada,fbs,Mountain West,West,89,-5.4
+2013,Jacksonville State,fcs,OVC,,89,-5.4
+2013,Tulane,fbs,Conference USA,West,89,-5.4
+2013,UNLV,fbs,Mountain West,West,92,-5.5
+2013,Virginia,fbs,ACC,Coastal,93,-6.4
+2013,Middle Tennessee,fbs,Conference USA,East,94,-6.8
+2013,Towson,fcs,CAA,,95,-7.1
+2013,South Dakota State,fcs,MVFC,,96,-7.2
+2013,NC State,fbs,ACC,Atlantic,97,-7.4
+2013,Northern Iowa,fcs,MVFC,,98,-7.8
+2013,Rutgers,fbs,American Athletic,,99,-7.9
+2013,Eastern Washington,fcs,Big Sky,,100,-8.6
+2013,Ohio,fbs,Mid-American,East,101,-8.7
+2013,Villanova,fcs,CAA,,101,-8.7
+2013,Troy,fbs,Sun Belt,,103,-8.8
+2013,Southern Illinois,fcs,MVFC,,103,-8.8
+2013,SMU,fbs,American Athletic,,105,-9.0
+2013,Memphis,fbs,American Athletic,,106,-9.1
+2013,Temple,fbs,American Athletic,,107,-9.7
+2013,McNeese,fcs,Southland,,108,-9.9
+2013,Missouri State,fcs,MVFC,,109,-10.0
+2013,Kansas,fbs,Big 12,,109,-10.0
+2013,Montana,fcs,Big Sky,,111,-10.4
+2013,California,fbs,Pac-12,North,112,-10.5
+2013,Kent State,fbs,Mid-American,East,113,-10.6
+2013,New Hampshire,fcs,CAA,,114,-10.9
+2013,William & Mary,fcs,CAA,,115,-11.0
+2013,Coastal Carolina,fcs,Big South,,116,-11.4
+2013,UL Monroe,fbs,Sun Belt,,117,-11.7
+2013,Hawai'i,fbs,Mountain West,West,117,-11.7
+2013,Princeton,fcs,Ivy,,119,-11.8
+2013,Maine,fcs,CAA,,120,-12.0
+2013,UConn,fbs,American Athletic,,121,-12.1
+2013,Akron,fbs,Mid-American,East,122,-12.3
+2013,Wyoming,fbs,Mountain West,Mountain,123,-12.4
+2013,Sam Houston,fcs,Southland,,124,-13.3
+2013,Harvard,fcs,Ivy,,125,-13.4
+2013,Youngstown State,fcs,MVFC,,126,-13.5
+2013,Liberty,fcs,Big South,,126,-13.5
+2013,Central Michigan,fbs,Mid-American,West,128,-13.6
+2013,Tulsa,fbs,Conference USA,West,129,-13.8
+2013,Fordham,fcs,Patriot,,130,-14.3
+2013,Illinois State,fcs,MVFC,,131,-14.7
+2013,Purdue,fbs,Big Ten,Leaders,132,-15.1
+2013,Texas State,fbs,Sun Belt,,132,-15.1
+2013,South Florida,fbs,American Athletic,,134,-15.2
+2013,Cal Poly,fcs,Big Sky,,135,-15.3
+2013,Abilene Christian,fcs,FCS Independents,,136,-15.4
+2013,New Mexico,fbs,Mountain West,Mountain,137,-15.8
+2013,Army,fbs,FBS Independents,,138,-15.9
+2013,Tennessee State,fcs,OVC,,139,-16.1
+2013,Chattanooga,fcs,Southern,,140,-16.2
+2013,James Madison,fcs,CAA,,141,-16.4
+2013,Richmond,fcs,CAA,,142,-16.8
+2013,Bethune-Cookman,fcs,MEAC,,143,-16.9
+2013,Central Arkansas,fcs,Southland,,144,-17.2
+2013,Air Force,fbs,Mountain West,Mountain,145,-18.3
+2013,Stony Brook,fcs,CAA,,145,-18.3
+2013,Samford,fcs,Southern,,145,-18.3
+2013,UAB,fbs,Conference USA,East,148,-19.0
+2013,Georgia Southern,fcs,Southern,,149,-19.2
+2013,Louisiana Tech,fbs,Conference USA,West,149,-19.2
+2013,Northern Arizona,fcs,Big Sky,,151,-19.5
+2013,Montana State,fcs,Big Sky,,152,-19.6
+2013,South Carolina State,fcs,MEAC,,153,-20.2
+2013,Furman,fcs,Southern,,154,-20.5
+2013,Western Illinois,fcs,MVFC,,154,-20.5
+2013,Brown,fcs,Ivy,,156,-20.7
+2013,Murray State,fcs,OVC,,157,-20.8
+2013,South Dakota,fcs,MVFC,,158,-20.9
+2013,Southeast Missouri State,fcs,OVC,,158,-20.9
+2013,Portland State,fcs,Big Sky,,160,-21.1
+2013,UT Martin,fcs,OVC,,160,-21.1
+2013,Delaware,fcs,CAA,,162,-21.2
+2013,Dartmouth,fcs,Ivy,,163,-21.3
+2013,Idaho,fbs,FBS Independents,,164,-21.7
+2013,Western Michigan,fbs,Mid-American,West,165,-21.9
+2013,UTEP,fbs,Conference USA,West,166,-22.0
+2013,Massachusetts,fbs,Mid-American,East,167,-22.1
+2013,Georgia State,fbs,Sun Belt,,168,-22.7
+2013,Eastern Kentucky,fcs,OVC,,169,-23.2
+2013,New Mexico State,fbs,FBS Independents,,170,-23.3
+2013,Sacred Heart,fcs,NEC,,170,-23.3
+2013,Lafayette,fcs,Patriot,,170,-23.3
+2013,Southern Miss,fbs,Conference USA,East,173,-23.8
+2013,The Citadel,fcs,Southern,,174,-24.3
+2013,App State,fcs,Southern,,175,-24.8
+2013,Yale,fcs,Ivy,,176,-25.2
+2013,UC Davis,fcs,Big Sky,,177,-25.8
+2013,Southern Utah,fcs,Big Sky,,178,-26.1
+2013,Wofford,fcs,Southern,,178,-26.1
+2013,Miami (OH),fbs,Mid-American,East,180,-26.3
+2013,Sacramento State,fcs,Big Sky,,181,-26.5
+2013,North Carolina A&T,fcs,MEAC,,182,-26.7
+2013,Lamar,fcs,Southland,,183,-26.9
+2013,Charleston Southern,fcs,Big South,,184,-27.0
+2013,Pennsylvania,fcs,Ivy,,184,-27.0
+2013,Florida International,fbs,Conference USA,East,186,-27.1
+2013,Lehigh,fcs,Patriot,,187,-27.3
+2013,Monmouth,fcs,FCS Independents,,188,-27.7
+2013,Northwestern State,fcs,Southland,,189,-28.0
+2013,Eastern Michigan,fbs,Mid-American,West,190,-28.1
+2013,San Diego,fcs,Pioneer,,191,-28.6
+2013,Saint Francis,fcs,NEC,,192,-28.7
+2013,Holy Cross,fcs,Patriot,,193,-29.0
+2013,Tennessee Tech,fcs,OVC,,194,-29.5
+2013,Indiana State,fcs,MVFC,,195,-29.7
+2013,Bucknell,fcs,Patriot,,196,-30.0
+2013,Alabama State,fcs,SWAC,East,197,-30.3
+2013,Howard,fcs,MEAC,,198,-30.7
+2013,Incarnate Word,fcs,FCS Independents,,199,-31.0
+2013,Marist,fcs,Pioneer,,200,-31.1
+2013,Gardner-Webb,fcs,Big South,,201,-31.3
+2013,Duquesne,fcs,NEC,,202,-31.7
+2013,Bryant,fcs,NEC,,203,-32.2
+2013,Jackson State,fcs,SWAC,East,204,-32.4
+2013,Stephen F. Austin,fcs,Southland,,205,-32.7
+2013,UAlbany,fcs,CAA,,206,-32.9
+2013,Rhode Island,fcs,CAA,,207,-33.1
+2013,Hampton,fcs,MEAC,,208,-34.0
+2013,Nicholls,fcs,Southland,,209,-34.3
+2013,Elon,fcs,Southern,,209,-34.3
+2013,Prairie View A&M,fcs,SWAC,West,211,-34.6
+2013,Delaware State,fcs,MEAC,,211,-34.6
+2013,Charlotte,fcs,FCS Independents,,213,-34.7
+2013,Butler,fcs,Pioneer,,213,-34.7
+2013,Alcorn State,fcs,SWAC,East,216,-34.8
+2013,Colgate,fcs,Patriot,,217,-35.1
+2013,Western Carolina,fcs,Southern,,217,-35.1
+2013,North Carolina Central,fcs,MEAC,,217,-35.1
+2013,Cornell,fcs,Ivy,,217,-35.1
+2013,Dayton,fcs,Pioneer,,221,-35.3
+2013,North Dakota,fcs,Big Sky,,221,-35.3
+2013,Florida A&M,fcs,MEAC,,223,-35.5
+2013,Idaho State,fcs,Big Sky,,224,-35.9
+2013,Morgan State,fcs,MEAC,,225,-36.2
+2013,Drake,fcs,Pioneer,,226,-37.3
+2013,Northern Colorado,fcs,Big Sky,,227,-37.6
+2013,Robert Morris,fcs,NEC,,227,-37.6
+2013,Presbyterian,fcs,Big South,,229,-37.7
+2013,Weber State,fcs,Big Sky,,229,-37.7
+2013,Norfolk State,fcs,MEAC,,231,-37.9
+2013,Austin Peay,fcs,OVC,,232,-38.7
+2013,Central Connecticut,fcs,NEC,,233,-38.9
+2013,Southern,fcs,SWAC,West,234,-39.1
+2013,VMI,fcs,Big South,,235,-39.4
+2013,Jacksonville,fcs,Pioneer,,236,-39.9
+2013,Mercer,fcs,Pioneer,,237,-42.1
+2013,Georgetown,fcs,Patriot,,238,-43.5
+2013,Houston Christian,fcs,FCS Independents,,239,-45.6
+2013,Alabama A&M,fcs,SWAC,East,240,-45.7
+2013,Arkansas-Pine Bluff,fcs,SWAC,West,241,-45.9
+2013,Columbia,fcs,Ivy,,242,-46.3
+2013,Wagner,fcs,NEC,,243,-47.1
+2013,Texas Southern,fcs,SWAC,West,244,-47.4
+2013,Savannah State,fcs,MEAC,,245,-49.0
+2013,Mississippi Valley State,fcs,SWAC,East,246,-49.2
+2013,Grambling,fcs,SWAC,West,247,-53.4
+2013,Morehead State,fcs,Pioneer,,248,-54.5
+2013,Campbell,fcs,Pioneer,,249,-55.5
+2013,Valparaiso,fcs,Pioneer,,250,-58.9
+2013,Stetson,fcs,Pioneer,,250,-58.9
+2013,Davidson,fcs,Pioneer,,252,-70.0

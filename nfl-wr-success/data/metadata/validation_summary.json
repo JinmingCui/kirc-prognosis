@@ -1,0 +1,153 @@
+{
+  "validated_at_utc": "2026-12-23T06:35:58.002303+00:00",
+  "status": "passed",
+  "csv_files_checked": 23,
+  "combine": {
+    "rows": 8968,
+    "columns": 18,
+    "first_season": 2000,
+    "last_season": 2026,
+    "wr_rows": 1246
+  },
+  "draft_picks": {
+    "rows": 12927,
+    "columns": 36,
+    "first_season": 1980,
+    "last_season": 2026,
+    "wr_rows_2005_2023": 609
+  },
+  "nfl_regular_season_stats": {
+    "first_season": 2005,
+    "last_season": 2025,
+    "total_rows": 39285,
+    "total_wr_rows": 4524,
+    "by_season": [
+      {
+        "season": 2005,
+        "rows": 1778,
+        "wr_rows": 193,
+        "columns": 148
+      },
+      {
+        "season": 2006,
+        "rows": 1746,
+        "wr_rows": 194,
+        "columns": 148
+      },
+      {
+        "season": 2007,
+        "rows": 1776,
+        "wr_rows": 191,
+        "columns": 148
+      },
+      {
+        "season": 2008,
+        "rows": 1764,
+        "wr_rows": 195,
+        "columns": 148
+      },
+      {
+        "season": 2009,
+        "rows": 1784,
+        "wr_rows": 191,
+        "columns": 148
+      },
+      {
+        "season": 2010,
+        "rows": 1819,
+        "wr_rows": 202,
+        "columns": 148
+      },
+      {
+        "season": 2011,
+        "rows": 1802,
+        "wr_rows": 210,
+        "columns": 148
+      },
+      {
+        "season": 2012,
+        "rows": 1810,
+        "wr_rows": 216,
+        "columns": 148
+      },
+      {
+        "season": 2013,
+        "rows": 1791,
+        "wr_rows": 206,
+        "columns": 148
+      },
+      {
+        "season": 2014,
+        "rows": 1849,
+        "wr_rows": 205,
+        "columns": 148
+      },
+      {
+        "season": 2015,
+        "rows": 1845,
+        "wr_rows": 212,
+        "columns": 148
+      },
+      {
+        "season": 2016,
+        "rows": 1855,
+        "wr_rows": 210,
+        "columns": 148
+      },
+      {
+        "season": 2017,
+        "rows": 1868,
+        "wr_rows": 214,
+        "columns": 148
+      },
+      {
+        "season": 2018,
+        "rows": 1883,
+        "wr_rows": 228,
+        "columns": 148
+      },
+      {
+        "season": 2019,
+        "rows": 1888,
+        "wr_rows": 230,
+        "columns": 148
+      },
+      {
+        "season": 2020,
+        "rows": 1983,
+        "wr_rows": 232,
+        "columns": 148
+      },
+      {
+        "season": 2021,
+        "rows": 2081,
+        "wr_rows": 256,
+        "columns": 148
+      },
+      {
+        "season": 2022,
+        "rows": 2006,
+        "wr_rows": 238,
+        "columns": 148
+      },
+      {
+        "season": 2023,
+        "rows": 1942,
+        "wr_rows": 224,
+        "columns": 148
+      },
+      {
+        "season": 2024,
+        "rows": 1996,
+        "wr_rows": 236,
+        "columns": 148
+      },
+      {
+        "season": 2025,
+        "rows": 2019,
+        "wr_rows": 241,
+        "columns": 148
+      }
+    ]
+  }
+}

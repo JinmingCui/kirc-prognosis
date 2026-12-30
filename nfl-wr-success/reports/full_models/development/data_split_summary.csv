@@ -1,0 +1,5 @@
+sample,split,split_window,players,success_500,not_success_500,success_rate
+base,train,2005-2015,314,107,207,0.340764
+base,validation,2016-2018,81,28,53,0.345679
+college,train,2005-2015,153,59,94,0.385621
+college,validation,2016-2018,80,27,53,0.337500

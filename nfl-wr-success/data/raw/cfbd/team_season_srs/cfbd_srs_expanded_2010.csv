@@ -1,0 +1,245 @@
+year,team,classification,conference,division,ranking,rating
+2010,Oregon,fbs,Pac-10,,1,26.5
+2010,Stanford,fbs,Pac-10,,2,25.7
+2010,TCU,fbs,Mountain West,,3,20.9
+2010,Boise State,fbs,Western Athletic,,4,20.6
+2010,Alabama,fbs,SEC,West,5,20.5
+2010,Auburn,fbs,SEC,West,6,20.4
+2010,Oklahoma,fbs,Big 12,South,7,18.2
+2010,Ohio State,fbs,Big Ten,,8,17.9
+2010,Oklahoma State,fbs,Big 12,South,9,17.2
+2010,Florida State,fbs,ACC,Atlantic,10,15.7
+2010,Missouri,fbs,Big 12,North,11,15.6
+2010,Arkansas,fbs,SEC,West,12,15.4
+2010,Virginia Tech,fbs,ACC,Coastal,13,15.3
+2010,Nebraska,fbs,Big 12,North,14,14.2
+2010,Wisconsin,fbs,Big Ten,,15,14.0
+2010,LSU,fbs,SEC,West,16,13.5
+2010,South Carolina,fbs,SEC,East,17,13.1
+2010,Texas A&M,fbs,Big 12,South,18,12.7
+2010,Arizona State,fbs,Pac-10,,19,12.5
+2010,Nevada,fbs,Western Athletic,,20,11.9
+2010,USC,fbs,Pac-10,,21,11.6
+2010,NC State,fbs,ACC,Atlantic,22,11.5
+2010,Florida,fbs,SEC,East,23,11.2
+2010,Arizona,fbs,Pac-10,,24,11.0
+2010,Iowa,fbs,Big Ten,,25,10.2
+2010,Notre Dame,fbs,FBS Independents,,26,9.9
+2010,Oregon State,fbs,Pac-10,,26,9.9
+2010,California,fbs,Pac-10,,28,9.8
+2010,West Virginia,fbs,Big East,,29,9.4
+2010,Miami,fbs,ACC,Coastal,30,9.0
+2010,Illinois,fbs,Big Ten,,31,8.7
+2010,Utah,fbs,Mountain West,,32,8.6
+2010,Pittsburgh,fbs,Big East,,32,8.6
+2010,Mississippi State,fbs,SEC,West,34,8.5
+2010,Georgia,fbs,SEC,East,35,8.3
+2010,San Diego State,fbs,Mountain West,,36,7.4
+2010,Air Force,fbs,Mountain West,,36,7.4
+2010,Michigan State,fbs,Big Ten,,38,7.2
+2010,Maryland,fbs,ACC,Atlantic,39,6.9
+2010,Clemson,fbs,ACC,Atlantic,40,6.5
+2010,Hawai'i,fbs,Western Athletic,,40,6.5
+2010,Washington,fbs,Pac-10,,42,5.2
+2010,UCF,fbs,Conference USA,East,43,4.9
+2010,North Carolina,fbs,ACC,Coastal,44,4.5
+2010,Northern Illinois,fbs,Mid-American,West,45,4.1
+2010,Kansas State,fbs,Big 12,North,46,3.7
+2010,Tulsa,fbs,Conference USA,West,47,3.6
+2010,Navy,fbs,FBS Independents,,48,2.9
+2010,Texas Tech,fbs,Big 12,South,48,2.9
+2010,Tennessee,fbs,SEC,East,48,2.9
+2010,Louisville,fbs,Big East,,51,2.1
+2010,BYU,fbs,Mountain West,,52,1.9
+2010,South Florida,fbs,Big East,,53,1.8
+2010,Penn State,fbs,Big Ten,,53,1.8
+2010,UConn,fbs,Big East,,55,1.7
+2010,UCLA,fbs,Pac-10,,56,1.3
+2010,Texas,fbs,Big 12,South,56,1.3
+2010,Baylor,fbs,Big 12,South,58,1.1
+2010,Boston College,fbs,ACC,Atlantic,59,0.7
+2010,Georgia Tech,fbs,ACC,Coastal,60,0.2
+2010,Southern Miss,fbs,Conference USA,East,61,0.1
+2010,Kentucky,fbs,SEC,East,62,0.0
+2010,Iowa State,fbs,Big 12,North,63,-0.3
+2010,Michigan,fbs,Big Ten,,64,-0.6
+2010,Colorado,fbs,Big 12,North,64,-0.6
+2010,Syracuse,fbs,Big East,,66,-0.9
+2010,Cincinnati,fbs,Big East,,67,-1.4
+2010,Fresno State,fbs,Western Athletic,,68,-1.9
+2010,Houston,fbs,Conference USA,West,69,-2.0
+2010,Idaho,fbs,Western Athletic,,70,-3.0
+2010,Ole Miss,fbs,SEC,West,71,-3.3
+2010,SMU,fbs,Conference USA,West,72,-3.5
+2010,Virginia,fbs,ACC,Coastal,73,-3.9
+2010,Washington State,fbs,Pac-10,,73,-3.9
+2010,Temple,fbs,Mid-American,East,75,-4.0
+2010,Villanova,fcs,CAA,,75,-4.0
+2010,Northwestern,fbs,Big Ten,,77,-4.6
+2010,Toledo,fbs,Mid-American,West,78,-4.8
+2010,Western Michigan,fbs,Mid-American,West,78,-4.8
+2010,Army,fbs,FBS Independents,,80,-5.0
+2010,Troy,fbs,Sun Belt,,81,-5.2
+2010,New Hampshire,fcs,CAA,,82,-5.3
+2010,Louisiana Tech,fbs,Western Athletic,,83,-5.6
+2010,Delaware,fcs,CAA,,83,-5.6
+2010,Duke,fbs,ACC,Coastal,85,-5.7
+2010,App State,fcs,Southern,,86,-5.9
+2010,Florida International,fbs,Sun Belt,,86,-5.9
+2010,Minnesota,fbs,Big Ten,,88,-6.7
+2010,William & Mary,fcs,CAA,,89,-7.0
+2010,Ohio,fbs,Mid-American,East,89,-7.0
+2010,East Carolina,fbs,Conference USA,East,89,-7.0
+2010,Purdue,fbs,Big Ten,,92,-7.4
+2010,Wake Forest,fbs,ACC,Atlantic,93,-7.6
+2010,Indiana,fbs,Big Ten,,94,-8.1
+2010,Miami (OH),fbs,Mid-American,East,95,-8.3
+2010,Arkansas State,fbs,Sun Belt,,95,-8.3
+2010,Georgia Southern,fcs,Southern,,97,-8.8
+2010,Rutgers,fbs,Big East,,98,-9.2
+2010,Wyoming,fbs,Mountain West,,98,-9.2
+2010,Central Michigan,fbs,Mid-American,West,100,-10.2
+2010,Kansas,fbs,Big 12,North,101,-10.3
+2010,Kent State,fbs,Mid-American,East,102,-10.4
+2010,Wofford,fcs,Southern,,103,-10.5
+2010,Sacramento State,fcs,Big Sky,,104,-10.6
+2010,Vanderbilt,fbs,SEC,East,105,-10.8
+2010,James Madison,fcs,CAA,,106,-11.1
+2010,Utah State,fbs,Western Athletic,,107,-11.2
+2010,Eastern Washington,fcs,Big Sky,,108,-11.3
+2010,UAB,fbs,Conference USA,East,109,-11.5
+2010,UTEP,fbs,Conference USA,West,110,-11.6
+2010,North Dakota State,fcs,MVFC,,111,-12.3
+2010,Colorado State,fbs,Mountain West,,112,-12.4
+2010,Marshall,fbs,Conference USA,East,113,-12.7
+2010,Western Illinois,fcs,MVFC,,114,-12.9
+2010,Northern Arizona,fcs,Big Sky,,114,-12.9
+2010,San José State,fbs,Western Athletic,,116,-13.4
+2010,South Dakota State,fcs,MVFC,,117,-13.6
+2010,UNLV,fbs,Mountain West,,118,-13.8
+2010,Elon,fcs,Southern,,119,-14.1
+2010,Massachusetts,fcs,CAA,,119,-14.1
+2010,Chattanooga,fcs,Southern,,121,-14.3
+2010,Rice,fbs,Conference USA,West,122,-14.7
+2010,Southern Utah,fcs,Great West,,122,-14.7
+2010,Northern Iowa,fcs,MVFC,,124,-14.9
+2010,UL Monroe,fbs,Sun Belt,,125,-15.1
+2010,Richmond,fcs,CAA,,126,-15.2
+2010,Stephen F. Austin,fcs,Southland,,126,-15.2
+2010,North Texas,fbs,Sun Belt,,128,-15.5
+2010,Middle Tennessee,fbs,Sun Belt,,128,-15.5
+2010,Furman,fcs,Southern,,128,-15.5
+2010,Montana State,fcs,Big Sky,,131,-16.2
+2010,Ball State,fbs,Mid-American,West,132,-16.7
+2010,Bowling Green,fbs,Mid-American,East,133,-17.2
+2010,Western Kentucky,fbs,Sun Belt,,134,-17.3
+2010,Southern Illinois,fcs,MVFC,,134,-17.3
+2010,Tulane,fbs,Conference USA,West,136,-17.4
+2010,Montana,fcs,Big Sky,,137,-17.5
+2010,Liberty,fcs,Big South,,138,-18.0
+2010,Jacksonville State,fcs,OVC,,139,-18.6
+2010,Central Arkansas,fcs,Southland,,140,-19.2
+2010,Florida Atlantic,fbs,Sun Belt,,140,-19.2
+2010,Cal Poly,fcs,Great West,,142,-19.3
+2010,Louisiana,fbs,Sun Belt,,143,-19.4
+2010,Southeast Missouri State,fcs,OVC,,143,-19.4
+2010,Murray State,fcs,OVC,,145,-19.5
+2010,New Mexico,fbs,Mountain West,,146,-19.7
+2010,Pennsylvania,fcs,Ivy,,146,-19.7
+2010,Missouri State,fcs,MVFC,,148,-20.0
+2010,Youngstown State,fcs,MVFC,,149,-21.0
+2010,New Mexico State,fbs,Western Athletic,,150,-21.3
+2010,Lehigh,fcs,Patriot,,151,-21.5
+2010,Eastern Kentucky,fcs,OVC,,152,-21.6
+2010,Weber State,fcs,Big Sky,,152,-21.6
+2010,McNeese,fcs,Southland,,154,-21.7
+2010,Buffalo,fbs,Mid-American,East,154,-21.7
+2010,Eastern Michigan,fbs,Mid-American,West,156,-21.9
+2010,Robert Morris,fcs,NEC,,157,-22.1
+2010,Memphis,fbs,Conference USA,East,158,-22.2
+2010,South Dakota,fcs,Great West,,159,-22.3
+2010,Maine,fcs,CAA,,159,-22.3
+2010,Indiana State,fcs,MVFC,,161,-22.5
+2010,UC Davis,fcs,Great West,,162,-22.7
+2010,Grambling,fcs,SWAC,West,163,-22.9
+2010,Coastal Carolina,fcs,Big South,,164,-23.0
+2010,Samford,fcs,Southern,,164,-23.0
+2010,Sam Houston,fcs,Southland,,166,-23.6
+2010,Harvard,fcs,Ivy,,167,-23.8
+2010,Rhode Island,fcs,CAA,,168,-23.9
+2010,Old Dominion,fcs,FCS Independents,,169,-24.1
+2010,Stony Brook,fcs,Big South,,170,-25.0
+2010,North Dakota,fcs,Great West,,171,-25.4
+2010,Jacksonville,fcs,Pioneer,,172,-25.7
+2010,Portland State,fcs,Big Sky,,172,-25.7
+2010,Texas Southern,fcs,SWAC,West,172,-25.7
+2010,Akron,fbs,Mid-American,East,175,-25.9
+2010,South Carolina State,fcs,MEAC,,176,-26.4
+2010,Dayton,fcs,Pioneer,,177,-26.8
+2010,Bethune-Cookman,fcs,MEAC,,178,-27.1
+2010,SE Louisiana,fcs,Southland,,178,-27.1
+2010,Jackson State,fcs,SWAC,East,178,-27.1
+2010,Tennessee Tech,fcs,OVC,,181,-27.3
+2010,Brown,fcs,Ivy,,181,-27.3
+2010,Colgate,fcs,Patriot,,183,-27.5
+2010,Northern Colorado,fcs,Big Sky,,184,-28.4
+2010,UT Martin,fcs,OVC,,185,-28.6
+2010,Illinois State,fcs,MVFC,,185,-28.6
+2010,Prairie View A&M,fcs,SWAC,West,187,-28.7
+2010,Monmouth,fcs,NEC,,188,-29.4
+2010,Dartmouth,fcs,Ivy,,189,-29.8
+2010,Central Connecticut,fcs,NEC,,190,-30.3
+2010,Alabama State,fcs,SWAC,East,191,-30.7
+2010,UAlbany,fcs,NEC,,191,-30.7
+2010,Bryant,fcs,NEC,,191,-30.7
+2010,Georgia State,fcs,FCS Independents,,194,-30.9
+2010,Duquesne,fcs,NEC,,195,-31.2
+2010,Western Carolina,fcs,Southern,,195,-31.2
+2010,Alcorn State,fcs,SWAC,East,197,-31.3
+2010,Northwestern State,fcs,Southland,,198,-31.5
+2010,Texas State,fcs,Southland,,199,-31.6
+2010,The Citadel,fcs,Southern,,200,-32.1
+2010,Yale,fcs,Ivy,,200,-32.1
+2010,Arkansas-Pine Bluff,fcs,SWAC,West,202,-32.6
+2010,Holy Cross,fcs,Patriot,,203,-33.0
+2010,Drake,fcs,Pioneer,,203,-33.0
+2010,Eastern Illinois,fcs,OVC,,205,-33.3
+2010,Towson,fcs,CAA,,206,-33.5
+2010,Fordham,fcs,Patriot,,207,-33.6
+2010,Columbia,fcs,Ivy,,208,-33.8
+2010,Nicholls,fcs,Southland,,209,-33.9
+2010,Tennessee State,fcs,OVC,,210,-34.3
+2010,Florida A&M,fcs,MEAC,,210,-34.3
+2010,Wagner,fcs,NEC,,212,-34.6
+2010,San Diego,fcs,Pioneer,,213,-34.9
+2010,Idaho State,fcs,Big Sky,,214,-35.8
+2010,Hampton,fcs,MEAC,,215,-36.4
+2010,Lamar,fcs,FCS Independents,,216,-36.7
+2010,Gardner-Webb,fcs,Big South,,217,-36.8
+2010,VMI,fcs,Big South,,217,-36.8
+2010,Sacred Heart,fcs,NEC,,219,-37.6
+2010,Lafayette,fcs,Patriot,,220,-37.7
+2010,Norfolk State,fcs,MEAC,,221,-38.8
+2010,Presbyterian,fcs,Big South,,222,-39.4
+2010,Georgetown,fcs,Patriot,,223,-40.9
+2010,Austin Peay,fcs,OVC,,224,-41.1
+2010,Campbell,fcs,Pioneer,,225,-41.8
+2010,Charleston Southern,fcs,Big South,,226,-41.9
+2010,Alabama A&M,fcs,SWAC,East,227,-42.3
+2010,Saint Francis,fcs,NEC,,228,-43.1
+2010,Butler,fcs,Pioneer,,229,-43.6
+2010,Morgan State,fcs,MEAC,,230,-43.7
+2010,Marist,fcs,Pioneer,,230,-43.7
+2010,Southern,fcs,SWAC,West,230,-43.7
+2010,Delaware State,fcs,MEAC,,233,-44.0
+2010,Princeton,fcs,Ivy,,234,-44.2
+2010,Cornell,fcs,Ivy,,235,-45.2
+2010,North Carolina Central,fcs,MEAC,,235,-45.2
+2010,Morehead State,fcs,Pioneer,,237,-46.3
+2010,Bucknell,fcs,Patriot,,238,-47.7
+2010,North Carolina A&T,fcs,MEAC,,239,-50.0
+2010,Savannah State,fcs,MEAC,,240,-52.6
+2010,Davidson,fcs,Pioneer,,240,-52.6
+2010,Howard,fcs,MEAC,,242,-53.7
+2010,Mississippi Valley State,fcs,SWAC,East,243,-54.5
+2010,Valparaiso,fcs,Pioneer,,244,-57.6

@@ -1,0 +1,24 @@
+{
+  "features": [
+    "draft_pick",
+    "combine_height_inches",
+    "agility_cone_plus_shuttle",
+    "rookie_wr_receiving_yards_log1p",
+    "rookie_wr_target_share",
+    "draft_incumbent_good_wr_count_800"
+  ],
+  "label": "success_800_after_rookie_observed",
+  "model_name": "dynamic_plus_share_and_incumbent_competition",
+  "model_role": "development_rookie_role_dynamic_update_candidate",
+  "prediction_time": "end of rookie NFL season",
+  "label_rule": "first post-rookie NFL season receiving yards strictly greater than 800 through 2025; rookie successes excluded",
+  "training_players": 225,
+  "training_successes": 41,
+  "training_first_season": 2013,
+  "training_last_season": 2021,
+  "prediction_threshold": 0.5,
+  "target_rank_universe": "WR, TE and RB using season-specific roster positions",
+  "unseen_test_claim": false,
+  "selection_rule": "AP and ROC AUC increase and Brier decreases versus current plus rookie receiving yards",
+  "selection_caveat": "development rolling evaluation; no untouched independent test remains"
+}

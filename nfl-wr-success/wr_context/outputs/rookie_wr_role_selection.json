@@ -1,0 +1,15 @@
+{
+  "prediction_time": "end of rookie NFL season",
+  "task": "among players not yet over 800 yards as a rookie, predict first later season strictly over 800 through 2025",
+  "eligible_candidates": [
+    "dynamic_plus_target_share",
+    "dynamic_plus_target_rank",
+    "dynamic_plus_top2_role",
+    "dynamic_plus_share_and_incumbent_competition"
+  ],
+  "selected_candidate": "dynamic_plus_share_and_incumbent_competition",
+  "promote_to_dynamic_model": true,
+  "selection_rule": "AP and ROC AUC increase and Brier decreases versus current plus rookie receiving yards",
+  "target_rank_universe": "WR, TE and RB on the same team using season-specific roster positions",
+  "selection_caveat": "development rolling evaluation; no untouched independent test remains"
+}

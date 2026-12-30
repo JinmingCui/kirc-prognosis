@@ -1,0 +1,247 @@
+year,team,classification,conference,division,ranking,rating
+2007,West Virginia,fbs,Big East,,1,21.0
+2007,USC,fbs,Pac-10,,2,19.3
+2007,Florida,fbs,SEC,East,2,19.3
+2007,Oregon,fbs,Pac-10,,4,18.9
+2007,LSU,fbs,SEC,West,5,18.5
+2007,Oklahoma,fbs,Big 12,South,6,17.6
+2007,Kansas,fbs,Big 12,North,7,17.3
+2007,Missouri,fbs,Big 12,North,8,17.2
+2007,Ohio State,fbs,Big Ten,,9,16.7
+2007,Georgia,fbs,SEC,East,10,16.0
+2007,Virginia Tech,fbs,ACC,Coastal,11,15.2
+2007,Cincinnati,fbs,Big East,,12,14.8
+2007,South Florida,fbs,Big East,,13,14.2
+2007,Arizona State,fbs,Pac-10,,14,12.5
+2007,Clemson,fbs,ACC,Atlantic,14,12.5
+2007,BYU,fbs,Mountain West,,16,12.1
+2007,Oregon State,fbs,Pac-10,,17,10.0
+2007,Kentucky,fbs,SEC,East,17,10.0
+2007,Penn State,fbs,Big Ten,,19,9.9
+2007,Texas,fbs,Big 12,South,20,9.8
+2007,Auburn,fbs,SEC,West,20,9.8
+2007,Tennessee,fbs,SEC,East,22,9.5
+2007,Texas Tech,fbs,Big 12,South,23,9.3
+2007,Boston College,fbs,ACC,Atlantic,23,9.3
+2007,Michigan,fbs,Big Ten,,25,9.0
+2007,California,fbs,Pac-10,,26,8.7
+2007,UCLA,fbs,Pac-10,,27,8.4
+2007,Rutgers,fbs,Big East,,28,8.3
+2007,Illinois,fbs,Big Ten,,29,8.2
+2007,Utah,fbs,Mountain West,,30,8.0
+2007,Arkansas,fbs,SEC,West,31,7.7
+2007,UConn,fbs,Big East,,32,7.6
+2007,Oklahoma State,fbs,Big 12,South,33,7.4
+2007,South Carolina,fbs,SEC,East,34,7.1
+2007,Wake Forest,fbs,ACC,Atlantic,34,7.1
+2007,Arizona,fbs,Pac-10,,34,7.1
+2007,Michigan State,fbs,Big Ten,,37,7.0
+2007,Alabama,fbs,SEC,West,38,6.9
+2007,Boise State,fbs,Western Athletic,,39,6.8
+2007,Hawai'i,fbs,Western Athletic,,40,6.0
+2007,Air Force,fbs,Mountain West,,40,6.0
+2007,Purdue,fbs,Big Ten,,42,5.9
+2007,Wisconsin,fbs,Big Ten,,43,5.7
+2007,Louisville,fbs,Big East,,44,5.5
+2007,UCF,fbs,Conference USA,East,45,5.4
+2007,Maryland,fbs,ACC,Atlantic,45,5.4
+2007,Troy,fbs,Sun Belt,,47,5.2
+2007,Kansas State,fbs,Big 12,North,47,5.2
+2007,TCU,fbs,Mountain West,,47,5.2
+2007,Washington,fbs,Pac-10,,50,4.9
+2007,Florida State,fbs,ACC,Atlantic,51,4.8
+2007,Virginia,fbs,ACC,Coastal,52,4.7
+2007,Georgia Tech,fbs,ACC,Coastal,53,4.0
+2007,Texas A&M,fbs,Big 12,South,54,3.9
+2007,Vanderbilt,fbs,SEC,East,55,2.6
+2007,Colorado,fbs,Big 12,North,56,2.3
+2007,New Mexico,fbs,Mountain West,,57,2.1
+2007,Mississippi State,fbs,SEC,West,58,1.8
+2007,Pittsburgh,fbs,Big East,,59,1.2
+2007,Washington State,fbs,Pac-10,,60,1.1
+2007,Fresno State,fbs,Western Athletic,,61,1.0
+2007,Nebraska,fbs,Big 12,North,62,0.7
+2007,Tulsa,fbs,Conference USA,West,63,0.0
+2007,North Carolina,fbs,ACC,Coastal,64,-0.4
+2007,Indiana,fbs,Big Ten,,65,-0.5
+2007,East Carolina,fbs,Conference USA,East,66,-1.5
+2007,Miami,fbs,ACC,Coastal,67,-2.0
+2007,Stanford,fbs,Pac-10,,68,-2.2
+2007,Navy,fbs,FBS Independents,,69,-2.3
+2007,Iowa,fbs,Big Ten,,70,-2.6
+2007,North Dakota,ii,North Central,,70,-2.6
+2007,Ball State,fbs,Mid-American,West,70,-2.6
+2007,Houston,fbs,Conference USA,West,73,-2.7
+2007,Delaware,fcs,CAA,South,74,-3.2
+2007,NC State,fbs,ACC,Atlantic,75,-3.5
+2007,Massachusetts,fcs,CAA,North,76,-3.8
+2007,Southern Miss,fbs,Conference USA,East,77,-3.9
+2007,Richmond,fcs,CAA,South,78,-4.2
+2007,Central Michigan,fbs,Mid-American,West,79,-4.3
+2007,Ole Miss,fbs,SEC,West,79,-4.3
+2007,Colorado State,fbs,Mountain West,,81,-4.5
+2007,Florida Atlantic,fbs,Sun Belt,,81,-4.5
+2007,App State,fcs,Southern,,83,-4.7
+2007,Wyoming,fbs,Mountain West,,84,-4.8
+2007,Northwestern,fbs,Big Ten,,85,-5.1
+2007,Northern Iowa,fcs,Gateway Football,,85,-5.1
+2007,Notre Dame,fbs,FBS Independents,,87,-5.3
+2007,Nevada,fbs,Western Athletic,,88,-5.6
+2007,James Madison,fcs,CAA,South,89,-6.0
+2007,North Dakota State,fcs,Great West,,90,-6.4
+2007,Middle Tennessee,fbs,Sun Belt,,91,-6.5
+2007,Southern Illinois,fcs,Gateway Football,,92,-6.8
+2007,Bowling Green,fbs,Mid-American,East,93,-7.4
+2007,San Diego State,fbs,Mountain West,,94,-7.5
+2007,Iowa State,fbs,Big 12,North,94,-7.5
+2007,South Dakota State,fcs,Great West,,96,-8.1
+2007,UL Monroe,fbs,Sun Belt,,97,-8.2
+2007,UNLV,fbs,Mountain West,,98,-8.7
+2007,Western Kentucky,fcs,FCS Independents,,98,-8.7
+2007,Western Michigan,fbs,Mid-American,West,100,-8.8
+2007,Wofford,fcs,Southern,,101,-9.0
+2007,Duke,fbs,ACC,Coastal,102,-9.7
+2007,Minnesota,fbs,Big Ten,,103,-9.8
+2007,Arkansas State,fbs,Sun Belt,,104,-9.9
+2007,McNeese,fcs,Southland,,105,-10.2
+2007,New Hampshire,fcs,CAA,North,106,-10.3
+2007,Miami (OH),fbs,Mid-American,East,107,-10.5
+2007,Abilene Christian,ii,Lone Star,,108,-10.7
+2007,Ohio,fbs,Mid-American,East,109,-10.9
+2007,Buffalo,fbs,Mid-American,East,110,-11.0
+2007,Syracuse,fbs,Big East,,111,-11.2
+2007,Marshall,fbs,Conference USA,East,112,-11.5
+2007,Villanova,fcs,CAA,South,113,-11.6
+2007,Elon,fcs,Southern,,113,-11.6
+2007,San José State,fbs,Western Athletic,,115,-11.7
+2007,Louisiana Tech,fbs,Western Athletic,,115,-11.7
+2007,UTEP,fbs,Conference USA,West,117,-12.2
+2007,Utah State,fbs,Western Athletic,,117,-12.2
+2007,Youngstown State,fcs,Gateway Football,,119,-12.4
+2007,Georgia Southern,fcs,Southern,,119,-12.4
+2007,Eastern Washington,fcs,Big Sky,,121,-12.5
+2007,Hofstra,fcs,CAA,North,122,-12.9
+2007,Memphis,fbs,Conference USA,East,123,-13.3
+2007,Akron,fbs,Mid-American,East,124,-13.5
+2007,Kent State,fbs,Mid-American,East,125,-13.7
+2007,Baylor,fbs,Big 12,South,126,-13.8
+2007,Yale,fcs,Ivy,,127,-13.9
+2007,Cal Poly,fcs,Great West,,128,-14.3
+2007,Toledo,fbs,Mid-American,West,129,-14.5
+2007,Eastern Michigan,fbs,Mid-American,West,130,-14.7
+2007,Montana,fcs,Big Sky,,131,-15.2
+2007,Louisiana,fbs,Sun Belt,,131,-15.2
+2007,The Citadel,fcs,Southern,,133,-15.3
+2007,Army,fbs,FBS Independents,,134,-15.4
+2007,Harvard,fcs,Ivy,,135,-15.7
+2007,Tulane,fbs,Conference USA,West,136,-15.9
+2007,Western Illinois,fcs,Gateway Football,,137,-16.0
+2007,SMU,fbs,Conference USA,West,138,-16.1
+2007,Furman,fcs,Southern,,139,-16.2
+2007,Temple,fbs,Mid-American,East,140,-16.4
+2007,Holy Cross,fcs,Patriot,,141,-17.3
+2007,Rice,fbs,Conference USA,West,142,-17.4
+2007,Liberty,fcs,Big South,,143,-17.5
+2007,New Mexico State,fbs,Western Athletic,,143,-17.5
+2007,Northern Illinois,fbs,Mid-American,West,145,-17.7
+2007,Florida International,fbs,Sun Belt,,146,-18.2
+2007,UAB,fbs,Conference USA,East,146,-18.2
+2007,North Texas,fbs,Sun Belt,,148,-18.5
+2007,Grambling,fcs,SWAC,West,149,-18.6
+2007,Northeastern,fcs,CAA,North,149,-18.6
+2007,Idaho,fbs,Western Athletic,,151,-18.8
+2007,Eastern Kentucky,fcs,OVC,,152,-19.7
+2007,Sam Houston,fcs,Southland,,153,-20.9
+2007,UC Davis,fcs,Great West,,153,-20.9
+2007,Colgate,fcs,Patriot,,155,-21.9
+2007,Illinois State,fcs,Gateway Football,,156,-22.1
+2007,Dayton,fcs,Pioneer,,157,-22.4
+2007,South Carolina State,fcs,MEAC,,158,-22.5
+2007,Central Arkansas,fcs,Southland,,159,-22.7
+2007,Lafayette,fcs,Patriot,,160,-22.9
+2007,Towson,fcs,CAA,South,161,-23.3
+2007,Chattanooga,fcs,Southern,,162,-23.4
+2007,Nicholls,fcs,Southland,,163,-23.5
+2007,William & Mary,fcs,CAA,South,163,-23.5
+2007,UAlbany,fcs,NEC,,165,-23.8
+2007,Fordham,fcs,Patriot,,166,-24.0
+2007,Pennsylvania,fcs,Ivy,,166,-24.0
+2007,Lehigh,fcs,Patriot,,166,-24.0
+2007,Maine,fcs,CAA,North,169,-24.2
+2007,Northern Arizona,fcs,Big Sky,,170,-24.5
+2007,Rhode Island,fcs,CAA,North,171,-24.8
+2007,Alabama A&M,fcs,SWAC,East,172,-25.2
+2007,San Diego,fcs,Pioneer,,172,-25.2
+2007,Eastern Illinois,fcs,OVC,,174,-25.4
+2007,Jackson State,fcs,SWAC,East,174,-25.4
+2007,Stony Brook,fcs,FCS Independents,,176,-25.5
+2007,Brown,fcs,Ivy,,177,-25.7
+2007,Delaware State,fcs,MEAC,,178,-25.9
+2007,Southern,fcs,SWAC,West,179,-26.0
+2007,Missouri State,fcs,Gateway Football,,180,-26.1
+2007,Hampton,fcs,MEAC,,181,-26.5
+2007,Prairie View A&M,fcs,SWAC,West,182,-26.8
+2007,Montana State,fcs,Big Sky,,183,-27.5
+2007,Texas State,fcs,Southland,,184,-28.7
+2007,Coastal Carolina,fcs,Big South,,185,-29.1
+2007,UT Martin,fcs,OVC,,185,-29.1
+2007,Weber State,fcs,Big Sky,,187,-29.2
+2007,Western Carolina,fcs,Southern,,188,-29.3
+2007,Portland State,fcs,Big Sky,,189,-29.4
+2007,SE Louisiana,fcs,Southland,,190,-29.7
+2007,Dartmouth,fcs,Ivy,,191,-29.9
+2007,Jacksonville State,fcs,OVC,,192,-30.0
+2007,Southern Utah,fcs,Great West,,193,-30.6
+2007,Sacramento State,fcs,Big Sky,,194,-30.7
+2007,Norfolk State,fcs,MEAC,,195,-30.9
+2007,Winston-Salem State,fcs,MEAC,,196,-31.1
+2007,Northwestern State,fcs,Southland,,197,-31.5
+2007,Cornell,fcs,Ivy,,197,-31.5
+2007,Arkansas-Pine Bluff,fcs,SWAC,West,199,-31.7
+2007,Gardner-Webb,fcs,Big South,,199,-31.7
+2007,Princeton,fcs,Ivy,,201,-31.9
+2007,Morgan State,fcs,MEAC,,202,-33.5
+2007,Alabama State,fcs,SWAC,East,203,-34.0
+2007,South Dakota,ii,North Central,,204,-34.2
+2007,Austin Peay,fcs,OVC,,205,-34.5
+2007,Monmouth,fcs,NEC,,206,-34.9
+2007,Morehead State,fcs,Pioneer,,207,-35.0
+2007,Drake,fcs,Pioneer,,208,-35.5
+2007,Tennessee State,fcs,OVC,,208,-35.5
+2007,Presbyterian,fcs,FCS Independents,,210,-35.8
+2007,Tennessee Tech,fcs,OVC,,211,-35.9
+2007,Idaho State,fcs,Big Sky,,212,-36.1
+2007,Davidson,fcs,Pioneer,,212,-36.1
+2007,Bethune-Cookman,fcs,MEAC,,214,-36.4
+2007,Stephen F. Austin,fcs,Southland,,215,-37.9
+2007,Bucknell,fcs,Patriot,,216,-38.2
+2007,Howard,fcs,MEAC,,217,-39.0
+2007,Alcorn State,fcs,SWAC,East,217,-39.0
+2007,Samford,fcs,OVC,,219,-39.6
+2007,Charleston Southern,fcs,Big South,,220,-39.9
+2007,Florida A&M,fcs,MEAC,,221,-40.1
+2007,Central Connecticut,fcs,NEC,,221,-40.1
+2007,Iona,fcs,Metro Atlantic Athletic,,223,-40.2
+2007,Mississippi Valley State,fcs,SWAC,East,224,-40.5
+2007,Columbia,fcs,Ivy,,224,-40.5
+2007,Wagner,fcs,NEC,,226,-40.9
+2007,Northern Colorado,fcs,Big Sky,,227,-41.5
+2007,Duquesne,fcs,Metro Atlantic Athletic,,228,-43.2
+2007,Georgetown,fcs,Patriot,,229,-43.5
+2007,VMI,fcs,Big South,,230,-43.6
+2007,Southeast Missouri State,fcs,OVC,,231,-43.9
+2007,Robert Morris,fcs,NEC,,232,-44.4
+2007,North Carolina Central,fcs,FCS Independents,,233,-45.2
+2007,Indiana State,fcs,Gateway Football,,234,-45.6
+2007,Murray State,fcs,OVC,,235,-45.8
+2007,Texas Southern,fcs,SWAC,West,236,-46.7
+2007,North Carolina A&T,fcs,MEAC,,237,-47.3
+2007,Jacksonville,fcs,Pioneer,,238,-48.6
+2007,Saint Francis,fcs,NEC,,239,-50.0
+2007,Valparaiso,fcs,Pioneer,,240,-50.5
+2007,Marist,fcs,Metro Atlantic Athletic,,241,-52.4
+2007,Butler,fcs,Pioneer,,242,-52.6
+2007,Sacred Heart,fcs,NEC,,243,-52.7
+2007,Bryant,ii,Northeast 10,,244,-53.0
+2007,Savannah State,fcs,FCS Independents,,245,-63.8
+2007,La Salle,fcs,Metro Atlantic Athletic,,246,-71.4

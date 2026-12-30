@@ -1,0 +1,12 @@
+rule,locked_value
+final_fit_period,2005-2018
+final_test_period,2019-2023
+model_type,L2 logistic regression
+regularization_C,1.0
+solver,lbfgs
+classification_threshold,0.5
+imputation,median plus missing indicators fitted inside final_fit
+scaling,StandardScaler fitted inside final_fit
+combine_schemes,excluded before final test
+selection_basis,training grouped CV and 2016-2018 validation only
+post_test_tuning,not allowed

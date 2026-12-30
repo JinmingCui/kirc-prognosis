@@ -1,0 +1,58 @@
+{
+  "majority": {
+    "features": [],
+    "label": "success_500_snap_adjusted",
+    "training_first_season": 2013,
+    "training_last_season": 2021,
+    "training_players": 248,
+    "training_successes": 90,
+    "development_only_no_unseen_test_claim": true
+  },
+  "draft_only": {
+    "features": [
+      "draft_pick"
+    ],
+    "label": "success_500_snap_adjusted",
+    "training_first_season": 2013,
+    "training_last_season": 2021,
+    "training_players": 248,
+    "training_successes": 90,
+    "development_only_no_unseen_test_claim": true
+  },
+  "draft_age": {
+    "features": [
+      "draft_pick",
+      "age_at_draft"
+    ],
+    "label": "success_500_snap_adjusted",
+    "training_first_season": 2013,
+    "training_last_season": 2021,
+    "training_players": 248,
+    "training_successes": 90,
+    "development_only_no_unseen_test_claim": true
+  },
+  "draft_age_college_v2": {
+    "features": [
+      "draft_pick",
+      "age_at_draft",
+      "college_last_ypr_strength_adjusted",
+      "college_last_td_per_reception_strength_adjusted",
+      "college_last_team_yards_share",
+      "college_last_team_srs",
+      "college_last_conference_srs_mean",
+      "college_last_is_fbs",
+      "college_last_is_fcs",
+      "college_last_is_below_fcs",
+      "college_career_ypr_strength_adjusted",
+      "college_career_td_per_reception_strength_adjusted",
+      "college_career_team_srs_rec_weighted",
+      "college_career_conference_srs_rec_weighted"
+    ],
+    "label": "success_500_snap_adjusted",
+    "training_first_season": 2013,
+    "training_last_season": 2021,
+    "training_players": 248,
+    "training_successes": 90,
+    "development_only_no_unseen_test_claim": true
+  }
+}

@@ -1,0 +1,6 @@
+feature,meaning
+college_last_ypr_weak_school_adjusted,2.0 最后赛季折算 YPR 再乘学校 SRS 重折扣
+college_last_td_per_reception_weak_school_adjusted,2.0 最后赛季折算 TD/REC 再乘学校 SRS 重折扣
+college_last_team_yards_share_weak_school_adjusted,2.0 最后赛季球队码数占比再乘最后赛季学校 SRS 重折扣
+college_career_ypr_weak_school_adjusted,各季 2.0 折算码数乘当季学校系数后求和，再除以生涯接球数
+college_career_td_per_reception_weak_school_adjusted,各季 2.0 折算达阵乘当季学校系数后求和，再除以生涯接球数

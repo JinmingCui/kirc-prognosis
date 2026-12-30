@@ -1,0 +1,13 @@
+feature,meaning
+college_last_ypr_strength_adjusted,最后大学赛季每次接球均码，按同年联赛水平折算到 FBS 尺度
+college_last_td_per_reception_strength_adjusted,最后大学赛季每次接球达阵数，按同年联赛水平折算到 FBS 尺度
+college_last_team_yards_share,最后大学赛季个人接球码数占全队比例，衡量角色而非总码数
+college_last_team_srs,最后大学赛季学校官方 SRS，按个人接球数加权（通常只有一所学校）
+college_last_conference_srs_mean,最后大学赛季所属联赛成员学校 SRS 均值，按个人接球数加权
+college_last_is_fbs,最后大学赛季是否属于 FBS，是=1、否=0
+college_last_is_fcs,最后大学赛季是否属于 FCS，是=1、否=0
+college_last_is_below_fcs,最后大学赛季是否低于 FCS，是=1、否=0
+college_career_ypr_strength_adjusted,大学生涯各季折算码数之和除以总接球数；总码数本身不进入模型
+college_career_td_per_reception_strength_adjusted,大学生涯各季折算达阵数之和除以总接球数；总达阵数本身不进入模型
+college_career_team_srs_rec_weighted,大学生涯学校 SRS，按各季接球数加权
+college_career_conference_srs_rec_weighted,大学生涯联赛 SRS 均值，按各季接球数加权

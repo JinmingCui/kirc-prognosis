@@ -1,0 +1,8 @@
+rule,value
+evaluation,development rolling-origin 2016-2021 only
+purpose,"diagnose feature groups, collinearity and coefficient sign stability"
+not_final_model_selection,True
+excluded_seasons,2022-2023 partial follow-up
+efficiency_features,5
+strength_features,7
+compact_strength_removes,college_last_is_fbs and constant college_last_is_below_fcs
