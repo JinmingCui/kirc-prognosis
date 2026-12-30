@@ -162,7 +162,6 @@ kirc-prognosis/
 ├── data/
 │   └── raw/                # Local source data; excluded from Git
 ├── figures/                # Output figures
-├── nfl-wr-success/         # Separate NFL wide receiver prediction project
 ├── kirc-prognosis.Rproj    # RStudio project file
 ├── LICENSE
 └── README.md
