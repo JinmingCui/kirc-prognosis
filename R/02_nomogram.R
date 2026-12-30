@@ -3,7 +3,7 @@
 # Nomogram for overall survival in TCGA-KIRC
 # (AQP1 group + age + pathologic stage)
 #
-# Run 01_aqp1_survival.R first: this script uses df_multi and
+# Run R/01_aqp1_survival.R first: this script uses df_multi and
 # cox_multi created there.
 # =============================================================
 
@@ -20,7 +20,7 @@ dd <- datadist(nom_data)
 options(datadist = "dd")
 
 # Sex was not included: it was not significant and did not
-# improve the C-index (see 01_aqp1_survival.R)
+# improve the C-index (see R/01_aqp1_survival.R)
 fit_cph <- cph(Surv(OS.year, OS) ~ AQP1_group + age + stage,
                data = nom_data, x = TRUE, y = TRUE, surv = TRUE)
 fit_cph

@@ -4,9 +4,9 @@
 # (clear cell renal cell carcinoma)
 #
 # Data: UCSC Xena, GDC TCGA-KIRC
-#   - TCGA-KIRC.star_tpm.tsv.gz   gene expression, log2(TPM+1)
-#   - TCGA-KIRC.survival.tsv.gz   overall survival
-#   - TCGA-KIRC.clinical.tsv.gz   clinical phenotype
+#   - data/raw/TCGA-KIRC.star_tpm.tsv.gz   gene expression, log2(TPM+1)
+#   - data/raw/TCGA-KIRC.survival.tsv.gz   overall survival
+#   - data/raw/TCGA-KIRC.clinical.tsv.gz   clinical phenotype
 # =============================================================
 
 
@@ -17,9 +17,9 @@ library(survminer)
 
 
 # ---- 1. Read data -------------------------------------------
-expr <- read_tsv("TCGA-KIRC.star_tpm.tsv.gz")
-surv <- read_tsv("TCGA-KIRC.survival.tsv.gz")
-clin <- read_tsv("TCGA-KIRC.clinical.tsv.gz")
+expr <- read_tsv("data/raw/TCGA-KIRC.star_tpm.tsv.gz")
+surv <- read_tsv("data/raw/TCGA-KIRC.survival.tsv.gz")
+clin <- read_tsv("data/raw/TCGA-KIRC.clinical.tsv.gz")
 
 
 # ---- 2. Extract AQP1 (Ensembl ID ENSG00000240583) -----------

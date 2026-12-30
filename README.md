@@ -12,8 +12,8 @@ This leads to the question of this project: does the same result appear in a dif
 
 The project has two parts:
 
-1. **Survival analysis** (`01_aqp1_survival.R`). Do patients with high AQP1 live longer, even after considering age, stage, and sex?
-2. **Prediction model** (`02_nomogram.R` and `app/`). Can AQP1, age, and stage be combined to estimate a patient's chance of survival at 1, 3, and 5 years?
+1. **Survival analysis** (`R/01_aqp1_survival.R`). Do patients with high AQP1 live longer, even after considering age, stage, and sex?
+2. **Prediction model** (`R/02_nomogram.R` and `app/`). Can AQP1, age, and stage be combined to estimate a patient's chance of survival at 1, 3, and 5 years?
 
 ## Data
 
@@ -21,9 +21,9 @@ All data were downloaded from the [UCSC Xena](https://xenabrowser.net/) GDC TCGA
 
 | File | Content |
 |---|---|
-| `TCGA-KIRC.star_tpm.tsv.gz` | Gene expression (RNA-seq), log2(TPM+1) |
-| `TCGA-KIRC.survival.tsv.gz` | Overall survival time and status |
-| `TCGA-KIRC.clinical.tsv.gz` | Clinical information (age, pathologic stage, sex) |
+| `data/raw/TCGA-KIRC.star_tpm.tsv.gz` | Gene expression (RNA-seq), log2(TPM+1) |
+| `data/raw/TCGA-KIRC.survival.tsv.gz` | Overall survival time and status |
+| `data/raw/TCGA-KIRC.clinical.tsv.gz` | Clinical information (age, pathologic stage, sex) |
 
 The data files are not in this repository because they are too large. See [How to reproduce](#how-to-reproduce) for where to put them.
 
@@ -136,14 +136,14 @@ This project has several limitations, and it is important to be clear about them
 ## How to reproduce
 
 1. Download the three files listed in [Data](#data) from the UCSC Xena GDC TCGA-KIRC hub.
-2. Put them in the project folder (the same folder as `kirc-prognosis.Rproj`).
-3. Open `kirc-prognosis.Rproj` in RStudio.
+2. Put them in `data/raw/`. This directory is reserved for local source data, which are not committed to Git.
+3. Open `kirc-prognosis.Rproj` in RStudio. Keep the project root as the working directory when running the scripts.
 4. Install the packages (only once):
    ```r
    install.packages(c("tidyverse", "survival", "survminer", "rms", "shiny"))
    ```
-5. Open `01_aqp1_survival.R` and click **Source**.
-6. Open `02_nomogram.R` and click **Source**. It uses the results of the first script, so the order matters. The figures are saved in the `figures/` folder.
+5. Open `R/01_aqp1_survival.R` and click **Source**.
+6. Open `R/02_nomogram.R` and click **Source**. It uses the results of the first script, so the order matters. The figures are saved in the `figures/` folder.
 7. To open the calculator on your own computer:
    ```r
    shiny::runApp("app")
@@ -153,12 +153,16 @@ This project has several limitations, and it is important to be clear about them
 
 ```
 kirc-prognosis/
-├── 01_aqp1_survival.R      # Part 1: survival analysis
-├── 02_nomogram.R           # Part 2: nomogram, calibration, model comparison
+├── R/
+│   ├── 01_aqp1_survival.R  # Part 1: survival analysis
+│   └── 02_nomogram.R       # Part 2: nomogram, calibration, model comparison
 ├── app/
 │   ├── app.R               # Shiny calculator
 │   └── model.rds           # The fitted model used by the calculator
+├── data/
+│   └── raw/                # Local source data; excluded from Git
 ├── figures/                # Output figures
+├── nfl-wr-success/         # Separate NFL wide receiver prediction project
 ├── kirc-prognosis.Rproj    # RStudio project file
 ├── LICENSE
 └── README.md

@@ -1,0 +1,3 @@
+# Keep this directory, but do not commit downloaded source data.
+*
+!.gitignore
